@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>lv</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:13:13 +0000</lastBuildDate>
     <item>
       <title>[VAKS] Bayer Pirmssezonas seminārs Vidzemē!</title>
       <link>https://www.vaks.lv/bayer-pirmssezonas-seminars-vidzeme/</link>
@@ -884,22 +884,6 @@
       <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
     </item>
     <item>
-      <title>[LLKC] Zirņu sējas tehnoloģisko risinājumu ekonomiskās efektivitātes novērtējums</title>
-      <link>https://llkc.lv/aktualitates/zirnu-sejas-tehnologisko-risinajumu-ekonomiskas-efektivitates-novertejums/</link>
-      <description>Lai iegūtu augstāku un stabilāku zirņu ražu, uzlabotu tās kvalitāti un nodrošinātu saimnieciski izdevīgu, videi draudzīgu audzēšanu, uzlabojot augsnes...</description>
-      <guid isPermaLink="true">https://llkc.lv/aktualitates/zirnu-sejas-tehnologisko-risinajumu-ekonomiskas-efektivitates-novertejums/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://llkc.lv/aktualitates/">LLKC</source>
-    </item>
-    <item>
-      <title>[LLKC] Kā saglabāt saimniecības dzīvotspēju un spēku pašam saimniekam? LLKC aicina uz starpnozaru konferenci Salaspilī</title>
-      <link>https://llkc.lv/aktualitates/starpnozaru-konference-salaspili/</link>
-      <description>Lauksaimniecībā jāpieņem lēmumi apstākļos, kuros nav vienas pareizās atbildes – tirgus svārstības, ražošanas izmaksas, laikapstākļu radītie riski un ģ...</description>
-      <guid isPermaLink="true">https://llkc.lv/aktualitates/starpnozaru-konference-salaspili/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://llkc.lv/aktualitates/">LLKC</source>
-    </item>
-    <item>
       <title>[eAgronom Latvija] Lai gan šobrīd daudzviet Latvijā laukus jau klāj sals un sniegs, augsnes veselība ir rezultāts darbam, kas paveikts visas sezonas garumā</title>
       <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid0f8BsgrM8UZEihQAdtEAXkRazLaP7X7Ayp48snui7gNa62E7H2R2ZWgLhM28nKNoTl</link>
       <description>Lai gan šobrīd daudzviet Latvijā laukus jau klāj sals un sniegs, augsnes veselība ir rezultāts darbam, kas paveikts visas sezonas garumā. Vai zināji, ka tādas saimniekošanas prakses kā samazināta augsnes apstrāde un starpkultūru audzēšana var sniegt ne tikai ieguvumus augsnei, bet arī papildu ienākumus Tavai saimniecībai? 🌱 eAgronom Oglekļa programma palīdz pārvērst ilgtspējīgas saimniekošanas prakses papildu ienākumu iespējā. Mēs novērtējam Tavas saimniecības oglekļa potenciālu, palīdzam izst</description>
@@ -1258,6 +1242,14 @@
       <source url="https://llkc.lv/aktualitates/">LLKC</source>
     </item>
     <item>
+      <title>[LLKC] ES izstrādā siltumnīcefekta gāzu emisiju samazināšanas sertifikācijas metodoloģiju</title>
+      <link>https://llkc.lv/aktualitates/es-izstrada-siltumnicefekta-gazu-emisiju-samazinasanas-sertifikacijas-metodologiju/</link>
+      <description>Eiropas Savienībā turpinās darbs pie oglekļa piesaistes un oglekļsaistīgas lauksaimniecības sertifikācijas sistēmas (CRCF – Carbon Removals and Carbon...</description>
+      <guid isPermaLink="true">https://llkc.lv/aktualitates/es-izstrada-siltumnicefekta-gazu-emisiju-samazinasanas-sertifikacijas-metodologiju/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://llkc.lv/aktualitates/">LLKC</source>
+    </item>
+    <item>
       <title>[Agerona Latvija] Vēl šopavasar rīkojām seminārus par linu audzēšanu, bet nu jau mūsu zemnieku izaudzētās linsēklas dodas uz Beļģiju</title>
       <link>https://www.facebook.com/reel/1142338708395728/</link>
       <description>Vēl šopavasar rīkojām seminārus par linu audzēšanu, bet nu jau mūsu zemnieku izaudzētās linsēklas dodas uz Beļģiju. 🚢 Kopā ar Jaroslavu Orbidānu ielūkojamies WT Terminal piestātnē Rīgā, kur kuģī “ANTONIA B” iekrauj 1 650 tonnas linsēklu. Turpinām iesākto un esam gatavi jauniem projektiem! #Agerona #Lauksaimniecība #Lini</description>
@@ -1362,11 +1354,19 @@
       <source url="https://www.facebook.com/AgTechLV/">AgTech LV</source>
     </item>
     <item>
+      <title>[LLKC] Pasaules piena tirgū parādās stabilizācijas pazīmes</title>
+      <link>https://llkc.lv/aktualitates/pasaules-piena-tirgu-paradas-stabilizacijas-pazimes/</link>
+      <description>IFCN pētnieku 2026. gada 25. novembra sanāksmē sniegtais tirgus vērtējums liecina, ka piena produktu tirgū veidojas atšķirīgas tendences. Pieprasījums...</description>
+      <guid isPermaLink="true">https://llkc.lv/aktualitates/pasaules-piena-tirgu-paradas-stabilizacijas-pazimes/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://llkc.lv/aktualitates/">LLKC</source>
+    </item>
+    <item>
       <title>[Saimnieks.lv] Noliktavas plaukti saimniecībā: praktiski risinājumi tehnikas detaļu un aprīkojuma uzglabāšanai</title>
       <link>https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</link>
       <description>Lauksaimniecības uzņēmumos ikdienā tiek izmantots daudzveidīgs aprīkojums –...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1374,7 +1374,63 @@
       <link>https://www.saimnieks.lv/raksts/latkredits-uzticami-un-atbildigi-kreditesanas-risinajumi-visa-latvija</link>
       <description>Finanšu pakalpojumu pieejamība ir būtiska gan Latvijas reģionu iedzīvotājie...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/latkredits-uzticami-un-atbildigi-kreditesanas-risinajumi-visa-latvija</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
+      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
+    </item>
+    <item>
+      <title>[Saimnieks.lv] Mežsaimniecības konference 2026</title>
+      <link>https://www.saimnieks.lv/raksts/mezsaimniecibas-konference-2026</link>
+      <description>2026. gada 26. novembrī Salaspils koncertzālē norisinājās ikgadējā Mežsaimn...</description>
+      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/mezsaimniecibas-konference-2026</guid>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
+      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
+    </item>
+    <item>
+      <title>[Saimnieks.lv] Stabilitāte un piesardzīga izaugsme: uzņēmumu prognozes 2027. gadam</title>
+      <link>https://www.saimnieks.lv/raksts/stabilitate-un-piesardziga-izaugsme-uznemumu-prognozes-2027-gadam</link>
+      <description>Latvijas mazo un vidējo uzņēmumu (MVU) vadītāji 2027. gadā sagaida stabilu ...</description>
+      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/stabilitate-un-piesardziga-izaugsme-uznemumu-prognozes-2027-gadam</guid>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
+      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
+    </item>
+    <item>
+      <title>[Saimnieks.lv] Latvijā ražotai putnu gaļai, olām, liellopu gaļas produktiem un gaļas konserviem paplašinātas eksporta iespējas – Latvijas pārtikas produktu uzraudzības sistēma atbilst Singapūras prasībām</title>
+      <link>https://www.saimnieks.lv/raksts/latvija-razotai-putnu-galai-olam-liellopu-galas-produktiem-un-galas-konserviem-paplasinatas-eksporta-iespejas-latvijas-partikas-produktu-uzraudzibas-sistema-atbilst-singapuras-prasibam</link>
+      <description>Singapūra, izvērtējot Latvijas iesniegto informāciju, ir veikusi Latvijas p...</description>
+      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/latvija-razotai-putnu-galai-olam-liellopu-galas-produktiem-un-galas-konserviem-paplasinatas-eksporta-iespejas-latvijas-partikas-produktu-uzraudzibas-sistema-atbilst-singapuras-prasibam</guid>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
+      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
+    </item>
+    <item>
+      <title>[Saimnieks.lv] ZM rosina paplašināt sezonas laukstrādnieku nodokļa režīmu biškopībā un siltumnīcu saimniecībās</title>
+      <link>https://www.saimnieks.lv/raksts/zm-rosina-paplasinat-sezonas-laukstradnieku-nodokla-rezimu-biskopiba-un-siltumnicu-saimniecibas</link>
+      <description>Zemkopības ministrija (ZM) iesniegusi Saeimas Budžeta un finanšu (nodokļu) ...</description>
+      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/zm-rosina-paplasinat-sezonas-laukstradnieku-nodokla-rezimu-biskopiba-un-siltumnicu-saimniecibas</guid>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
+      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
+    </item>
+    <item>
+      <title>[Saimnieks.lv] Valdība atļauj PVD uz pieciem gadiem deleģēt bioloģiskās lauksaimniecības kontroli trim institūcijām</title>
+      <link>https://www.saimnieks.lv/raksts/valdiba-atlauj-pvd-uz-pieciem-gadiem-deleget-biologiskas-lauksaimniecibas-kontroli-trim-institucijam</link>
+      <description>Valdība otrdien atbalstīja rīkojuma projektu, kas paredz Pārtikas un veteri...</description>
+      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/valdiba-atlauj-pvd-uz-pieciem-gadiem-deleget-biologiskas-lauksaimniecibas-kontroli-trim-institucijam</guid>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
+      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
+    </item>
+    <item>
+      <title>[Saimnieks.lv] Vai ģipša izmantošana lauksaimniecībā var palīdzēt samazināt Baltijas jūras piesārņojumu?</title>
+      <link>https://www.saimnieks.lv/raksts/vai-gipsa-izmantosana-lauksaimnieciba-var-palidzet-samazinat-baltijas-juras-piesarnojumu</link>
+      <description>GYPREG projekta rezultāti liecina par ģipša izmantošanas potenciālu fosfora...</description>
+      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/vai-gipsa-izmantosana-lauksaimnieciba-var-palidzet-samazinat-baltijas-juras-piesarnojumu</guid>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
+      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
+    </item>
+    <item>
+      <title>[Saimnieks.lv] Noliktavas plaukti saimniecībā: praktiski risinājumi tehnikas detaļu un aprīkojuma uzglabāšanai</title>
+      <link>https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</link>
+      <description>Lauksaimniecības uzņēmumos ikdienā tiek izmantots daudzveidīgs aprīkojums –...</description>
+      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</guid>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1382,7 +1438,7 @@
       <link>https://www.saimnieks.lv/raksts/saeimas-komisija-spriedis-par-pretrunigi-verteto-darba-likuma-izmainu-parnemsanu</link>
       <description>Saeimas Sociālo un darba lietu komisija šodien plkst. 10 sprieda par pretru...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/saeimas-komisija-spriedis-par-pretrunigi-verteto-darba-likuma-izmainu-parnemsanu</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1390,7 +1446,7 @@
       <link>https://www.saimnieks.lv/raksts/forsaid-digitalas-tehnologijas-un-maksligais-intelekts-mezu-veselibas-uzraudzibai</link>
       <description>Eiropas meži ir viens no svarīgākajiem resursiem klimata pārmaiņu mazināšan...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/forsaid-digitalas-tehnologijas-un-maksligais-intelekts-mezu-veselibas-uzraudzibai</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1398,7 +1454,7 @@
       <link>https://www.saimnieks.lv/raksts/no-ziedu-stadiem-lidz-mobilajai-diagnostikai-noskaidroti-konkursa-laukiem-but-2026-gada-uzvaretaji</link>
       <description>4. decembrī, LLKC mācību un demonstrējumu centrā “Lielozoli” norisinājās bi...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/no-ziedu-stadiem-lidz-mobilajai-diagnostikai-noskaidroti-konkursa-laukiem-but-2026-gada-uzvaretaji</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1406,7 +1462,7 @@
       <link>https://www.saimnieks.lv/raksts/paplasinas-iespejas-lauksaimniekiem-sanemt-traktortehnikas-uzraudzibas-pakalpojumus-tehnikas-turesanas-vieta</link>
       <description>Valsts tehniskās uzraudzības aģentūra (VTUA) plāno pakāpeniski paplašināt m...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/paplasinas-iespejas-lauksaimniekiem-sanemt-traktortehnikas-uzraudzibas-pakalpojumus-tehnikas-turesanas-vieta</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1414,7 +1470,7 @@
       <link>https://www.saimnieks.lv/raksts/liepaja-nakamnedel-notiks-ltrk-kurzemes-biznesa-foruma-pasakums-kurss-uz-izaugsmi</link>
       <description>Liepājā 9. decembrī notiks Latvijas Tirdzniecības un rūpniecības kameras (L...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/liepaja-nakamnedel-notiks-ltrk-kurzemes-biznesa-foruma-pasakums-kurss-uz-izaugsmi</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1422,7 +1478,7 @@
       <link>https://www.saimnieks.lv/raksts/liepaja-nakamnedel-notiks-ltrk-kurzemes-biznesa-foruma-pasakums-kurss-uz-izaugsmi</link>
       <description>VSIA “Zemkopības ministrijas nekustamie īpašumi” (ZMNĪ) Cēsu novada Liepas ...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/liepaja-nakamnedel-notiks-ltrk-kurzemes-biznesa-foruma-pasakums-kurss-uz-izaugsmi</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1430,63 +1486,7 @@
       <link>https://www.saimnieks.lv/raksts/parskatu-par-meza-apsaimniekosanas-atbalsta-intervencu-planu-var-iesniegt-e-pakalpojumu-portala</link>
       <description>Turpinot pilnveidot digitālo pakalpojumu pieejamību un ērtāku lietošanu, Va...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/parskatu-par-meza-apsaimniekosanas-atbalsta-intervencu-planu-var-iesniegt-e-pakalpojumu-portala</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
-      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
-    </item>
-    <item>
-      <title>[Saimnieks.lv] Pasaules augsnes dienā – GOOD projekta rezultāti par nezāļu ierobežošanu un augsnes veselību</title>
-      <link>https://www.saimnieks.lv/raksts/pasaules-augsnes-diena-good-projekta-rezultati-par-nezalu-ierobezosanu-un-augsnes-veselibu</link>
-      <description>Augsnes veselība ir viens no priekšnoteikumiem ilgtspējīgai lauksaimniecība...</description>
-      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/pasaules-augsnes-diena-good-projekta-rezultati-par-nezalu-ierobezosanu-un-augsnes-veselibu</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
-      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
-    </item>
-    <item>
-      <title>[Saimnieks.lv] "Agrova Baltics" ieguldījusi apmēram 20 000 eiro jaunā olu iepakojuma izstrādē un ieviešanā tirgū</title>
-      <link>https://www.saimnieks.lv/raksts/agrova-baltics-ieguldijusi-apmeram-20-000-eiro-jauna-olu-iepakojuma-izstrade-un-ieviesana-tirgu</link>
-      <description>Putnkopības un olu ražošanas uzņēmuma AS "Agrova Baltics" koncerns zīmola "...</description>
-      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/agrova-baltics-ieguldijusi-apmeram-20-000-eiro-jauna-olu-iepakojuma-izstrade-un-ieviesana-tirgu</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
-      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
-    </item>
-    <item>
-      <title>[Saimnieks.lv] Novembrī Latvijā trim savvaļas putniem konstatēta augsti patogēnā putnu gripa</title>
-      <link>https://www.saimnieks.lv/raksts/novembri-latvija-trim-savvalas-putniem-konstateta-augsti-patogena-putnu-gripa</link>
-      <description>Augsti patogēnā putnu gripa šogad novembrī Latvijā konstatēta trim savvaļas...</description>
-      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/novembri-latvija-trim-savvalas-putniem-konstateta-augsti-patogena-putnu-gripa</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
-      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
-    </item>
-    <item>
-      <title>[Saimnieks.lv] Lauksaimniekiem pieejams atlikušais marķētās dīzeļdegvielas daudzums</title>
-      <link>https://www.saimnieks.lv/raksts/lauksaimniekiem-pieejams-atlikusais-marketas-dizeldegvielas-daudzums</link>
-      <description>Lauku atbalsta dienests informē, ka no 1. decembra lauksaimnieki var iegādā...</description>
-      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/lauksaimniekiem-pieejams-atlikusais-marketas-dizeldegvielas-daudzums</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
-      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
-    </item>
-    <item>
-      <title>[Saimnieks.lv] Veterinārmedicīniskajās praksēs veicinās "eVETIS" sistēmas lietošanu</title>
-      <link>https://www.saimnieks.lv/raksts/veterinarmediciniskajas-prakses-veicinas-evetis-sistemas-lietosanu</link>
-      <description>Valdība otrdien apstiprinājusi grozījumus Ministru kabineta (MK) noteikumos...</description>
-      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/veterinarmediciniskajas-prakses-veicinas-evetis-sistemas-lietosanu</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
-      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
-    </item>
-    <item>
-      <title>[Saimnieks.lv] Dati apstiprina lietavu negatīvo ietekmi uz ziemāju sēju; lauksaimnieki aktīvi iesaistījušies 2027. gada sējumu priekšpieteikšanā</title>
-      <link>https://www.saimnieks.lv/raksts/dati-apstiprina-lietavu-negativo-ietekmi-uz-ziemaju-seju-lauksaimnieki-aktivi-iesaistijusies-2027-gada-sejumu-priekspieteiksana</link>
-      <description>Zemkopības ministrija (ZM) sadarbībā ar Lauku atbalsta dienestu ir apkopoju...</description>
-      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/dati-apstiprina-lietavu-negativo-ietekmi-uz-ziemaju-seju-lauksaimnieki-aktivi-iesaistijusies-2027-gada-sejumu-priekspieteiksana</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
-      <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
-    </item>
-    <item>
-      <title>[Saimnieks.lv] No lāpstas un muižu grāvjiem līdz mūsdienu Zaļajam darījumam. Latvijas mežu meliorācijas gadsimts</title>
-      <link>https://www.saimnieks.lv/raksts/no-lapstas-un-muizu-gravjiem-lidz-musdienu-zalajam-darijumam-latvijas-mezu-melioracijas-gadsimts</link>
-      <description>Ceturtā daļa visu Latvijas mežu ir meliorēti un tieši tur šodien aug mūsu k...</description>
-      <guid isPermaLink="true">https://www.saimnieks.lv/raksts/no-lapstas-un-muizu-gravjiem-lidz-musdienu-zalajam-darijumam-latvijas-mezu-melioracijas-gadsimts</guid>
-      <pubDate>Wed, 09 Dec 2026 07:50:28 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:13:13 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
   </channel>
