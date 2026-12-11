@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>lv</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:28:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:39:28 +0000</lastBuildDate>
     <item>
       <title>[VAKS] Bayer Pirmssezonas seminārs Vidzemē!</title>
       <link>https://www.vaks.lv/bayer-pirmssezonas-seminars-vidzeme/</link>
@@ -892,14 +892,6 @@
       <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
     </item>
     <item>
-      <title>[LLKC] Rīgā aizvadīta projekta “Fish Reconnect” atklāšanas sanāksme – partneri vienojas par turpmākajiem darbiem zivju migrācijas šķēršļu mazināšanai Bārtas/Bartuvas upes baseinā</title>
-      <link>https://llkc.lv/aktualitates/riga-aizvadita-projekta-fish-reconnect-atklasanas-sanaksme/</link>
-      <description>2026. gada 16. un 17. novembrī Rīgā, zinātniskā institūta “BIOR” telpās, norisinājās Interreg VI-A Latvijas–Lietuvas programmas 2021.–2027. gadam proj...</description>
-      <guid isPermaLink="true">https://llkc.lv/aktualitates/riga-aizvadita-projekta-fish-reconnect-atklasanas-sanaksme/</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <source url="https://llkc.lv/aktualitates/">LLKC</source>
-    </item>
-    <item>
       <title>[Agrochema] 📈Graudu tirgus 47</title>
       <link>https://www.facebook.com/agrochema.lv/posts/pfbid02rDm9eiTk5xj9JpLg3oEqssUzbEkGSWqRjLf1TGLb7HLYFCLWRRJY99n2NVjhvR9Bl</link>
       <description>📈Graudu tirgus 47. nedēļā Kviešu cena Eiropas biržā nedēļas laikā pieauga par 1,08 %, sasniedzot 233,00 EUR/t, savukārt februāra rapša kontrakts samazinājās par 1,80 % līdz 533,25 EUR/t. Latvijā jaunākie publicētie iepirkuma dati rāda daļēju cenu atkopšanos, taču pārtikas un lopbarības kviešu vidējo cenu starpība ir būtiski sarukusi. Tirgus uzmanības centrā saglabājas arī Melnās jūras eksporta riski, alternatīvo piegādes maršrutu attīstība un Krievijas un Baltkrievijas graudu tranzīta jautāju</description>
@@ -1356,17 +1348,25 @@
     <item>
       <title>[AREI] AREI pētnieces piedalās EUCARPIA graudaugu sekcijas konferencē</title>
       <link>https://www.arei.lv/lv/raksts/2026-12-10/arei-petnieces-piedalas-eucarpia-graudaugu-sekcijas-konference</link>
-      <description>AREI pētnieces piedalās EUCARPIA graudaugu sekcijas konferencē solvitasur Ce, 12/10/2026 - 13:23</description>
+      <description>AREI pētnieces piedalās EUCARPIA graudaugu sekcijas konferencē solvitasur Tr, 12/09/2026 - 13:23</description>
       <guid isPermaLink="true">https://www.arei.lv/lv/raksts/2026-12-10/arei-petnieces-piedalas-eucarpia-graudaugu-sekcijas-konference</guid>
-      <pubDate>Thu, 10 Dec 2026 11:23:20 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 11:23:20 +0000</pubDate>
       <source url="https://www.arei.lv/lv/zinas">AREI</source>
+    </item>
+    <item>
+      <title>[LLKC] LLKC saņem Izglītības un zinātnes ministrijas pieaugušo neformālās izglītības ceļojošo balvu “Saules laiva”</title>
+      <link>https://llkc.lv/aktualitates/llkc-sanem-izglitibas-un-zinatnes-ministrijas-pieauguso-neformalas-izglitibas-celojoso-balvu-saules-laiva/</link>
+      <description>Ceturtdien, 10. decembrī, godināti Izglītības un zinātnes ministrijas (IZM) pieaugušo neformālās izglītības ceļojošās balvas “Saules laiva” nominanti....</description>
+      <guid isPermaLink="true">https://llkc.lv/aktualitates/llkc-sanem-izglitibas-un-zinatnes-ministrijas-pieauguso-neformalas-izglitibas-celojoso-balvu-saules-laiva/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://llkc.lv/aktualitates/">LLKC</source>
     </item>
     <item>
       <title>[Saimnieks.lv] Noliktavas plaukti saimniecībā: praktiski risinājumi tehnikas detaļu un aprīkojuma uzglabāšanai</title>
       <link>https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</link>
       <description>Lauksaimniecības uzņēmumos ikdienā tiek izmantots daudzveidīgs aprīkojums –...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1374,7 +1374,7 @@
       <link>https://www.saimnieks.lv/raksts/latkredits-uzticami-un-atbildigi-kreditesanas-risinajumi-visa-latvija</link>
       <description>Finanšu pakalpojumu pieejamība ir būtiska gan Latvijas reģionu iedzīvotājie...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/latkredits-uzticami-un-atbildigi-kreditesanas-risinajumi-visa-latvija</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1382,7 +1382,7 @@
       <link>https://www.saimnieks.lv/raksts/mezsaimniecibas-konference-2026</link>
       <description>2026. gada 26. novembrī Salaspils koncertzālē norisinājās ikgadējā Mežsaimn...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/mezsaimniecibas-konference-2026</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1390,7 +1390,7 @@
       <link>https://www.saimnieks.lv/raksts/stabilitate-un-piesardziga-izaugsme-uznemumu-prognozes-2027-gadam</link>
       <description>Latvijas mazo un vidējo uzņēmumu (MVU) vadītāji 2027. gadā sagaida stabilu ...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/stabilitate-un-piesardziga-izaugsme-uznemumu-prognozes-2027-gadam</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1398,7 +1398,7 @@
       <link>https://www.saimnieks.lv/raksts/latvija-razotai-putnu-galai-olam-liellopu-galas-produktiem-un-galas-konserviem-paplasinatas-eksporta-iespejas-latvijas-partikas-produktu-uzraudzibas-sistema-atbilst-singapuras-prasibam</link>
       <description>Singapūra, izvērtējot Latvijas iesniegto informāciju, ir veikusi Latvijas p...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/latvija-razotai-putnu-galai-olam-liellopu-galas-produktiem-un-galas-konserviem-paplasinatas-eksporta-iespejas-latvijas-partikas-produktu-uzraudzibas-sistema-atbilst-singapuras-prasibam</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1406,7 +1406,7 @@
       <link>https://www.saimnieks.lv/raksts/zm-rosina-paplasinat-sezonas-laukstradnieku-nodokla-rezimu-biskopiba-un-siltumnicu-saimniecibas</link>
       <description>Zemkopības ministrija (ZM) iesniegusi Saeimas Budžeta un finanšu (nodokļu) ...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/zm-rosina-paplasinat-sezonas-laukstradnieku-nodokla-rezimu-biskopiba-un-siltumnicu-saimniecibas</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1414,7 +1414,7 @@
       <link>https://www.saimnieks.lv/raksts/valdiba-atlauj-pvd-uz-pieciem-gadiem-deleget-biologiskas-lauksaimniecibas-kontroli-trim-institucijam</link>
       <description>Valdība otrdien atbalstīja rīkojuma projektu, kas paredz Pārtikas un veteri...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/valdiba-atlauj-pvd-uz-pieciem-gadiem-deleget-biologiskas-lauksaimniecibas-kontroli-trim-institucijam</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1422,7 +1422,7 @@
       <link>https://www.saimnieks.lv/raksts/vai-gipsa-izmantosana-lauksaimnieciba-var-palidzet-samazinat-baltijas-juras-piesarnojumu</link>
       <description>GYPREG projekta rezultāti liecina par ģipša izmantošanas potenciālu fosfora...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/vai-gipsa-izmantosana-lauksaimnieciba-var-palidzet-samazinat-baltijas-juras-piesarnojumu</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1430,7 +1430,7 @@
       <link>https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</link>
       <description>Lauksaimniecības uzņēmumos ikdienā tiek izmantots daudzveidīgs aprīkojums –...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1438,7 +1438,7 @@
       <link>https://www.saimnieks.lv/raksts/saeimas-komisija-spriedis-par-pretrunigi-verteto-darba-likuma-izmainu-parnemsanu</link>
       <description>Saeimas Sociālo un darba lietu komisija šodien plkst. 10 sprieda par pretru...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/saeimas-komisija-spriedis-par-pretrunigi-verteto-darba-likuma-izmainu-parnemsanu</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1446,7 +1446,7 @@
       <link>https://www.saimnieks.lv/raksts/forsaid-digitalas-tehnologijas-un-maksligais-intelekts-mezu-veselibas-uzraudzibai</link>
       <description>Eiropas meži ir viens no svarīgākajiem resursiem klimata pārmaiņu mazināšan...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/forsaid-digitalas-tehnologijas-un-maksligais-intelekts-mezu-veselibas-uzraudzibai</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1454,7 +1454,7 @@
       <link>https://www.saimnieks.lv/raksts/no-ziedu-stadiem-lidz-mobilajai-diagnostikai-noskaidroti-konkursa-laukiem-but-2026-gada-uzvaretaji</link>
       <description>4. decembrī, LLKC mācību un demonstrējumu centrā “Lielozoli” norisinājās bi...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/no-ziedu-stadiem-lidz-mobilajai-diagnostikai-noskaidroti-konkursa-laukiem-but-2026-gada-uzvaretaji</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1462,7 +1462,7 @@
       <link>https://www.saimnieks.lv/raksts/paplasinas-iespejas-lauksaimniekiem-sanemt-traktortehnikas-uzraudzibas-pakalpojumus-tehnikas-turesanas-vieta</link>
       <description>Valsts tehniskās uzraudzības aģentūra (VTUA) plāno pakāpeniski paplašināt m...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/paplasinas-iespejas-lauksaimniekiem-sanemt-traktortehnikas-uzraudzibas-pakalpojumus-tehnikas-turesanas-vieta</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1470,7 +1470,7 @@
       <link>https://www.saimnieks.lv/raksts/liepaja-nakamnedel-notiks-ltrk-kurzemes-biznesa-foruma-pasakums-kurss-uz-izaugsmi</link>
       <description>Liepājā 9. decembrī notiks Latvijas Tirdzniecības un rūpniecības kameras (L...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/liepaja-nakamnedel-notiks-ltrk-kurzemes-biznesa-foruma-pasakums-kurss-uz-izaugsmi</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1478,7 +1478,7 @@
       <link>https://www.saimnieks.lv/raksts/liepaja-nakamnedel-notiks-ltrk-kurzemes-biznesa-foruma-pasakums-kurss-uz-izaugsmi</link>
       <description>VSIA “Zemkopības ministrijas nekustamie īpašumi” (ZMNĪ) Cēsu novada Liepas ...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/liepaja-nakamnedel-notiks-ltrk-kurzemes-biznesa-foruma-pasakums-kurss-uz-izaugsmi</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1486,7 +1486,7 @@
       <link>https://www.saimnieks.lv/raksts/parskatu-par-meza-apsaimniekosanas-atbalsta-intervencu-planu-var-iesniegt-e-pakalpojumu-portala</link>
       <description>Turpinot pilnveidot digitālo pakalpojumu pieejamību un ērtāku lietošanu, Va...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/parskatu-par-meza-apsaimniekosanas-atbalsta-intervencu-planu-var-iesniegt-e-pakalpojumu-portala</guid>
-      <pubDate>Thu, 10 Dec 2026 11:28:06 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 04:39:28 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
   </channel>
