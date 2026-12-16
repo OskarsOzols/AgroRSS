@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>lv</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:35:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:03:14 +0000</lastBuildDate>
     <item>
       <title>[VAKS] Bayer Pirmssezonas seminārs Vidzemē!</title>
       <link>https://www.vaks.lv/bayer-pirmssezonas-seminars-vidzeme/</link>
@@ -867,14 +867,6 @@
       <source url="https://www.facebook.com/AgTechLV/">AgTech LV</source>
     </item>
     <item>
-      <title>[LLKC] Diskusijā “Kāpēc bioloģiski?” meklē atbildes par ārstniecības augu kvalitāti un nozīmi</title>
-      <link>https://llkc.lv/aktualitates/diskusija-kapec-biologiski-mekle-atbildes-par-arstniecibas-augu-kvalitati-un-nozimi/</link>
-      <description>Vai viss dabīgais patiešām ir veselīgs? Kāpēc ārstniecības augu produktu izvēlē svarīga ir to izcelsme, kvalitāte un bioloģiskā sertifikācija? Un kā a...</description>
-      <guid isPermaLink="true">https://llkc.lv/aktualitates/diskusija-kapec-biologiski-mekle-atbildes-par-arstniecibas-augu-kvalitati-un-nozimi/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://llkc.lv/aktualitates/">LLKC</source>
-    </item>
-    <item>
       <title>[Agerona Latvija] 🌾 Šosezon uzsākām sadarbību ar “BSS Group” — neatkarīgu kravu inspekcijas uzņēmumu, kura saknes rodamas Ukrainā</title>
       <link>https://www.facebook.com/agerona.latvija/posts/pfbid02QpJZCfyUvGKdy8nQY9z62fiP6LU78ZeMrbWuZizgToXNJ5jupMMrkd9ej9MMcAaNl</link>
       <description>🌾 Šosezon uzsākām sadarbību ar “BSS Group” — neatkarīgu kravu inspekcijas uzņēmumu, kura saknes rodamas Ukrainā. Tas ir ieguvis GAFTA un FOSFA akreditāciju, un uz tā veikto pārbaužu rezultātiem varam paļauties gan mēs, gan mūsu pircēji. Kopā ar Agerona valdes locekli Jaroslavu Orbidānu viesojāmies uzņēmuma laboratorijā Rīgā. Mūs uzņēma “BSS Group” vadītājs Andriy Yefimov, “BSS Baltics” līdzīpašnieks Artur Spektor un kvalitātes vadītāja Valeriia Derhelova. Laboratorijas speciālistes parādīja, k</description>
@@ -913,14 +905,6 @@
       <guid isPermaLink="true">https://www.facebook.com/reel/1132511092921578/</guid>
       <pubDate>Tue, 01 Dec 2026 17:00:37 +0000</pubDate>
       <source url="https://www.facebook.com/AgTechLV/">AgTech LV</source>
-    </item>
-    <item>
-      <title>[LLKC] Iznācis “Lauku Lapas” decembra numurs</title>
-      <link>https://llkc.lv/aktualitates/iznacis-lauku-lapas-decembra-numurs-2/</link>
-      <description>LLKC informatīvā izdevuma “Lauku Lapa” decembra numurā informējam par izstrādātajām “Vadlīnijām ilgtspējas mērķu sasniegšanai lauksaimniecībā Latvijā”...</description>
-      <guid isPermaLink="true">https://llkc.lv/aktualitates/iznacis-lauku-lapas-decembra-numurs-2/</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://llkc.lv/aktualitates/">LLKC</source>
     </item>
     <item>
       <title>[AgTech LV] 🚜 AGTECH mājaslapa jaunā izskatā</title>
@@ -1024,14 +1008,6 @@
       <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid0CZ8NQtQAyHt3wwnXgAV3RZ5weByTbTiJAek5HRxmHpmCvag5zjFELwYvcMAZ9aAkl</guid>
       <pubDate>Sat, 05 Dec 2026 08:00:06 +0000</pubDate>
       <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
-    </item>
-    <item>
-      <title>[LLKC] No ziedu stādiem līdz mobilajai diagnostikai – noskaidroti konkursa “Laukiem būt!” 2026. gada uzvarētāji</title>
-      <link>https://llkc.lv/aktualitates/no-ziedu-stadiem-lidz-mobilajai-diagnostikai-noskaidroti-konkursa-laukiem-but-2026-gada-uzvaretaji/</link>
-      <description>Piektdien, 4. decembrī, LLKC mācību un demonstrējumu centrā “Lielozoli” norisinājās biznesa ideju konkursa “Laukiem būt!” 2026. gada fināls. Tajā devi...</description>
-      <guid isPermaLink="true">https://llkc.lv/aktualitates/no-ziedu-stadiem-lidz-mobilajai-diagnostikai-noskaidroti-konkursa-laukiem-but-2026-gada-uzvaretaji/</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://llkc.lv/aktualitates/">LLKC</source>
     </item>
     <item>
       <title>[LLKC] ES izstrādā siltumnīcefekta gāzu emisiju samazināšanas sertifikācijas metodoloģiju</title>
@@ -1350,11 +1326,35 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
     </item>
     <item>
+      <title>[LLKC] Zivsaimniecības konferencē iezīmēti nozares attīstības mērķi līdz 2034. gadam</title>
+      <link>https://llkc.lv/aktualitates/zivsaimniecibas-konference-iezimeti-nozares-attistibas-merki-lidz-2034-gadam/</link>
+      <description>10. decembrī norisinājās Zivsaimniecības konference “Zivsaimniecības nākotne – nozares mērķi un izaicinājumi 2034. gadam”, kurā valsts pārvaldes un no...</description>
+      <guid isPermaLink="true">https://llkc.lv/aktualitates/zivsaimniecibas-konference-iezimeti-nozares-attistibas-merki-lidz-2034-gadam/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://llkc.lv/aktualitates/">LLKC</source>
+    </item>
+    <item>
+      <title>[LLKC] Aicinām lauksaimniekus piedalīties aptaujā par dabas risku radītajiem bojājumiem sējumos un stādījumos</title>
+      <link>https://llkc.lv/aktualitates/aicinam-lauksaimniekus-piedalities-aptauja-par-dabas-risku-raditajiem-bojajumiem-sejumos-un-stadijumos/</link>
+      <description>LLKC sadarbībā ar partneriem īsteno Eiropas inovāciju projektu, kura ietvaros tiek apkopota lauksaimnieku pieredze par dabas risku radītiem bojājumiem...</description>
+      <guid isPermaLink="true">https://llkc.lv/aktualitates/aicinam-lauksaimniekus-piedalities-aptauja-par-dabas-risku-raditajiem-bojajumiem-sejumos-un-stadijumos/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://llkc.lv/aktualitates/">LLKC</source>
+    </item>
+    <item>
+      <title>[LLKC] Iznācis žurnāla “Latvijas Lopkopis” decembra numurs</title>
+      <link>https://llkc.lv/aktualitates/iznacis-zurnala-latvijas-lopkopis-decembra-numurs/</link>
+      <description>Žurnāla “Latvijas Lopkopis” decembra numurā stāstām par vienu no modernākajiem lauksaimniecības uzņēmumiem Latvijā – AS “Pampāļi”, kas 2026. gadā saņē...</description>
+      <guid isPermaLink="true">https://llkc.lv/aktualitates/iznacis-zurnala-latvijas-lopkopis-decembra-numurs/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://llkc.lv/aktualitates/">LLKC</source>
+    </item>
+    <item>
       <title>[Saimnieks.lv] Noliktavas plaukti saimniecībā: praktiski risinājumi tehnikas detaļu un aprīkojuma uzglabāšanai</title>
       <link>https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</link>
       <description>Lauksaimniecības uzņēmumos ikdienā tiek izmantots daudzveidīgs aprīkojums –...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1362,7 +1362,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/latkredits-uzticami-un-atbildigi-kreditesanas-risinajumi-visa-latvija</link>
       <description>Finanšu pakalpojumu pieejamība ir būtiska gan Latvijas reģionu iedzīvotājie...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/latkredits-uzticami-un-atbildigi-kreditesanas-risinajumi-visa-latvija</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1370,7 +1370,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/decembri-gaidams-vel-viens-procentu-likmju-kapums-ko-sagaidit-2027-gada</link>
       <description>Eiropas Centrālā banka (ECB) 17. decembrī aizvadīs šī gada pēdējo monetārās...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/decembri-gaidams-vel-viens-procentu-likmju-kapums-ko-sagaidit-2027-gada</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1378,7 +1378,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/pazinojums-par-meza-un-saistito-nozaru-attistibas-pamatnostadnu-strategiska-ietekmes-uz-vidi-novertejuma-precizeta-vides-parskata-iesniegsanu-valsts-vides-dienesta</link>
       <description>Zemkopības ministrija ir aktualizējusi nacionāla līmeņa plānošanas dokument...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/pazinojums-par-meza-un-saistito-nozaru-attistibas-pamatnostadnu-strategiska-ietekmes-uz-vidi-novertejuma-precizeta-vides-parskata-iesniegsanu-valsts-vides-dienesta</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1386,7 +1386,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/cukgalas-cena-latvija-oktobri-samazinajusies-par-11</link>
       <description>Latvijā cūkgaļas cena šogad oktobrī bija 154,51 eiro par 100 kilogramiem, k...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/cukgalas-cena-latvija-oktobri-samazinajusies-par-11</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1394,7 +1394,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/ek-ierosina-augstakus-majputnu-labturibas-standartus</link>
       <description>Eiropas Komisija (EK) ierosina modernizēt lauku saimniecībās turēto dzīvnie...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/ek-ierosina-augstakus-majputnu-labturibas-standartus</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1402,7 +1402,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/afrikas-cuku-meris-pagajusaja-nedela-konstatets-51-mezacukai</link>
       <description>Āfrikas cūku mēris (ĀCM) pagājušajā nedēļā Latvijā konstatēts 51 mežacūkai,...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/afrikas-cuku-meris-pagajusaja-nedela-konstatets-51-mezacukai</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1410,7 +1410,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/premjers-no-putras-sagaida-razosanas-un-vietejas-parstrades-apjomu-palielinasanu</link>
       <description>Ministru prezidents Andris Kulbergs (AS) no zemkopības ministra Edgara Putr...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/premjers-no-putras-sagaida-razosanas-un-vietejas-parstrades-apjomu-palielinasanu</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1418,7 +1418,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/majputniem-salnava-konstateta-augsti-patogena-putnu-gripa</link>
       <description>Ludzas novada Salnavā piemājas saimniecībā ar dažādu sugu aptuveni 45 mājpu...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/majputniem-salnava-konstateta-augsti-patogena-putnu-gripa</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1426,7 +1426,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/kadu-juridisko-formu-izveleties-lauksaimniekam</link>
       <description>Kādu juridisko formu – zemnieku saimniecība, individuālais komersants, sabi...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/kadu-juridisko-formu-izveleties-lauksaimniekam</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1434,7 +1434,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/ka-pardot-lizinga-esosu-auto-vai-tehniku</link>
       <description>Lauksaimniecībā un mežsaimniecībā uzņēmumu veiksmīga darbība un attīstība l...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/ka-pardot-lizinga-esosu-auto-vai-tehniku</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1442,7 +1442,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/zs-gudriki-par-saimniekosanu-zem-juras-limena-un-akmenaino-augsni</link>
       <description>Dienvidkurzemes vēji, Liepājas ezera tuvums un akmeņainā Otaņķu pagasta zem...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/zs-gudriki-par-saimniekosanu-zem-juras-limena-un-akmenaino-augsni</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1450,7 +1450,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/pasaules-piena-tirgu-paradas-stabilizacijas-pazimes</link>
       <description>IFCN pētnieku 2026. gada 25. novembra sanāksmē sniegtais tirgus vērtējums l...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/pasaules-piena-tirgu-paradas-stabilizacijas-pazimes</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1458,7 +1458,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/toposaja-izzinas-taka-palsu-purva-vares-iepazit-purva-atjaunosanas-darbus</link>
       <description>AS “Latvijas valsts meži” (LVM) uzsākusi apjomīgas tūrisma infrastruktūras ...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/toposaja-izzinas-taka-palsu-purva-vares-iepazit-purva-atjaunosanas-darbus</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1466,7 +1466,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/ziemas-vakari-ligatnes-dabas-takas-zveru-verosana-tumsa</link>
       <description>Dabas aizsardzības pārvaldes Līgatnes dabas takās (LDT) četras ziemas nedēļ...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/ziemas-vakari-ligatnes-dabas-takas-zveru-verosana-tumsa</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1474,7 +1474,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/no-12janvara-lad-eps-vairs-nevares-pieslegties-ar-lietotajvardu-un-paroli</link>
       <description>No 12. janvāra Lauku atbalsta dienesta Vienotajai elektroniskajai pieteikša...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/no-12janvara-lad-eps-vairs-nevares-pieslegties-ar-lietotajvardu-un-paroli</guid>
-      <pubDate>Wed, 16 Dec 2026 02:33:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:03:14 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
   </channel>
