@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>lv</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:18:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:40:00 +0000</lastBuildDate>
     <item>
       <title>[VAKS] Bayer Pirmssezonas seminārs Vidzemē!</title>
       <link>https://www.vaks.lv/bayer-pirmssezonas-seminars-vidzeme/</link>
@@ -170,14 +170,6 @@
       <source url="https://www.vaks.lv/jaunumi-un-pasakumi/">VAKS</source>
     </item>
     <item>
-      <title>[Scandagra] Minerālmēslu tirgus apskats un lauku monitorings</title>
-      <link>https://www.scandagra.lv/aktualitātes/mineralmeslu-tirgus-apskats-un-lauku-monitorings-2/</link>
-      <description>Tirgus tendences un lauku monitorings uz 05.06.2026.</description>
-      <guid isPermaLink="true">https://www.scandagra.lv/aktualitātes/mineralmeslu-tirgus-apskats-un-lauku-monitorings-2/</guid>
-      <pubDate>Fri, 05 Jun 2026 00:00:00 +0000</pubDate>
-      <source url="https://www.scandagra.lv/aktualit%C4%81tes/">Scandagra</source>
-    </item>
-    <item>
       <title>[LBLA] IUB lēmums izgaismo problēmas ēdināšanā – bioloģisko zemnieku vārdi iepirkumos, bet bioloģisko produktu bērnu šķīvjos nav</title>
       <link>https://www.lbla.lv/iub-lemums-izgaismo-problemas-edinasana-biologisko-zemnieku-vardi-iepirkumos-bet-biologisko-produktu-bernu-skivjos-nav</link>
       <description>Latvijas Bioloģiskās lauksaimniecības asociācija (LBLA) ar bažām vērtē Iepirkumu uzraudzības biroja (IUB) lēmumu attiecībā uz Rīgas skolu ēdināšanas iepirkumu, kurā par nepamatotiem atzīti vairāki kritēriji, kas bija vērsti uz vietējo un bioloģisko produktu izmantošanas veicināšanu. Šis lēmums samazina iespējas publiskajā … ⇒</description>
@@ -202,28 +194,12 @@
       <source url="https://www.linasagro.lv/agro-zinas">Linas Agro</source>
     </item>
     <item>
-      <title>[Scandagra] Valmieras graudu punkta atklāšana</title>
-      <link>https://www.scandagra.lv/aktualitātes/valmieras-graudu-punkta-atklasana/</link>
-      <description>Uzzini vairāk un piesaki dalību! 👇</description>
-      <guid isPermaLink="true">https://www.scandagra.lv/aktualitātes/valmieras-graudu-punkta-atklasana/</guid>
-      <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
-      <source url="https://www.scandagra.lv/aktualit%C4%81tes/">Scandagra</source>
-    </item>
-    <item>
       <title>[VAKS] Graudu aktualitātes – Jūlijs 2026</title>
       <link>https://www.vaks.lv/graudu-aktualitates-julijs-2026/</link>
       <description>The post Graudu aktualitātes – Jūlijs 2026 appeared first on VAKS .</description>
       <guid isPermaLink="true">https://www.vaks.lv/graudu-aktualitates-julijs-2026/</guid>
       <pubDate>Fri, 10 Jul 2026 14:02:48 +0000</pubDate>
       <source url="https://www.vaks.lv/jaunumi-un-pasakumi/">VAKS</source>
-    </item>
-    <item>
-      <title>[Scandagra] Jauns graudu pieņemšanas punkts Valmierā</title>
-      <link>https://www.scandagra.lv/aktualitātes/jauns-graudu-pienemsanas-punkts-valmiera/</link>
-      <description>Paplašinām savu darbību Vidzemē, atklājot jaunu graudu pieņemšanas punktu Valmierā</description>
-      <guid isPermaLink="true">https://www.scandagra.lv/aktualitātes/jauns-graudu-pienemsanas-punkts-valmiera/</guid>
-      <pubDate>Tue, 21 Jul 2026 00:00:00 +0000</pubDate>
-      <source url="https://www.scandagra.lv/aktualit%C4%81tes/">Scandagra</source>
     </item>
     <item>
       <title>[LBLA] Pākšaugu audzēšanas potenciāls bioloģiskajās saimniecībās – eksperti un lauksaimnieki tiekas ZS “Kaņepītes”</title>
@@ -242,12 +218,36 @@
       <source url="https://www.vaks.lv/jaunumi-un-pasakumi/">VAKS</source>
     </item>
     <item>
-      <title>[Scandagra] Valmieras graudu pieņemšanas punkts ir uzsācis graudu pieņemšanu!</title>
-      <link>https://www.scandagra.lv/aktualitātes/valmieras-graudu-pienemsanas-punkts-ir-uzsacis-graudu-pienemsanu/</link>
-      <description>Darba laiks katru dienu 8:00 - 20:00</description>
-      <guid isPermaLink="true">https://www.scandagra.lv/aktualitātes/valmieras-graudu-pienemsanas-punkts-ir-uzsacis-graudu-pienemsanu/</guid>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 +0000</pubDate>
-      <source url="https://www.scandagra.lv/aktualit%C4%81tes/">Scandagra</source>
+      <title>[Bayer CropScience Latvija] Cik lielu atšķirību ražā var radīt pareizi izvēlēta tehnoloģija un hibrīds</title>
+      <link>https://www.facebook.com/reel/1840895676897478/</link>
+      <description>Cik lielu atšķirību ražā var radīt pareizi izvēlēta tehnoloģija un hibrīds? 👉Tieši par to šajā video runājam ar saimnieku. Apspriežam šīs sezonas rapša ražu, audzēšanas tehnoloģijas, DEKALB hibrīdu sniegumu un eļļas saturu sēklās. Reāli rezultāti, praktiska pieredze un secinājumi pēc pirmajām ražas kravām. 🎥 Skaties video un uzzini, kas šosezon saimniekam Ventspils novadā deva vislabāko rezultātu! Šķirne DK EXCENTRIC pieejama pie @Agrochema Latvia un var būt arī Tava izvēle šoruden. 🌾Izvēli</description>
+      <guid isPermaLink="true">https://www.facebook.com/reel/1840895676897478/</guid>
+      <pubDate>Wed, 05 Aug 2026 14:58:09 +0000</pubDate>
+      <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
+    </item>
+    <item>
+      <title>[Bayer CropScience Latvija] 🌾 Beidzot ir tas brīdis, uz kuru strādāts visu gadu – rapša kulšana</title>
+      <link>https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid0FGwPjvC1fPATWzDuE5ULoJfSSC4PoqKMSQtSRbKFMt8ZYs6ktZ3fwcUSgDvURpdYl</link>
+      <description>🌾 Beidzot ir tas brīdis, uz kuru strādāts visu gadu – rapša kulšana! Latvijā pirmie DEKALB® rapša lauki jau ir nokulti. Vienā pusē kombaini rūc pilnā sparā, citviet vēl tikai gaida īsto kulšanas brīdi. 👉Pirmais jaudīgais rezultāts jau ir klāt – Dobeles novadā DK EXCITED sasniedzis 4,7 t/ha! 👏 Tas ir lielisks apliecinājums tam, ko dod pareiza šķirnes izvēle, saimnieka darbs un arī nedaudz veiksmes ar laikapstākļiem. 📩 Ja Tavā saimniecībā DEKALB® rapsis jau nokults, atsūti mums šķirnes nosaukumu</description>
+      <guid isPermaLink="true">https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid0FGwPjvC1fPATWzDuE5ULoJfSSC4PoqKMSQtSRbKFMt8ZYs6ktZ3fwcUSgDvURpdYl</guid>
+      <pubDate>Fri, 07 Aug 2026 13:52:23 +0000</pubDate>
+      <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
+    </item>
+    <item>
+      <title>[Bayer CropScience Latvija] 📍Bauskas novada saimniecības atsauksme par DEKALB® šķirni:</title>
+      <link>https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid032Fe3KpeNCCm7dUUTZ9WL2BBEvjpAeLo4WdcYUnAqW7QNqd77SDgJ66oNc2xX9NDrl</link>
+      <description>📍Bauskas novada saimniecības atsauksme par DEKALB® šķirni: Šosezon šķirne DK Expose deva vislabāko ražu saimniecībā – vidēji 4,25 t/ha. Atsevišķos laukos šķirne uzrādīja ļoti labus rezultātus, pat augstāku ražu par 4,25 t/ha. Patīkami pārsteidza vienmērīgā un savlaicīgā nogatavošanās, kā arī augstais eļļas saturs – 46% un vairāk. 👉Ar sasniegto rezultātu saimniecība ir ļoti apmierināta, un mums zināms, ka DK Expose jau tiek sēta arī nākamajai sezonai šajā saimniecībā. Šajā rudenī šķirne DK Expos</description>
+      <guid isPermaLink="true">https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid032Fe3KpeNCCm7dUUTZ9WL2BBEvjpAeLo4WdcYUnAqW7QNqd77SDgJ66oNc2xX9NDrl</guid>
+      <pubDate>Sat, 08 Aug 2026 09:07:55 +0000</pubDate>
+      <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
+    </item>
+    <item>
+      <title>[Bayer CropScience Latvija] 🌱 Sēja ir vairāk nekā tikai darbs tīrumā — tā ir saruna ar zemi, rūpes par to un ticība nākotnei</title>
+      <link>https://www.facebook.com/reel/1776376870169220/</link>
+      <description>🌱 Sēja ir vairāk nekā tikai darbs tīrumā — tā ir saruna ar zemi, rūpes par to un ticība nākotnei. Tieši ar šo sajūtu šoruden iesēts nākamā gada DEKALB demo ziemas rapša lauks. Ar prieku atskatāmies uz sējas brīdi, jo kopumā iesēti 17 ziemas rapšu hibrīdi salīdzināšanai. 🌼🌼🌼 No tiem 4 ir pavisam jauni hibrīdi, kurus varēsim iepazīt nākamā gada BAYER FOKUSĀ. Tāpat arī apskatīsim tagad tirgū pieejamos jaunumus — DK EXAGRIS, DK EXANTRA, DK EXIRIS, DK EXSPRINT un DK PLENER. Atliek uzticēt iesēto z</description>
+      <guid isPermaLink="true">https://www.facebook.com/reel/1776376870169220/</guid>
+      <pubDate>Thu, 20 Aug 2026 13:48:54 +0000</pubDate>
+      <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
     </item>
     <item>
       <title>[Linas Agro] Lauksaimnieki arvien biežāk izvēlas organisko mēslojumu: tas ir izdevīgs gan augsnei, gan videi</title>
@@ -258,14 +258,6 @@
       <source url="https://www.linasagro.lv/agro-zinas">Linas Agro</source>
     </item>
     <item>
-      <title>[Scandagra] Lauku apskats</title>
-      <link>https://www.scandagra.lv/aktualitātes/lauku-apskats/</link>
-      <description>Augusta vidus 2026</description>
-      <guid isPermaLink="true">https://www.scandagra.lv/aktualitātes/lauku-apskats/</guid>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-      <source url="https://www.scandagra.lv/aktualit%C4%81tes/">Scandagra</source>
-    </item>
-    <item>
       <title>[Linas Agro] Kviešu šķirņu maisījumi – aktuāla alternatīva zemniekiem, izvēloties sertificētu sēklu</title>
       <link>https://www.linasagro.lv/agro-zinas/kviesu-skirnu-maisijumi-arvien-aktualaka-alternativa-zemniekiem-klimata-parmainu-konteksta</link>
       <description>Mainīgais klimats piespiež zemniekus meklēt risinājumus, kas palīdz uzturēt stabilas ražas un graudu kvalitāti. Viena no šādām alternatīvām ir ziemas kviešu šķirņu maisījumi. Šī salīdzinoši jaunā pieeja mūsu tirgū ļauj saimniecībām efektīvāk pārvaldīt riskus un sasniegt labākus rezultātus dažādos dabas apstākļos.</description>
@@ -274,11 +266,11 @@
       <source url="https://www.linasagro.lv/agro-zinas">Linas Agro</source>
     </item>
     <item>
-      <title>[Bayer CropScience Latvija] Kad klients jau atradis citu selekcionāru… 😅🌾</title>
-      <link>https://www.facebook.com/reel/1962059537805222/</link>
-      <description>Kad klients jau atradis citu selekcionāru… 😅🌾 Sezonas karstumā pasmaidām arī par sociālo tīklu trendiem — un šo izmēģinājām paši! 😄 Jo viena lieta nemainās: izvēlies pārbaudītu, sēj ar pārliecību! 🌱 Un, ja klients jau aizdevies pie cita — nekas! Arī viņu atradīsim. 😉 Lai humorīga piektdiena un veiksmīgs sējas laiks! ☀️🌾 #Dekalb #humors</description>
-      <guid isPermaLink="true">https://www.facebook.com/reel/1962059537805222/</guid>
-      <pubDate>Fri, 28 Aug 2026 09:04:59 +0000</pubDate>
+      <title>[Bayer CropScience Latvija] Vai arī jūsu ziemas rapša sējumos parādījušies labības sārņaugi vai īsmūža viendīgļlapju nezāles</title>
+      <link>https://www.facebook.com/reel/29304213755834162/</link>
+      <description>Vai arī jūsu ziemas rapša sējumos parādījušies labības sārņaugi vai īsmūža viendīgļlapju nezāles? 🚜 Targa®️ Super Targa®️ Super ir sistēmas iedarbības herbicīds, kas efektīvi ierobežo gan viengadīgās, gan daudzgadīgās viendīgļlapju nezāles. Deva: 0,75 – 1,25 l/ha. ✅ Lielāka efektivitāte pret ložņu vārpatu: 1,5 – 2,0 l/ha (atkarībā no nezāļu blīvuma un attīstības stadijas). 🚜 Achiba®️ Achiba®️ arī ir sistēmas iedarbības herbicīds ar Bayer oriģinālformulāciju, kas palīdzēs atbrīvoties no nevēl</description>
+      <guid isPermaLink="true">https://www.facebook.com/reel/29304213755834162/</guid>
+      <pubDate>Thu, 27 Aug 2026 09:48:12 +0000</pubDate>
       <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
     </item>
     <item>
@@ -291,9 +283,9 @@
     </item>
     <item>
       <title>[Bayer CropScience Latvija] Laiks sēt gudrību jaunajā mācību gadā — lai zināšanas iedvesmo</title>
-      <link>https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid02bwJG3dSRsbanSdRbv8N5MdvMoYQzWrhwGha5drMkCBn3KsrPDfrKw8Ek5BGBHrVkl</link>
+      <link>https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid0YDW4qKYLCromGe2kD5UXERAabvhmCVoX1vzrHAFxaAB4aoBSELPMAZH3SZkdgDWpl</link>
       <description>Laiks sēt gudrību jaunajā mācību gadā — lai zināšanas iedvesmo!💚 Vēlam skolēniem sēt zināšanas ar prieku un mīlestību, pacietība un darbs tās pārvērtīs par spožām iespējām visai dzīvei.🙃 Lai 1. septembris visiem sirsnīgs, ģimenisks un prieka pilns! 😉🫶</description>
-      <guid isPermaLink="true">https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid02bwJG3dSRsbanSdRbv8N5MdvMoYQzWrhwGha5drMkCBn3KsrPDfrKw8Ek5BGBHrVkl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid0YDW4qKYLCromGe2kD5UXERAabvhmCVoX1vzrHAFxaAB4aoBSELPMAZH3SZkdgDWpl</guid>
       <pubDate>Tue, 01 Sep 2026 05:10:03 +0000</pubDate>
       <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
     </item>
@@ -314,18 +306,10 @@
       <source url="https://www.linasagro.lv/agro-zinas">Linas Agro</source>
     </item>
     <item>
-      <title>[Bayer CropScience Latvija] 💙 Sirsnīgi sveicam Tēva dienā</title>
-      <link>https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid02vHLEiDpcyXRbnGsJDKY9hsCgQPXhSZKRJty57XdKYrz2JxN8cuBefWUSJHHwXLNsl</link>
-      <description>💙 Sirsnīgi sveicam Tēva dienā! 😉 Šī ir īpaša diena, lai pateiktos tētiem par rūpēm, spēku, atbalstu un iedvesmu, ko viņi sniedz ik dienu. Novēlam visiem tētiem skaistus kopābūšanas mirkļus, siltus apskāvienus un daudz priecīgu brīžu kopā ar saviem mīļajiem!🤗</description>
-      <guid isPermaLink="true">https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid02vHLEiDpcyXRbnGsJDKY9hsCgQPXhSZKRJty57XdKYrz2JxN8cuBefWUSJHHwXLNsl</guid>
-      <pubDate>Sun, 13 Sep 2026 13:56:52 +0000</pubDate>
-      <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
-    </item>
-    <item>
       <title>[BASF Agricultural Solutions] 🌾 3 vienkārši soļi, kā samazināt saimniecības izmaksas šoruden ar AGRO MILES</title>
-      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid022PHPrHpMFf7R6Z6hPj5CAbpW6YHT6RJbzaJt93UpFg7T7TLe1D3UTEeLbdv4mMiHl</link>
+      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0364a6jpUSHa1rSzc3XUvk1mV1vi7io3mzeQiDbZPu4jzho5QbSPMmA5tBceTAHnPnl</link>
       <description>🌾 3 vienkārši soļi, kā samazināt saimniecības izmaksas šoruden ar AGRO MILES! Ja šogad esi iegādājies BASF produktus un reģistrējies lojalitātes programmā AGRO MILES, Tu jau esi uzkrājis lojalitātes punktus. Tagad ir īstais brīdis izmantot uzkrātos punktus un iegādāties BASF produktus rudens sezonai! 1️⃣ Reģistrē pavadzīmes Pievieno AGRO MILES platformā visas šogad iegādāto BASF produktu pavadzīmes un saņem punktus par pirkumiem. 2️⃣ Pārbaudi savu punktu uzkrājumu Noskaidro, cik punktu esi uzk</description>
-      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid022PHPrHpMFf7R6Z6hPj5CAbpW6YHT6RJbzaJt93UpFg7T7TLe1D3UTEeLbdv4mMiHl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0364a6jpUSHa1rSzc3XUvk1mV1vi7io3mzeQiDbZPu4jzho5QbSPMmA5tBceTAHnPnl</guid>
       <pubDate>Tue, 15 Sep 2026 06:30:01 +0000</pubDate>
       <source url="https://www.facebook.com/BASFAgriculturalSolutionsLV/">BASF Agricultural Solutions</source>
     </item>
@@ -338,36 +322,20 @@
       <source url="https://www.linasagro.lv/agro-zinas">Linas Agro</source>
     </item>
     <item>
-      <title>[Scandagra] Lauka apskats</title>
-      <link>https://www.scandagra.lv/aktualitātes/lauka-apskats/</link>
-      <description>Pārmitri lauki, nevienmērīgs ziemas rapsis un ziemāju sējas izaicinājumi. Novērojumi līdz 16.09.2026.</description>
-      <guid isPermaLink="true">https://www.scandagra.lv/aktualitātes/lauka-apskats/</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://www.scandagra.lv/aktualit%C4%81tes/">Scandagra</source>
-    </item>
-    <item>
       <title>[BASF Agricultural Solutions] ❓ Kā šoruden izvēlēties pareizo augšanas regulēšanas stratēģiju dažādas attīstības rapša sējumiem</title>
-      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02vTbehGmSF8CM2rJZeXGSaD1zCmTMdBhFEjVeG8FFvR3sdgv8EWSRMDNAoryjPjCGl</link>
+      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0rjoTUxsLaKW2qEB7EDQu1JHELaNqEvPG8Vs7Du23ksE3CxRhysJka8DmKnwmqq4Gl</link>
       <description>❓ Kā šoruden izvēlēties pareizo augšanas regulēšanas stratēģiju dažādas attīstības rapša sējumiem? Šogad rapša attīstība daudzviet ir nevienmērīga pat vienas saimniecības ietvaros. Tāpēc īpaši svarīgi ir izvērtēt sējuma stāvokli un pieņemt lēmumus, kas palīdzēs augiem veiksmīgi pārziemot un saglabāt ražas potenciālu. ✅ Kad ir piemērotākais brīdis augšanas regulēšanai? ✅ Kā pielāgot risinājumu atšķirīgi attīstītiem sējumiem? ✅ Kāpēc augšanas punkta novietojumam ir tik liela nozīme sekmīgai pārz</description>
-      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02vTbehGmSF8CM2rJZeXGSaD1zCmTMdBhFEjVeG8FFvR3sdgv8EWSRMDNAoryjPjCGl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0rjoTUxsLaKW2qEB7EDQu1JHELaNqEvPG8Vs7Du23ksE3CxRhysJka8DmKnwmqq4Gl</guid>
       <pubDate>Fri, 18 Sep 2026 15:01:43 +0000</pubDate>
       <source url="https://www.facebook.com/BASFAgriculturalSolutionsLV/">BASF Agricultural Solutions</source>
     </item>
     <item>
       <title>[BASF Agricultural Solutions] ❓ Verticilārā vīte: cik izplatīta tā patiesībā ir rapša laukos Latvijā</title>
-      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid029mPQSkNtTjoRg3haMbFwf6RCigcVAfPJJwUp7TZuNyr8RHBkN41PZ4hJAGP9D85el</link>
+      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid063bDESUno8p2uadegZXj9a4LPumij1PT7Jau3Cup11MDjFevX3DLuCnaqKnHDc5ql</link>
       <description>❓ Verticilārā vīte: cik izplatīta tā patiesībā ir rapša laukos Latvijā? Slimības ierosinātājs atrodas augsnē un rapša saknes var inficēt jau rudenī, savukārt redzamākās sekas bieži parādās tikai vēlāk sezonā. 🔎BASF veiktajā monitoringā sadarbībā ar VAAD Nacionālo fitosanitāro laboratoriju verticilārā vīte tika konstatēta visos analizētajos rapša paraugos! ✅ Kā ierobežot slimības izplatību? ✅ Kādus profilakses pasākumus plānot jau rudenī? ✅ Kā pasargāt ražas potenciālu? 📖 Uzziniet vairāk BASF a</description>
-      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid029mPQSkNtTjoRg3haMbFwf6RCigcVAfPJJwUp7TZuNyr8RHBkN41PZ4hJAGP9D85el</guid>
+      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid063bDESUno8p2uadegZXj9a4LPumij1PT7Jau3Cup11MDjFevX3DLuCnaqKnHDc5ql</guid>
       <pubDate>Mon, 21 Sep 2026 05:30:03 +0000</pubDate>
       <source url="https://www.facebook.com/BASFAgriculturalSolutionsLV/">BASF Agricultural Solutions</source>
-    </item>
-    <item>
-      <title>[Scandagra] Kas ir CBAM un kāpēc tas ietekmē mēslojuma cenu?</title>
-      <link>https://www.scandagra.lv/aktualitātes/kas-ir-cbam-un-kapec-tas-ietekme-meslojuma-cenu/</link>
-      <description>Aleksandrs Katiševs par gaidāmām pārmaiņām minerālmēslu tirgū</description>
-      <guid isPermaLink="true">https://www.scandagra.lv/aktualitātes/kas-ir-cbam-un-kapec-tas-ietekme-meslojuma-cenu/</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-      <source url="https://www.scandagra.lv/aktualit%C4%81tes/">Scandagra</source>
     </item>
     <item>
       <title>[Linas Agro] Risku mazināšana lauksaimniecībā sākas ar sēklas izvēli</title>
@@ -402,28 +370,28 @@
       <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
     </item>
     <item>
-      <title>[Bayer CropScience Latvija] 🌱 TILMOR®️ – tas ir divējāds ieguvums: sistēmas iedarbības fungicīds ar ārstējošu un aizsargājošu iedarbību, kas vienlaikus darbojas arī kā augu augšanas regulators ziemas  rapsī</title>
-      <link>https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid0M7vcE4L3xuqGQL9SMyYG83ydhc4zry9bYYk61C7jhGCrzNphAsSjhmekg3KPdrxBl</link>
-      <description>🌱 TILMOR®️ – tas ir divējāds ieguvums: sistēmas iedarbības fungicīds ar ārstējošu un aizsargājošu iedarbību, kas vienlaikus darbojas arī kā augu augšanas regulators ziemas rapsī. Palīdz ierobežot rapša sausās puves, sausplankumainības, gaišplankumainības, baltās puves un pelēkās puves izplatību un efektīvi regulē rapša augšanas punktu. 👉 Jautā vairāk Bayer agronomiem! ⚠️ ⚠️ Lietojiet augu aizsardzības līdzekļus atbilstoši drošības prasībām. Pirms lietošanas vienmēr izlasiet marķējumu un informā</description>
-      <guid isPermaLink="true">https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid0M7vcE4L3xuqGQL9SMyYG83ydhc4zry9bYYk61C7jhGCrzNphAsSjhmekg3KPdrxBl</guid>
-      <pubDate>Mon, 12 Oct 2026 10:00:45 +0000</pubDate>
-      <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
-    </item>
-    <item>
-      <title>[Scandagra] Lauku monitorings: Nevienmērīgs rudens Latvijas laukos</title>
-      <link>https://www.scandagra.lv/aktualitātes/lauku_monitorings_sept-okt/</link>
-      <description>Septembra nokrišņi ietekmējuši rudens lauku darbus Latvijas reģionos. Novērojumi līdz 14.10.2026.</description>
-      <guid isPermaLink="true">https://www.scandagra.lv/aktualitātes/lauku_monitorings_sept-okt/</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <source url="https://www.scandagra.lv/aktualit%C4%81tes/">Scandagra</source>
-    </item>
-    <item>
       <title>[Linas Agro] Kā sagatavot zālienu ziemai? Ekspertu ieteikumi pēdējiem rudens darbiem</title>
       <link>https://www.linasagro.lv/agro-zinas/ka-sagatavot-zalienu-ziemai-ekspertu-ieteikumi-pedejiem-rudens-darbiem</link>
       <description>Rudens priecē ar dabas veltēm un krāsainām koku lapām, taču arvien vēsākie rīti atgādina par tuvojošos ziemu. Kamēr daba vēl tikai gatavojas atpūtai, pagalmos jāveic pēdējie zāliena kopšanas darbi. Kas jāņem vērā, lai pavasarī zāliens atkal priecētu ar sulīgu zaļumu, teikts „Linas Agro” paziņojumā medijiem.</description>
       <guid isPermaLink="true">https://www.linasagro.lv/agro-zinas/ka-sagatavot-zalienu-ziemai-ekspertu-ieteikumi-pedejiem-rudens-darbiem</guid>
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
       <source url="https://www.linasagro.lv/agro-zinas">Linas Agro</source>
+    </item>
+    <item>
+      <title>[Agerona Latvija] 🌾 Rit pēdējās linu pieņemšanas dienas</title>
+      <link>https://www.facebook.com/agerona.latvija/posts/pfbid08r6Ur1XSD4tQsA5645WwShQgiCdnqseAdeVU68r2HN5MWTwLEtiq8UAG7wtKKnYdl</link>
+      <description>🌾 Rit pēdējās linu pieņemšanas dienas! Tuvojoties linu sezonas noslēgumam, atgādinām — AGERONA pieņemšanas punktos linus pieņemsim līdz 24. oktobrim. Aicinām laikus veikt piegādes! Par piegādēm un pieņemšanas nosacījumiem sazinieties ar Santu Jaunzemi: 📞 26633470 #Agerona #Lauksaimniecība</description>
+      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid08r6Ur1XSD4tQsA5645WwShQgiCdnqseAdeVU68r2HN5MWTwLEtiq8UAG7wtKKnYdl</guid>
+      <pubDate>Thu, 22 Oct 2026 07:43:59 +0000</pubDate>
+      <source url="https://www.facebook.com/agerona.latvija/">Agerona Latvija</source>
+    </item>
+    <item>
+      <title>[Scandagra (FB)] Lai gan aktīvā lauka darbu sezona jau noslēgusies, Scandagra Latvia Kompetenču centrā rosība turpinās un joprojām uzņemam viesus</title>
+      <link>https://www.facebook.com/scandagralatvia/posts/pfbid032t7fBWj6GXmHdfC5o9oFdYv5XM2hdAM3Gu9cMKr9iV5s821dmtru6YPHAmcXT8wFl</link>
+      <description>Lai gan aktīvā lauka darbu sezona jau noslēgusies, Scandagra Latvia Kompetenču centrā rosība turpinās un joprojām uzņemam viesus! Šoreiz pie mums viesojās LBTU - Latvijas Biozinātņu un tehnoloģiju universitāte Lauksaimniecības un pārtikas tehnoloģijas fakultātes maģistra programmas studenti. Iepazīstinājām viesus ar Kompetenču centra darbību, izmēģinājumiem un demonstrējumiem. Pārrunājām sējas termiņu un izsējas normu ietekmi uz ziemas kviešu ražu, kā arī apskatījām ziemas rapša demonstrējumu,</description>
+      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid032t7fBWj6GXmHdfC5o9oFdYv5XM2hdAM3Gu9cMKr9iV5s821dmtru6YPHAmcXT8wFl</guid>
+      <pubDate>Fri, 23 Oct 2026 10:23:04 +0000</pubDate>
+      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
     </item>
     <item>
       <title>[Zemnieku Saeima] Noslēdzies projekta GYPREG seminārs – atziņas, ierosinājumi un turpmākā rīcība</title>
@@ -442,9 +410,9 @@
     </item>
     <item>
       <title>[BASF Agricultural Solutions] 🌱 Kad apstākļi kļūst izaicinoši, rapša šķirņu atšķirības kļūst redzamas visātrāk</title>
-      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0VYK68PWBdZWzTs1kCUw3XkXQzYzf3tPoeXW293GFpZsLckyGYiY7jwqoAMDZiBshl</link>
+      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02ZDbo1vAGfRcFSHS2qMHMrZBzPZxe5kSUsohY5SJCBzL732wfLRtZ8YWd3Kf1oK8Zl</link>
       <description>🌱 Kad apstākļi kļūst izaicinoši, rapša šķirņu atšķirības kļūst redzamas visātrāk. Šoruden Latvijas rapšu laukos var novērot būtiskas atšķirības rapša augu attīstībā. Sarežģītie sezonas apstākļi ļauj novērtēt gan sējas laika ietekmi, gan šķirņu spēju izmantot pieejamos augšanas apstākļus un sagatavoties ziemošanai. BASF agronomi apkopojuši novērojumus no laukiem un dalās secinājumos, kas var būt noderīgi ikvienam rapša audzētājam. 📖 Lasiet pilnu rakstu BASF mājaslapā. 👉https://ej.uz/AgronomaPad</description>
-      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0VYK68PWBdZWzTs1kCUw3XkXQzYzf3tPoeXW293GFpZsLckyGYiY7jwqoAMDZiBshl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02ZDbo1vAGfRcFSHS2qMHMrZBzPZxe5kSUsohY5SJCBzL732wfLRtZ8YWd3Kf1oK8Zl</guid>
       <pubDate>Mon, 26 Oct 2026 17:37:06 +0000</pubDate>
       <source url="https://www.facebook.com/BASFAgriculturalSolutionsLV/">BASF Agricultural Solutions</source>
     </item>
@@ -458,9 +426,9 @@
     </item>
     <item>
       <title>[BASF Agricultural Solutions] 🎁 Melnā piektdiena lojalitātes programmā AGRO MILES ir klāt jau oktobrī</title>
-      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0vq7YaRMCZhMMXnGu48Y1DWwFrpsJ54km8iyXCvSryR6y2L1XbvfgHvWTacY76KnWl</link>
+      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02zWQFTx1HbSXLDGW7qbphwFbaFV35qt5dqmPEXVzD5NzaHAxqWuz2ANovswJ7Eejgl</link>
       <description>🎁 Melnā piektdiena lojalitātes programmā AGRO MILES ir klāt jau oktobrī! Lauksaimniek, ja 2026. gadā iegādājes BASF augu aizsardzības risinājumus vai InVigor® rapša sēklas, tagad ir īstais brīdis reģistrēt pavadzīmes AGRO MILES sistēmā. ✨ Tikai līdz 31. oktobra plkst. 24.00 visi dalībnieki, kuri būs reģistrējuši pavadzīmes, automātiski piedalīsies izlozē par 500 AGRO MILES punktiem. 🏆 Uzvarētājam punkti tiks pievienoti AGRO MILES kontā automātiski! Nepalaid garām – PIEDALIES! 🚜 Vēl neesi AG</description>
-      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0vq7YaRMCZhMMXnGu48Y1DWwFrpsJ54km8iyXCvSryR6y2L1XbvfgHvWTacY76KnWl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02zWQFTx1HbSXLDGW7qbphwFbaFV35qt5dqmPEXVzD5NzaHAxqWuz2ANovswJ7Eejgl</guid>
       <pubDate>Wed, 28 Oct 2026 19:16:50 +0000</pubDate>
       <source url="https://www.facebook.com/BASFAgriculturalSolutionsLV/">BASF Agricultural Solutions</source>
     </item>
@@ -479,19 +447,19 @@
       <source url="https://zemniekusaeima.lv/aktualitates/">Zemnieku Saeima</source>
     </item>
     <item>
-      <title>[Scandagra] Lauku apskats oktobra nogalē</title>
-      <link>https://www.scandagra.lv/aktualitātes/lauku-apskats-oktobra-nogale/</link>
-      <description>Novērojumi līdz 28.10.2026.</description>
-      <guid isPermaLink="true">https://www.scandagra.lv/aktualitātes/lauku-apskats-oktobra-nogale/</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-      <source url="https://www.scandagra.lv/aktualit%C4%81tes/">Scandagra</source>
-    </item>
-    <item>
       <title>[Zemnieku Saeima] 30.oktobrī aicinām uz lauku dienu “Zaļās infrastruktūras elementi – izaicinājumi un iespējas”</title>
       <link>https://zemniekusaeima.lv/aktualitate/30-oktobri-aicinam-uz-lauku-dienu-zalas-infrastrukturas-elementi-izaicinajumi-un-iespejas/</link>
       <guid isPermaLink="true">https://zemniekusaeima.lv/aktualitate/30-oktobri-aicinam-uz-lauku-dienu-zalas-infrastrukturas-elementi-izaicinajumi-un-iespejas/</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
       <source url="https://zemniekusaeima.lv/aktualitates/">Zemnieku Saeima</source>
+    </item>
+    <item>
+      <title>[Agerona Latvija] 🌱 Santa Jaunzeme šobrīd WT Terminal Rīgas ostā — pie šogad izaudzētās linu ražas</title>
+      <link>https://www.facebook.com/agerona.latvija/posts/pfbid02FYfTPsyPv24kxtj2F5nxpE7dHWARWXyJT78AEpLThgCxUbSkbwijfKdmswDVbntdl</link>
+      <description>🌱 Santa Jaunzeme šobrīd WT Terminal Rīgas ostā — pie šogad izaudzētās linu ražas! Šogad Latvijā lini audzēti 6 300,79 hektāru platībā, un Agerona iepirkusi aptuveni trešdaļu no Latvijā izaudzētajiem liniem. Paldies lauksaimniekiem par uzticēšanos un sadarbību! 🤝 #Agerona #Lauksaimniecība #Lini</description>
+      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid02FYfTPsyPv24kxtj2F5nxpE7dHWARWXyJT78AEpLThgCxUbSkbwijfKdmswDVbntdl</guid>
+      <pubDate>Fri, 30 Oct 2026 10:21:57 +0000</pubDate>
+      <source url="https://www.facebook.com/agerona.latvija/">Agerona Latvija</source>
     </item>
     <item>
       <title>[Zemnieku Saeima] Aizvadīta LIFE GoodWater IP lauku diena “Zaļās infrastruktūras elementi – izaicinājumi un iespējas”</title>
@@ -501,30 +469,20 @@
       <source url="https://zemniekusaeima.lv/aktualitates/">Zemnieku Saeima</source>
     </item>
     <item>
+      <title>[Agrochema] 📈 Graudu tirgus 44</title>
+      <link>https://www.facebook.com/agrochema.lv/posts/pfbid0GaQKFxiHAfTKYKzKAGSp6YqDuYUe9CajgpFXqmM2oP5GUpvZvgoUMp6iFZVtTC2Pl</link>
+      <description>📈 Graudu tirgus 44. nedēļā Kviešu cena Eiropas biržā turpināja samazināties, nedēļas beigās sasniedzot 228,00 EUR/t. Savukārt februāra rapša kontrakts pieauga līdz 555,25 EUR/t. Latvijas tirgū aina nav tik viennozīmīga. Vietējā pārtikas kviešu vidējā iepirkuma cena pēdējās nedēļās ir pieaugusi, kas vēlreiz parāda, ka MATIF kustība ne vienmēr tieši atspoguļojas vietējā iepirkuma cenā. Plašāk 44. nedēļas graudu tirgus apskatā par ES eksportu, Melnās jūras situāciju un aktuālajām tendencēm Latvi</description>
+      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid0GaQKFxiHAfTKYKzKAGSp6YqDuYUe9CajgpFXqmM2oP5GUpvZvgoUMp6iFZVtTC2Pl</guid>
+      <pubDate>Tue, 03 Nov 2026 14:41:04 +0000</pubDate>
+      <source url="https://www.facebook.com/agrochema.lv/">Agrochema</source>
+    </item>
+    <item>
       <title>[Agerona Latvija] 🌱 Kāda bijusi šī linu sezona</title>
       <link>https://www.facebook.com/reel/1816485912876992/</link>
       <description>🌱 Kāda bijusi šī linu sezona? Santa Jaunzeme atskatās uz aizvadīto linu sezonu — kāda bijusi ražība, kāds ir vidējais eļļas saturs un kas tālāk gaida Latvijā izaudzētos linus. Paldies lauksaimniekiem par uzticēšanos un sadarbības partneriem par atbalstu linu pieņemšanā! 🤝 Turpinājums sekos! #Agerona #Lini #LinuRaža #Lauksaimniecība #AudzētsLatvijā</description>
       <guid isPermaLink="true">https://www.facebook.com/reel/1816485912876992/</guid>
       <pubDate>Wed, 04 Nov 2026 07:18:13 +0000</pubDate>
       <source url="https://www.facebook.com/agerona.latvija/">Agerona Latvija</source>
-    </item>
-    <item>
-      <title>[eAgronom Latvija] ❄️ Kas notiek ar starpkultūrām pēc pirmajām salnām</title>
-      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid0cMYWVqtZQ9stk5mkUudd8g5xR52PJE778vquAAfGKRoESa6YrDbXtZMKEvUwZg4tl</link>
-      <description>❄️ Kas notiek ar starpkultūrām pēc pirmajām salnām? Līdz ar pirmajām salnām starpkultūru augšana palēninās vai pilnībā apstājas. Taču tas nenozīmē, ka to ieguvumi augsnei beidzas! 🌿 Ne visas starpkultūras reaģē vienādi - baltās sinepes un eļļas rutks ir jutīgi pret salu. Pēc pirmajām nopietnajām salnām tie parasti atmirst. Savukārt ziemas rudzi un dažas citas graudzāles ir salcietīgākas un var turpināt augt arī pavasarī. 🍂 Salā bojātie augi pakāpeniski atmirst un paliek uz augsnes virskārtas.</description>
-      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid0cMYWVqtZQ9stk5mkUudd8g5xR52PJE778vquAAfGKRoESa6YrDbXtZMKEvUwZg4tl</guid>
-      <pubDate>Wed, 04 Nov 2026 09:33:09 +0000</pubDate>
-      <source url="https://www.facebook.com/eAgronomLatvija/">eAgronom Latvija</source>
-    </item>
-    <item>
-      <title>[Bayer CropScience Latvija] 3. sezonas dziesma ir kopīgi nodziedāta! 🎼👏
-
-Šajā sezonā mēs ne tikai plānojām un strādājām laukos, bet arī mācījāmies…</title>
-      <link>https://www.facebook.com/reel/2365317967336491/</link>
-      <description>3. sezonas dziesma ir kopīgi nodziedāta! 🎼👏 Šajā sezonā mēs ne tikai plānojām un strādājām laukos, bet arī mācījāmies dziedāt vienā balsī. Un sapratām, ka dziedāšanā svarīgs ir komandas gars, īstais ritms un prasme ieklausīties citam citā! 🎤🌱 Lauksaimniecībā ne vienmēr viss rit pēc notīm. Gluži tāpat ir dziesmā - reizēm jāimprovizē, reizēm jāmaina ritms, bet pats svarīgākais – nezaudēt ticību kopīgam mērķim. Un mūsējais paliek nemainīgs – būt līdzās lauksaimniekiem, dalīties zināšanās un kopā</description>
-      <guid isPermaLink="true">https://www.facebook.com/reel/2365317967336491/</guid>
-      <pubDate>Wed, 04 Nov 2026 11:54:36 +0000</pubDate>
-      <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
     </item>
     <item>
       <title>[Zemnieku Saeima] Zemnieku saeima sagatavojusi ziņojumu par kompostēšanas iespējām Latvijā</title>
@@ -549,6 +507,14 @@
       <source url="https://www.linasagro.lv/agro-zinas">Linas Agro</source>
     </item>
     <item>
+      <title>[Scandagra (FB)] 🍂 RUDENS IZPĀRDOŠANA IR SĀKUSIES</title>
+      <link>https://www.facebook.com/scandagralatvia/posts/pfbid02dUxj4xdoRPNjvfNrgq722AzcQUNzDmkCiUyhENZk4ZWmbKY51irumgDj81s5nfusl</link>
+      <description>🍂 RUDENS IZPĀRDOŠANA IR SĀKUSIES! Nepalaid garām iespēju sagatavoties nākamajai sezonai par īpaši izdevīgām cenām! 📲 Sazinies ar savu Scandagra pārstāvi un uzzini par izpārdošanas piedāvājumiem pirmais! P.S. Tiekamies Zoles turnīrā javārī! ♠️</description>
+      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid02dUxj4xdoRPNjvfNrgq722AzcQUNzDmkCiUyhENZk4ZWmbKY51irumgDj81s5nfusl</guid>
+      <pubDate>Thu, 05 Nov 2026 16:13:01 +0000</pubDate>
+      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
+    </item>
+    <item>
       <title>[AREI] AREI pētnieces Pasaules kartupeļu kongresā Kenijā prezentē pētījumus par ilgtspējīgu audzēšanu un kartupeļu kvalitāti</title>
       <link>https://www.arei.lv/lv/raksts/2026-11-06/arei-petnieces-pasaules-kartupelu-kongresa-kenija-prezente-petijumus-par</link>
       <description>AREI pētnieces Pasaules kartupeļu kongresā Kenijā prezentē pētījumus par ilgtspējīgu audzēšanu un kartupeļu kvalitāti kristinepol Pk, 11/06/2026 - 09:43</description>
@@ -566,17 +532,17 @@
     </item>
     <item>
       <title>[Agerona Latvija] 🇳🇱 Agerona Roterdamā</title>
-      <link>https://www.facebook.com/agerona.latvija/posts/pfbid0dEmF2trronz5SUgAYg6nK2bvPDpkg8CbMVxDZ24ppMRbtGSsFfK1u3rF6dGB6AP7l</link>
+      <link>https://www.facebook.com/agerona.latvija/posts/pfbid02gv3wvRWwqhznaR6QtfuLoT8ipoEsHbqXwavQBN5qTuT2Zby4bny65L4UvFQcBhUfl</link>
       <description>🇳🇱 Agerona Roterdamā! 5.–6. novembrī Nīderlandē, Roterdamā, piedalāmies European Commodities Exchange — starptautiskā graudu tirdzniecības un lopbarības nozares izstādē. Agerona pārstāvji, tostarp valdes loceklis Jaroslavs Orbidāns, šajās dienās tiekas ar esošajiem un potenciālajiem sadarbības partneriem no visas pasaules, pārrunā graudu tirgus aktualitātes un turpmākās sadarbības iespējas. Plaši apmeklēts un lieliski organizēts pasākums ar daudz vērtīgām sarunām un jauniem kontaktiem! 🤝 Daž</description>
-      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid0dEmF2trronz5SUgAYg6nK2bvPDpkg8CbMVxDZ24ppMRbtGSsFfK1u3rF6dGB6AP7l</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid02gv3wvRWwqhznaR6QtfuLoT8ipoEsHbqXwavQBN5qTuT2Zby4bny65L4UvFQcBhUfl</guid>
       <pubDate>Fri, 06 Nov 2026 13:44:57 +0000</pubDate>
       <source url="https://www.facebook.com/agerona.latvija/">Agerona Latvija</source>
     </item>
     <item>
       <title>[Agrochema] 🌿 Fikusu kopšana no A līdz Z</title>
-      <link>https://www.facebook.com/agrochema.lv/posts/pfbid02TMxNkgNn5LZfQ9fRGhPyVczmxnWf3QA2hWGb4bUt8Gsx3ES7xg3JFhhMqMaDGWktl</link>
+      <link>https://www.facebook.com/agrochema.lv/posts/pfbid0Q87i723tEU5f9SwBnwezrKkZizb33EdsXpNEib6LtDoBwHydMz328Kk5xe8bonVpl</link>
       <description>🌿 Fikusu kopšana no A līdz Z Fikusi ir vieni no iecienītākajiem telpaugiem, taču rudens un ziemas mēnešos tiem nepieciešama īpaša uzmanība. Mazāk dienasgaismas, sausais gaiss un nepareiza laistīšana var ietekmēt auga veselību un izraisīt lapu dzeltēšanu vai nobiršanu. Kā pareizi laistīt, mēslot un kopt fikusu, lai tas saglabātu kuplu un veselīgu lapotni? Esam apkopojuši svarīgākos kopšanas padomus mūsu jaunākajā rakstā. 🔗Lasi eAgrochema.lv: https://eagrochema.lv/darzniekiem/jaunumi/fikusu-kops</description>
-      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid02TMxNkgNn5LZfQ9fRGhPyVczmxnWf3QA2hWGb4bUt8Gsx3ES7xg3JFhhMqMaDGWktl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid0Q87i723tEU5f9SwBnwezrKkZizb33EdsXpNEib6LtDoBwHydMz328Kk5xe8bonVpl</guid>
       <pubDate>Mon, 09 Nov 2026 09:05:42 +0000</pubDate>
       <source url="https://www.facebook.com/agrochema.lv/">Agrochema</source>
     </item>
@@ -590,27 +556,19 @@
     </item>
     <item>
       <title>[Agrochema] 📈Graudu tirgus 45</title>
-      <link>https://www.facebook.com/agrochema.lv/posts/pfbid09cm3Ej1kiSk87AXWEjw2Vzrsou12CjPqxUebYV9SkeitgTqXjkm3Hj1cvipKXmY7l</link>
+      <link>https://www.facebook.com/agrochema.lv/posts/pfbid02DJ3k8FfqkCiVd9Kzaqf2tjd14mTLuyXAt2P9WGqc2sPc2TjhczmWT2WeXgN6FHbgl</link>
       <description>📈Graudu tirgus 45. nedēļā Kviešu cena Eiropas biržā nedēļas laikā samazinājās par 1,10 %, noslēdzot nedēļu pie 225,50 EUR/t. Arī februāra rapša kontrakts atkāpās par 3,02 %, līdz 538,50 EUR/t. Latvijā vienlaikus pieaug kviešu kvalitātes nozīme - pārtikas un lopbarības kviešu vidējās iepirkuma cenas starpība sasniegusi aptuveni 16 EUR/t. Tirgus uzmanības centrā saglabājas arī Melnās jūras eksporta ierobežojumi un Krievijas graudu tranzīta jautājums Baltijā. Plašāk lasiet 45. nedēļas graudu tirg</description>
-      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid09cm3Ej1kiSk87AXWEjw2Vzrsou12CjPqxUebYV9SkeitgTqXjkm3Hj1cvipKXmY7l</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid02DJ3k8FfqkCiVd9Kzaqf2tjd14mTLuyXAt2P9WGqc2sPc2TjhczmWT2WeXgN6FHbgl</guid>
       <pubDate>Tue, 10 Nov 2026 07:24:21 +0000</pubDate>
       <source url="https://www.facebook.com/agrochema.lv/">Agrochema</source>
     </item>
     <item>
       <title>[eAgronom Latvija] Ilgtspējīgākas saimniekošanas prakses nereti saistās ar sākotnējiem ieguldījumiem vai nepieciešamību mainīt ierasto pieeju</title>
-      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid022vQdx3v7qeF1UrDeGx5Y4MxtstQJJcoJuE58RrnHMqaobjXEaf1K1Q8bwmwrdkoHl</link>
+      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid036bhLqaaCsSXMrd1fnfLnigJHXEjbZupAu2GTgZpWvxtUdz4k1zatULAZchnDmR6jl</link>
       <description>Ilgtspējīgākas saimniekošanas prakses nereti saistās ar sākotnējiem ieguldījumiem vai nepieciešamību mainīt ierasto pieeju. Taču ilgtermiņā tās var palīdzēt ne tikai uzlabot augsnes stāvokli, bet arī efektīvāk izmantot saimniecības resursus. 🚜 Mazāka augsnes apstrāde var samazināt tehnikas izmantošanas reižu skaitu un degvielas patēriņu. 🌱 Starpkultūru audzēšana palīdz uzņemt augsnē esošās barības vielas un papildināt organisko vielu apriti. 🍂 Augu atlieku saglabāšana uz lauka palīdz aizsargā</description>
-      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid022vQdx3v7qeF1UrDeGx5Y4MxtstQJJcoJuE58RrnHMqaobjXEaf1K1Q8bwmwrdkoHl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid036bhLqaaCsSXMrd1fnfLnigJHXEjbZupAu2GTgZpWvxtUdz4k1zatULAZchnDmR6jl</guid>
       <pubDate>Tue, 10 Nov 2026 07:54:07 +0000</pubDate>
       <source url="https://www.facebook.com/eAgronomLatvija/">eAgronom Latvija</source>
-    </item>
-    <item>
-      <title>[Agerona Latvija] Mūsu meitenes – Ageronas zelts</title>
-      <link>https://www.facebook.com/agerona.latvija/posts/pfbid031Y8x7sHc48BVPkMJra5HbExhdxp8yWFNF8CBAL2rxpLQRCRRVEnDKMPhpoY1vcMYl</link>
-      <description>Mūsu meitenes – Ageronas zelts! 💚 Aiz katra līguma un norēķina par zemnieku izaudzēto ir viņu rūpīgais darbs. Paldies par precizitāti, pacietību un atsaucību ikdienā! Sirsnīgi sveicam Starptautiskajā grāmatvežu dienā! 💐 #Agerona</description>
-      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid031Y8x7sHc48BVPkMJra5HbExhdxp8yWFNF8CBAL2rxpLQRCRRVEnDKMPhpoY1vcMYl</guid>
-      <pubDate>Tue, 10 Nov 2026 10:24:51 +0000</pubDate>
-      <source url="https://www.facebook.com/agerona.latvija/">Agerona Latvija</source>
     </item>
     <item>
       <title>[AREI] Pasaules Zaļās infrastruktūras kongress</title>
@@ -622,9 +580,9 @@
     </item>
     <item>
       <title>[BASF Agricultural Solutions] Brīvība nav pašsaprotama</title>
-      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02MeW7waknUVEGDmLoH3YjRfwRpQgAKuzcuvnq54nZwnQBw8hQPdicPR9UkLzLKyUul</link>
+      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0HvhvjGrgop5DtrzBxRoQaF3nE2eDo8VgitPkNjxuwZVamtganhNbvHFM4sHw2m1ul</link>
       <description>Brīvība nav pašsaprotama. Tā ir vērtība, ko sargājam, godājam un nododam nākamajām paaudzēm. 🕯️ Šodien pieminam tos, kuri ar drosmi, ticību un nesavtīgu mīlestību pret savu zemi izcīnīja Latvijas brīvību. Viņu spēks dzīvo mūsu cilvēkos, mūsu darbos un mīlestībā pret Latviju. ❤️</description>
-      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02MeW7waknUVEGDmLoH3YjRfwRpQgAKuzcuvnq54nZwnQBw8hQPdicPR9UkLzLKyUul</guid>
+      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0HvhvjGrgop5DtrzBxRoQaF3nE2eDo8VgitPkNjxuwZVamtganhNbvHFM4sHw2m1ul</guid>
       <pubDate>Wed, 11 Nov 2026 06:55:00 +0000</pubDate>
       <source url="https://www.facebook.com/BASFAgriculturalSolutionsLV/">BASF Agricultural Solutions</source>
     </item>
@@ -632,19 +590,35 @@
       <title>[Bayer CropScience Latvija] 🇱🇻 11. novembris – Lāčplēša diena. 🕯️
 
 Šodien iededzam sveces, godinām drosmi, pašaizliedzību un ar pateicību pieminam…</title>
-      <link>https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid02Qd48moEhJKybDV1JG7HAsrDLHt8eQMz7NtfTaQLVT1VrxvuKBe2v2vbtSe4nqmyFl</link>
+      <link>https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid0LuFwZVLbdSKbZBohd1CRLPet8iArqsovD9pAZnPQFQ3GfBnFuLTPxALdXwj5Z9vql</link>
       <description>🇱🇻 11. novembris – Lāčplēša diena. 🕯️ Šodien iededzam sveces, godinām drosmi, pašaizliedzību un ar pateicību pieminam tos, kuri cīnījās par mūsu Latviju. Lai viņu drosme dzīvo mūsu sirdīs un mīlestībā pret savu zemi! 🕯️ Par brīvu un stipru Latviju! 🇱🇻</description>
-      <guid isPermaLink="true">https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid02Qd48moEhJKybDV1JG7HAsrDLHt8eQMz7NtfTaQLVT1VrxvuKBe2v2vbtSe4nqmyFl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid0LuFwZVLbdSKbZBohd1CRLPet8iArqsovD9pAZnPQFQ3GfBnFuLTPxALdXwj5Z9vql</guid>
       <pubDate>Wed, 11 Nov 2026 18:30:43 +0000</pubDate>
       <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
     </item>
     <item>
       <title>[eAgronom Latvija] Katram laukam ir sava vēsture – tajā audzētās kultūras, veiktie darbi, izmantotais mēslojums un sasniegtie rezultāti</title>
-      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid095xoHaBJv1FfuF2quYqjE64UD4MKCHoqi21Zjg9SPb5Ddra2cq351QPidzNFdvnJl</link>
+      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid08jenhHdqGrVGjFPz3APoHrMX7XkcmyXd1eDHVMXCk4Wh5u2Fu9y86o35bavazrNGl</link>
       <description>Katram laukam ir sava vēsture – tajā audzētās kultūras, veiktie darbi, izmantotais mēslojums un sasniegtie rezultāti. Šī informācija nav vajadzīga tikai atskaitēm. Tā palīdz labāk izprast katra lauka vajadzības un pieņemt pamatotākus lēmumus nākotnē. 🌱 Iepriekšējo gadu dati palīdz izvērtēt, kā dažādas kultūras augušas konkrētajā laukā un kuras būtu piemērotākas nākamajai sezonai. 🚜 Zinot, kādi darbi un kad veikti iepriekš, ir vieglāk plānot nākamos lauka darbus un izvērtēt to efektivitāti. 💰</description>
-      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid095xoHaBJv1FfuF2quYqjE64UD4MKCHoqi21Zjg9SPb5Ddra2cq351QPidzNFdvnJl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid08jenhHdqGrVGjFPz3APoHrMX7XkcmyXd1eDHVMXCk4Wh5u2Fu9y86o35bavazrNGl</guid>
       <pubDate>Thu, 12 Nov 2026 07:59:18 +0000</pubDate>
       <source url="https://www.facebook.com/eAgronomLatvija/">eAgronom Latvija</source>
+    </item>
+    <item>
+      <title>[LATRAPS] 📲 Svarīga informācija Mans LATRAPS aplikācijas lietotājiem</title>
+      <link>https://www.facebook.com/LATRAPS/posts/pfbid02Uc339P4SAFmA9YwLzuhgP6LXKyc3YJiojTtr98Nu4K5YrdhT6DAPm9PD9iM41FSkl</link>
+      <description>📲 Svarīga informācija Mans LATRAPS aplikācijas lietotājiem! Ir pieejama jauna aplikācijas versija! ✅ Lai turpinātu lietot aplikāciju bez traucējumiem, aicinām pārliecināties, ka tā ir atjaunināta uz jaunāko versiju. ⚠️ Ja aplikācija nav atjauninājusies automātiski, atjauninājums jāveic manuāli. Pretējā gadījumā pieslēgšanās aplikācijai nebūs iespējama. 📥 Jaunākā versija jau pieejama App Store un Google Play. Paldies par sapratni!</description>
+      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid02Uc339P4SAFmA9YwLzuhgP6LXKyc3YJiojTtr98Nu4K5YrdhT6DAPm9PD9iM41FSkl</guid>
+      <pubDate>Thu, 12 Nov 2026 12:06:22 +0000</pubDate>
+      <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
+    </item>
+    <item>
+      <title>[LATRAPS] Graudu tirgus apskats | Nedēļas svarīgākie notikumi</title>
+      <link>https://www.facebook.com/LATRAPS/posts/pfbid0AVSE2wQgg677AnC15AbLbhKT7pBn3eFEXfvRQiSzQ1P8BDVBpjKrNnGY8ydjB9Gxl</link>
+      <description>Graudu tirgus apskats | Nedēļas svarīgākie notikumi Pēc vairākām nedēļām, kad tirgos dominēja pārdevēji, šonedēļ noskaņojums ir kļuvis ievērojami pozitīvāks. Cenas atguvušās gan kviešu, gan rapša tirgū, ko veicināja USDA novembra pārskats, aktīvais importa pieprasījums pasaules tirgū un ģeopolitiskā nenoteiktība Melnās jūras reģionā. 📈 Kvieši atkopjas no četru mēnešu zemākajiem līmeņiem Euronext kviešu cenas šonedēļ strauji pieauga. Decembra 2026 kviešu kontrakts atguvās virs 235 EUR/t, un tik</description>
+      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid0AVSE2wQgg677AnC15AbLbhKT7pBn3eFEXfvRQiSzQ1P8BDVBpjKrNnGY8ydjB9Gxl</guid>
+      <pubDate>Thu, 12 Nov 2026 12:19:41 +0000</pubDate>
+      <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
     </item>
     <item>
       <title>[AREI] Pieredzes apmaiņas brauciens uz  Igaunijas Lauku pētniecības un zināšanu centru METK</title>
@@ -655,10 +629,18 @@
       <source url="https://www.arei.lv/lv/zinas">AREI</source>
     </item>
     <item>
+      <title>[Scandagra (FB)] 🌾 Graudu un minerālmēslu tirgus - kādas tendences vērojamas pirms 2027</title>
+      <link>https://www.facebook.com/scandagralatvia/posts/pfbid0khbpZSR3GjDZ3NBbveLfNTxJFCob9QXcrt1ZJTgvtWhvn2GfizGRM8hTHTkmZx8l</link>
+      <description>🌾 Graudu un minerālmēslu tirgus - kādas tendences vērojamas pirms 2027. gada sezonas? Graudu cenu svārstības, EUR/USD valūtas kursa ietekme, minerālmēslu ražošanas ierobežojumi un piegāžu riski - globālās tirgus norises turpina ietekmēt Latvijas lauksaimnieku lēmumus. 📊 Kamēr vājāks eiro var uzlabot Eiropas graudu konkurētspēju pasaules tirgū, augstās ražošanas izmaksas un ierobežotais minerālmēslu piedāvājums rada bažas par to pieejamību nākamajā pavasarī. Kā šie faktori ietekmēs tirgu un ka</description>
+      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid0khbpZSR3GjDZ3NBbveLfNTxJFCob9QXcrt1ZJTgvtWhvn2GfizGRM8hTHTkmZx8l</guid>
+      <pubDate>Fri, 13 Nov 2026 15:09:01 +0000</pubDate>
+      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
+    </item>
+    <item>
       <title>[LPKS VAKS] VAKS graudi dodas uz Alžīriju</title>
-      <link>https://www.facebook.com/LPKSVAKS/posts/pfbid0mAyWAwK8xT8Bd6MzUwGXXwVhSWZZxMZtXxrsjQ4UeZUJ5M5avPSgCAkbw5MkXeLsl</link>
+      <link>https://www.facebook.com/LPKSVAKS/posts/pfbid02prGD4TyDzCCEoWCWMRB4vjETqo3rjc18Gs8eYDHs1tFkZQKFC2YwSJvpnnjzBDNkl</link>
       <description>VAKS graudi dodas uz Alžīriju! 🇩🇿 Rīgā ostā šobrīd kraujam kuģi HERAKLITOS ar 30 060 tonnām mūsu lauksaimnieku izaudzēto pārtikas kviešu! 🌍 Mūsu graudi turpina ceļu pasaulē! Kopā darām vairāk! #kopādarāmvairāk #vakskooperativs #lauksaimniecība</description>
-      <guid isPermaLink="true">https://www.facebook.com/LPKSVAKS/posts/pfbid0mAyWAwK8xT8Bd6MzUwGXXwVhSWZZxMZtXxrsjQ4UeZUJ5M5avPSgCAkbw5MkXeLsl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/LPKSVAKS/posts/pfbid02prGD4TyDzCCEoWCWMRB4vjETqo3rjc18Gs8eYDHs1tFkZQKFC2YwSJvpnnjzBDNkl</guid>
       <pubDate>Mon, 16 Nov 2026 07:51:31 +0000</pubDate>
       <source url="https://www.facebook.com/LPKSVAKS/">LPKS VAKS</source>
     </item>
@@ -671,51 +653,51 @@
     </item>
     <item>
       <title>[Agrochema] 📈Graudu tirgus 46</title>
-      <link>https://www.facebook.com/agrochema.lv/posts/pfbid023mmgyf4FTqEWMHjf3vps6DXwwF7t8nHLqzPmK2tGFpwktKpa9C948MDceyvXDS89l</link>
+      <link>https://www.facebook.com/agrochema.lv/posts/pfbid037T4PsBiLVjXwR346ia4UnxVWFbewT73amfo4ztmouWNdGvCcnK5MRhEFoH8Wcn8Cl</link>
       <description>📈Graudu tirgus 46. nedēļā Kviešu cena Eiropas biržā nedēļas laikā pieauga par 3,55 %, sasniedzot 233,50 EUR/t, savukārt februāra rapša kontrakts pieauga par 3,87 % līdz 543,00 EUR/t. Latvijā aina ir pretēja - pārtikas un lopbarības kviešu vidējās iepirkuma cenas nedēļas laikā būtiski samazinājās. Tas vēlreiz parāda, ka MATIF kustība ne vienmēr tieši atspoguļojas vietējā iepirkuma cenā. Tirgus uzmanības centrā saglabājas arī Melnās jūras eksporta ierobežojumi un stingrāka graudu izcelsmes kont</description>
-      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid023mmgyf4FTqEWMHjf3vps6DXwwF7t8nHLqzPmK2tGFpwktKpa9C948MDceyvXDS89l</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid037T4PsBiLVjXwR346ia4UnxVWFbewT73amfo4ztmouWNdGvCcnK5MRhEFoH8Wcn8Cl</guid>
       <pubDate>Tue, 17 Nov 2026 07:20:14 +0000</pubDate>
       <source url="https://www.facebook.com/agrochema.lv/">Agrochema</source>
     </item>
     <item>
       <title>[eAgronom Latvija] 🇱🇻 Daudz laimes, Latvija</title>
-      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid0xAm9kWxxdqHJhqXHKSRoRZ2p4TeEDawmRutFLnZTHt72NcydZP7a4t8wGB8T76ZBl</link>
+      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid031r3re3d3fbJV4YfHYNtS5zwHreDHBYNdwABp8ZmdqNf6oaGbQ7ZNJkG11ZFxU2iSl</link>
       <description>🇱🇻 Daudz laimes, Latvija! Lai Latvija aug, plaukst un attīstās! Lai tās laukos vienmēr ir dzīvība, cilvēkos – spēks un lepnums par paveikto, bet mums visiem – ticība labākai nākotnei. 💚</description>
-      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid0xAm9kWxxdqHJhqXHKSRoRZ2p4TeEDawmRutFLnZTHt72NcydZP7a4t8wGB8T76ZBl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid031r3re3d3fbJV4YfHYNtS5zwHreDHBYNdwABp8ZmdqNf6oaGbQ7ZNJkG11ZFxU2iSl</guid>
       <pubDate>Tue, 17 Nov 2026 07:51:08 +0000</pubDate>
       <source url="https://www.facebook.com/eAgronomLatvija/">eAgronom Latvija</source>
     </item>
     <item>
+      <title>[LATRAPS] 🚢 Vēsturisks brīdis LATRAPS darbībā</title>
+      <link>https://www.facebook.com/reel/993744143449116/</link>
+      <description>🚢 Vēsturisks brīdis LATRAPS darbībā! Ceļā devies pirmais LATRAPS uzkrautais eļļas linu kuģis - m/v AMADEUS. No Rīgas ostas 2026. gada 14. novembrī uz Francijas ostu Saint-Malo (St Malo) devās krava ar 1527 tonnām eļļas linu. Šis ir nozīmīgs solis eļļas linu eksporta attīstībā, un priecājamies par veiksmīgi paveikto darbu visā piegādes ķēdē. Ceram, ka nākamgad šādu kuģu būs vēl vairāk un eļļas lini no Latvijas nonāks pie arvien plašāka partneru loka Eiropā! 🌱⚓ Paldies visiem audzētājiem, loģi</description>
+      <guid isPermaLink="true">https://www.facebook.com/reel/993744143449116/</guid>
+      <pubDate>Tue, 17 Nov 2026 11:37:30 +0000</pubDate>
+      <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
+    </item>
+    <item>
+      <title>[Scandagra (FB)] 🇱🇻 Sveicam Latvijas Republikas proklamēšanas 108</title>
+      <link>https://www.facebook.com/scandagralatvia/posts/pfbid0tiUMRmLhMz9TCw2U12N6nokRsWho1AXQSxHgge8Aizw3xuS5zJ497N7LB8S9PWUAl</link>
+      <description>🇱🇻 Sveicam Latvijas Republikas proklamēšanas 108. gadadienā! Latvijas spēks ir cilvēkos, kuri atbalsta cits citu un rūpējas par savu zemi. Lai mūsu lauki zeļ, kopā būšana stiprina un katrs paveiktais darbs un neatlaidība nes augļus vēl daudzus gadus! 🧡</description>
+      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid0tiUMRmLhMz9TCw2U12N6nokRsWho1AXQSxHgge8Aizw3xuS5zJ497N7LB8S9PWUAl</guid>
+      <pubDate>Wed, 18 Nov 2026 04:00:03 +0000</pubDate>
+      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
+    </item>
+    <item>
       <title>[Agrochema] Zeme, kas mūs vieno</title>
-      <link>https://www.facebook.com/agrochema.lv/posts/pfbid02WsddgexTV8SHd71SF3uKraR2miW5a55K6NejbSw6eJHeCCM6t73wAzAAJfgcMYSnl</link>
+      <link>https://www.facebook.com/agrochema.lv/posts/pfbid0T9qSUM4MpULyNuv1aP2RmDkwh2tjmRPRt9c8rGwKy55aWG2UhSwComG6phCBJWLCl</link>
       <description>Zeme, kas mūs vieno. Latvija, ar kuru lepojamies. 🇱🇻 Latvijas spēks ir tās cilvēkos. Tajos, kuri ar savu darbu, zināšanām un neatlaidību ik dienu veido mūsu valsts nākotni. Mēs lepojamies ar savu zemi, tās tradīcijām un cilvēkiem, kuri to kopj un saudzē nākamajām paaudzēm. Sveicam Latvijas Republikas proklamēšanas 108. gadadienā! #Latvijai108 #AgrochemaLatvia</description>
-      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid02WsddgexTV8SHd71SF3uKraR2miW5a55K6NejbSw6eJHeCCM6t73wAzAAJfgcMYSnl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid0T9qSUM4MpULyNuv1aP2RmDkwh2tjmRPRt9c8rGwKy55aWG2UhSwComG6phCBJWLCl</guid>
       <pubDate>Wed, 18 Nov 2026 06:00:05 +0000</pubDate>
       <source url="https://www.facebook.com/agrochema.lv/">Agrochema</source>
     </item>
     <item>
-      <title>[Agerona Latvija] 🇱🇻 Pie kopīga svētku galda svinam Latvijas dzimšanas dienu</title>
-      <link>https://www.facebook.com/agerona.latvija/posts/pfbid0m8npWtDePY5Bt6ZicYTfZn99JujvGFeYd9mYs9Cey5Ey4Lkp3ZCUEXCuxpTwYWuEl</link>
-      <description>🇱🇻 Pie kopīga svētku galda svinam Latvijas dzimšanas dienu! Lepojamies ar mūsu zemi, tās laukos izaudzēto un mūsu lauksaimnieku darbu. Sirsnīgus valsts svētkus vēl Ageronas komanda!</description>
-      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid0m8npWtDePY5Bt6ZicYTfZn99JujvGFeYd9mYs9Cey5Ey4Lkp3ZCUEXCuxpTwYWuEl</guid>
-      <pubDate>Wed, 18 Nov 2026 06:07:28 +0000</pubDate>
-      <source url="https://www.facebook.com/agerona.latvija/">Agerona Latvija</source>
-    </item>
-    <item>
       <title>[BASF Agricultural Solutions] Latvija aug no cilvēkiem, kuri tic savai zemei</title>
-      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02NotK8dRjH7bm6WHhEGNiMhCHoZ2pH6p4UAVMcwrvkHCQw5QTVVj4uBrNSsduXgdKl</link>
+      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0K667vKXdcN3FFCefpmUDd4tzj6fx8NCjnsPdNAa36Y5qDvxsZeK2kFrphTKcUrjAl</link>
       <description>Latvija aug no cilvēkiem, kuri tic savai zemei. 🌾 No rokām, kas to kopj, sirdīm, kas par to rūpējas, un darbiem, kas veido mūsu kopīgo nākotni. Mūsu zeme ir mūsu spēks un atbildība. Lai tā vienmēr ir auglīga un ikkatram pietiek spēka augt, drosmes sapņot un ticības saviem spēkiem! ❤️ Daudz laimes mūsu Latvijas dzimšanas dienā!🇱🇻</description>
-      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02NotK8dRjH7bm6WHhEGNiMhCHoZ2pH6p4UAVMcwrvkHCQw5QTVVj4uBrNSsduXgdKl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0K667vKXdcN3FFCefpmUDd4tzj6fx8NCjnsPdNAa36Y5qDvxsZeK2kFrphTKcUrjAl</guid>
       <pubDate>Wed, 18 Nov 2026 06:30:01 +0000</pubDate>
       <source url="https://www.facebook.com/BASFAgriculturalSolutionsLV/">BASF Agricultural Solutions</source>
-    </item>
-    <item>
-      <title>[Bayer CropScience Latvija] 🇱🇻 Mīlestība pret savu zemi vieno paaudzes</title>
-      <link>https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid022DtevrujR5iAk12NyHZq1dzRg2KsPYUQZgVEpj8PxjK53DvJsWffYCdS65wBw4Pil</link>
-      <description>🇱🇻 Mīlestība pret savu zemi vieno paaudzes. Tā dzīvo mūsu saknēs, mūsu darbā un vērtībās, ko nododam tālāk. Tā ir cieņa pret zemi, ko kopjam, lepnums par paveikto un ticība tam, ko vēl spēsim izaudzēt un radīt. Daudz laimes dzimšanas dienā, mūsu zeme - Latvija! 🇱🇻</description>
-      <guid isPermaLink="true">https://www.facebook.com/BayerCropScienceLatvija/posts/pfbid022DtevrujR5iAk12NyHZq1dzRg2KsPYUQZgVEpj8PxjK53DvJsWffYCdS65wBw4Pil</guid>
-      <pubDate>Wed, 18 Nov 2026 10:07:19 +0000</pubDate>
-      <source url="https://www.facebook.com/BayerCropScienceLatvija/">Bayer CropScience Latvija</source>
     </item>
     <item>
       <title>[Linas Agro] Skāba augsne samazina ražas potenciālu: kad un kā to kaļķot?</title>
@@ -727,42 +709,26 @@
     </item>
     <item>
       <title>[LPKS VAKS] No Skultes ostas uz Dāniju ceļā dodas 3600 tonnas VAKS lauksaimnieku izaudzēto lauka pupu</title>
-      <link>https://www.facebook.com/LPKSVAKS/posts/pfbid0364TfcgAG11rRPonHHf2HStXmvFefN952g262hRNjiXkU1qQ2CgCGBAXiYsfFWBEzl</link>
+      <link>https://www.facebook.com/LPKSVAKS/posts/pfbid022LfUQNGALBrPzMXc7oNqZuHFCiusFKEv6couZiwfwNHLP3KXRtUHtCQhdcChY11Zl</link>
       <description>No Skultes ostas uz Dāniju ceļā dodas 3600 tonnas VAKS lauksaimnieku izaudzēto lauka pupu! 🌱 Kopā darām vairāk! #kopādarāmvairāk #vakskooperativs #lauksaimniecība</description>
-      <guid isPermaLink="true">https://www.facebook.com/LPKSVAKS/posts/pfbid0364TfcgAG11rRPonHHf2HStXmvFefN952g262hRNjiXkU1qQ2CgCGBAXiYsfFWBEzl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/LPKSVAKS/posts/pfbid022LfUQNGALBrPzMXc7oNqZuHFCiusFKEv6couZiwfwNHLP3KXRtUHtCQhdcChY11Zl</guid>
       <pubDate>Fri, 20 Nov 2026 11:29:01 +0000</pubDate>
       <source url="https://www.facebook.com/LPKSVAKS/">LPKS VAKS</source>
     </item>
     <item>
       <title>[eAgronom Latvija] Lai gan šobrīd daudzviet Latvijā laukus jau klāj sals un sniegs, augsnes veselība ir rezultāts darbam, kas paveikts visas sezonas garumā</title>
-      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid02iw86Yk2wh75CibmtfjtrhFH1ctSqbx6Zu1S2Fka4HWXajtu6jPbWzxmSjHKCxvSjl</link>
+      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid0fDKuLS8r2Nbts8GrRKvtVDtE8PFKU7UoCuFyoS5PNCmtUmq5TG451vqsBkipMwG1l</link>
       <description>Lai gan šobrīd daudzviet Latvijā laukus jau klāj sals un sniegs, augsnes veselība ir rezultāts darbam, kas paveikts visas sezonas garumā. Vai zināji, ka tādas saimniekošanas prakses kā samazināta augsnes apstrāde un starpkultūru audzēšana var sniegt ne tikai ieguvumus augsnei, bet arī papildu ienākumus Tavai saimniecībai? 🌱 eAgronom Oglekļa programma palīdz pārvērst ilgtspējīgas saimniekošanas prakses papildu ienākumu iespējā. Mēs novērtējam Tavas saimniecības oglekļa potenciālu, palīdzam izst</description>
-      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid02iw86Yk2wh75CibmtfjtrhFH1ctSqbx6Zu1S2Fka4HWXajtu6jPbWzxmSjHKCxvSjl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid0fDKuLS8r2Nbts8GrRKvtVDtE8PFKU7UoCuFyoS5PNCmtUmq5TG451vqsBkipMwG1l</guid>
       <pubDate>Mon, 23 Nov 2026 07:43:14 +0000</pubDate>
       <source url="https://www.facebook.com/eAgronomLatvija/">eAgronom Latvija</source>
     </item>
     <item>
-      <title>[LATRAPS] ❕Darba laika izmaiņas 27</title>
-      <link>https://www.facebook.com/LATRAPS/posts/pfbid02HucRh5rNjUtfDLZY9GmgzDizCm3XAwfjFMiobjVuFdQJvaNq6g2HgyjjHu5PVR5Nl</link>
-      <description>❕Darba laika izmaiņas 27. novembrī❕ Informējam, ka 27. novembrī tehnisku iemeslu dēļ visas LATRAPS struktūrvienības būs slēgtas. Atvainojamies par sagādātajām neērtībām un pateicamies par sapratni!</description>
-      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid02HucRh5rNjUtfDLZY9GmgzDizCm3XAwfjFMiobjVuFdQJvaNq6g2HgyjjHu5PVR5Nl</guid>
-      <pubDate>Mon, 23 Nov 2026 11:05:54 +0000</pubDate>
-      <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
-    </item>
-    <item>
       <title>[Agrochema] 📈Graudu tirgus 47</title>
-      <link>https://www.facebook.com/agrochema.lv/posts/pfbid0ndcUQmbNbwtD6EuMRrbud1txFXdqwbhrCdZZQ9X7Q6Hg8k88ABuy1zmqmQpvNPeAl</link>
+      <link>https://www.facebook.com/agrochema.lv/posts/pfbid0nmFzP8d6nXStPJjoAt4w7bAorfAnqyZ5eSnMyVbCTiyMqFfsmYwRGH662bnRsQQWl</link>
       <description>📈Graudu tirgus 47. nedēļā Kviešu cena Eiropas biržā nedēļas laikā pieauga par 1,08 %, sasniedzot 233,00 EUR/t, savukārt februāra rapša kontrakts samazinājās par 1,80 % līdz 533,25 EUR/t. Latvijā jaunākie publicētie iepirkuma dati rāda daļēju cenu atkopšanos, taču pārtikas un lopbarības kviešu vidējo cenu starpība ir būtiski sarukusi. Tirgus uzmanības centrā saglabājas arī Melnās jūras eksporta riski, alternatīvo piegādes maršrutu attīstība un Krievijas un Baltkrievijas graudu tranzīta jautāju</description>
-      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid0ndcUQmbNbwtD6EuMRrbud1txFXdqwbhrCdZZQ9X7Q6Hg8k88ABuy1zmqmQpvNPeAl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid0nmFzP8d6nXStPJjoAt4w7bAorfAnqyZ5eSnMyVbCTiyMqFfsmYwRGH662bnRsQQWl</guid>
       <pubDate>Tue, 24 Nov 2026 08:15:07 +0000</pubDate>
-      <source url="https://www.facebook.com/agrochema.lv/">Agrochema</source>
-    </item>
-    <item>
-      <title>[Agrochema] ❗ NEGAIDI MELNO PIEKTDIENU</title>
-      <link>https://www.facebook.com/agrochema.lv/posts/pfbid02Vd1Q7t4L7t9uyBBUXEM84t67DbRocvri5NjQeuTmzyZYYApfJy9gDy85owhHgQWrl</link>
-      <description>❗ NEGAIDI MELNO PIEKTDIENU! Izmantojiet iespēju iegādāties mēslošanas līdzekļus un citus lauksaimniecībai nepieciešamos produktus par īpašām cenām. Piedāvājums spēkā līdz 27. novembrim. Par aktuālajām cenām, produktu pieejamību un iegādes nosacījumiem sazinieties ar sava reģiona Agrochema pārstāvi! 🔗</description>
-      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid02Vd1Q7t4L7t9uyBBUXEM84t67DbRocvri5NjQeuTmzyZYYApfJy9gDy85owhHgQWrl</guid>
-      <pubDate>Tue, 24 Nov 2026 13:32:45 +0000</pubDate>
       <source url="https://www.facebook.com/agrochema.lv/">Agrochema</source>
     </item>
     <item>
@@ -774,51 +740,27 @@
     </item>
     <item>
       <title>[eAgronom Latvija] Esam ļoti lepni, ka eAgronom ir sasniedzis otro Verra sertificētu augsnes oglekļa kredītu izsniegšanu</title>
-      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid02T3puD36By18UEGhkDWtqFqtLH5HKkUXpch22nh4dyF97PRU8ke5KYEvqe1Q81Qwml</link>
+      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid0PL2hzjC6JNtZfuNBu6ch3EvDKKPERUaLqQJJWzFiiR9MkNLDyz97kCRcBnLNFABcl</link>
       <description>Esam ļoti lepni, ka eAgronom ir sasniedzis otro Verra sertificētu augsnes oglekļa kredītu izsniegšanu! 💚🥳 Pēc 2023./2024. gada lauksaimniecības sezonas verifikācijas saskaņā ar Verra Verificētā oglekļa standartu izsniegtas 62 420 verificētas oglekļa vienības. Līdz ar to eAgronom projekts ir kļuvis par pirmo projektu Eiropā, kas darbojas saskaņā ar VM0042 metodoloģiju un kuram kredīti izsniegti divreiz. 👏 Vairāk lasi šeit: https://blog.eagronom.com/lv/otrs-verra-apstiprinajums-oglekla-kreditu-izs</description>
-      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid02T3puD36By18UEGhkDWtqFqtLH5HKkUXpch22nh4dyF97PRU8ke5KYEvqe1Q81Qwml</guid>
+      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid0PL2hzjC6JNtZfuNBu6ch3EvDKKPERUaLqQJJWzFiiR9MkNLDyz97kCRcBnLNFABcl</guid>
       <pubDate>Thu, 26 Nov 2026 07:48:10 +0000</pubDate>
       <source url="https://www.facebook.com/eAgronomLatvija/">eAgronom Latvija</source>
     </item>
     <item>
       <title>[LATRAPS] 🌱 Aicinām darbā lauksaimniecības izejvielu iepirkumu vadītāju</title>
-      <link>https://www.facebook.com/LATRAPS/posts/pfbid02jqyqpqKs2GMVUH5CSoTZfhbUbkSa8G1e1L6JL6uremvvy7P9G3HRgs9NLHHhGWgyl</link>
+      <link>https://www.facebook.com/LATRAPS/posts/pfbid0g8BecXRmMX98KkWhZaU5kYBsfx9cLm28m5HRVCsiRQV42QYoiA6i9MWJseStQRj9l</link>
       <description>🌱 Aicinām darbā lauksaimniecības izejvielu iepirkumu vadītāju! Ja Tev ir pieredze lauksaimniecības nozarē, stratēģiska domāšana un spēja pieņemt datos balstītus lēmumus, pievienojies LATRAPS komandai un uzņemies nozīmīgu lomu viena no Latvijas vadošajiem lauksaimniecības kooperatīviem attīstībā! Mēs piedāvājam: ✅ Atbildīgu vadības lomu vienā no Latvijas lauksaimniecības nozarei nozīmīgākajiem uzņēmumiem ✅ Iespēju veidot un īstenot lauksaimniecības izejvielu iepirkumu stratēģiju ✅ Profesionālu</description>
-      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid02jqyqpqKs2GMVUH5CSoTZfhbUbkSa8G1e1L6JL6uremvvy7P9G3HRgs9NLHHhGWgyl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid0g8BecXRmMX98KkWhZaU5kYBsfx9cLm28m5HRVCsiRQV42QYoiA6i9MWJseStQRj9l</guid>
       <pubDate>Thu, 26 Nov 2026 11:11:10 +0000</pubDate>
       <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
     </item>
     <item>
-      <title>[AgTech LV] 🚜 KOBZARENKO ATLANT TZP-39 – jau darbā</title>
-      <link>https://www.facebook.com/reel/29360151297011829/</link>
-      <description>🚜 KOBZARENKO ATLANT TZP-39 – jau darbā! 💪 Turpinām mūsu stāstu: vispirms piekabe ieradās AGTECH, pēc tam to piegādājām klientam, un tagad tā jau strādā laukā – kūtsmēslu izkliede pilnos apgriezienos! 🌱 👉 https://www.agtech.lv/veikals/Piekabes-c193546114 #kobzarenko #lauksaimniecība #lauksaimniecībastehnika</description>
-      <guid isPermaLink="true">https://www.facebook.com/reel/29360151297011829/</guid>
-      <pubDate>Thu, 26 Nov 2026 14:30:36 +0000</pubDate>
-      <source url="https://www.facebook.com/AgTechLV/">AgTech LV</source>
-    </item>
-    <item>
-      <title>[Scandagra (FB)] Iegādājies Bayer CropScience Latvija  fungicīdu Variano®Xpro, krāj punktus un kvalificējies gada gaidītākajam pasākumam - Scandagra lauksaimnieku Zoles turnīram</title>
-      <link>https://www.facebook.com/scandagralatvia/posts/pfbid0HXfKDa3qZgovZ8GWUMGWuM9JZTMgG12UsTUY7PBRFLAYUoDATKsxPTeJ55fMDvKDl</link>
-      <description>Iegādājies Bayer CropScience Latvija fungicīdu Variano®Xpro, krāj punktus un kvalificējies gada gaidītākajam pasākumam - Scandagra lauksaimnieku Zoles turnīram! Kā krāt punktus? 🔸 1 litrs Variano®Xpro = 3 punkti 🔸 Kvalifikācijai nepieciešami 500 punkti Turnīra galvenā balva - ceļojums uz Tenerifi divām personām! 🌴☀️ 👉 Punktus vari krāt arī ar citu akcijas produktu iegādi! Vairāk par akcijas produktiem uzzini saitē, kas ievietota komentāru sadaļā. ⬇</description>
-      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid0HXfKDa3qZgovZ8GWUMGWuM9JZTMgG12UsTUY7PBRFLAYUoDATKsxPTeJ55fMDvKDl</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:12 +0000</pubDate>
-      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
-    </item>
-    <item>
       <title>[Agerona Latvija] 1 650 tonnas linu ceļā uz Beļģiju 🇧🇪</title>
-      <link>https://www.facebook.com/agerona.latvija/posts/pfbid023MCVr4ExaaFwoTrDC8yTm7sS7uTMqkRLZCm5XwXb1wr2G8hzgmt7LtVdgjdx6B7ol</link>
+      <link>https://www.facebook.com/agerona.latvija/posts/pfbid0372VCjau3cVe4PJmFJ7GorypamqGdQv9RYfqkzni4mc8pomQFGY1vxZwm1xQJjxvAl</link>
       <description>1 650 tonnas linu ceļā uz Beļģiju 🇧🇪 Mūsu linu projekts tuvojas noslēgumam. Šoruden iepirkām aptuveni trešdaļu no Latvijā izaudzētās eļļas linu ražas. Šodien Rīgas ostā pie “WT Terminal” piestātnes linsēklas iekraujam kuģī “ANTONIA B”. Kā saka mūsu valdes loceklis Jaroslavs Orbidāns, kuģa iekraušana ir pirmspēdējais posms. Pēdējais – kad nauda ienāk kontā! Paldies WT Terminal, SIA un Sekargas Latvija par sadarbību! #Agerona #Lini #Lauksaimniecība</description>
-      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid023MCVr4ExaaFwoTrDC8yTm7sS7uTMqkRLZCm5XwXb1wr2G8hzgmt7LtVdgjdx6B7ol</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid0372VCjau3cVe4PJmFJ7GorypamqGdQv9RYfqkzni4mc8pomQFGY1vxZwm1xQJjxvAl</guid>
       <pubDate>Thu, 26 Nov 2026 16:07:05 +0000</pubDate>
       <source url="https://www.facebook.com/agerona.latvija/">Agerona Latvija</source>
-    </item>
-    <item>
-      <title>[Scandagra (FB)] Iegādājies Corteva Agriscience   fungicīdu komplektu Questar™ 15L + Tesanto™, krāj punktus un kvalificējies gada gaidītākajam pasākumam - Scandagra lauksaimnieku Zoles turnīram</title>
-      <link>https://www.facebook.com/scandagralatvia/posts/pfbid02foj1i7RHfw4D9vGABSHKsuDMoFBSJpv5JQxpfoDeaDioYqzsjNq5jmmapehu6cWFl</link>
-      <description>Iegādājies Corteva Agriscience fungicīdu komplektu Questar™ 15L + Tesanto™, krāj punktus un kvalificējies gada gaidītākajam pasākumam - Scandagra lauksaimnieku Zoles turnīram! Kā krāt punktus? 🔸 Katram produktam ir punkti par mērvienību; 🔸 Kvalifikācijai nepieciešami 500 punkti Turnīra galvenā balva - ceļojums uz Tenerifi divām personām! 🌴☀️ 👉 Punktus vari krāt arī ar citu akcijas produktu iegādi! Vairāk par akcijas produktiem uzzini saitē, kas ievietota komentāru sadaļā. ⬇</description>
-      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid02foj1i7RHfw4D9vGABSHKsuDMoFBSJpv5JQxpfoDeaDioYqzsjNq5jmmapehu6cWFl</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:06 +0000</pubDate>
-      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
     </item>
     <item>
       <title>[AgTech LV] 🔥 ĪPAŠĀ AKCIJA – PĒRC JEBKURU KOBZARENKO PIEKABI UN SAŅEM DĀVANĀ GRAECUS SĒŽAMO ZĀLES PĻĀVĒJU</title>
@@ -830,41 +772,41 @@
     </item>
     <item>
       <title>[AgTech LV] 🔥 ĪPAŠĀ AKCIJA – PĒRC JEBKURU KOBZARENKO PIEKABI UN SAŅEM DĀVANĀ GRAECUS SĒŽAMO ZĀLES PĻĀVĒJU</title>
-      <link>https://www.facebook.com/AgTechLV/posts/pfbid07c1o25CgHcgkF4SsAeDvB8swAHevgBYV64EewrXndnMMvYYX6ohqiaPPTsY5aSPnl</link>
+      <link>https://www.facebook.com/AgTechLV/posts/pfbid07jfJzSEQUHkqvp8dtaivxD3aT3CqdwADg38iLpm91kxutgKBVWGvvHRKt3ZJTw1bl</link>
       <description>🔥 ĪPAŠĀ AKCIJA – PĒRC JEBKURU KOBZARENKO PIEKABI UN SAŅEM DĀVANĀ GRAECUS SĒŽAMO ZĀLES PĻĀVĒJU! 🎁🚜 📅 Akcija spēkā: 30.11.–31.12. ✅ Attiecas uz visiem KOBZARENKO piekabju modeļiem Nogurāt stumt zāles pļāvēju? Pavasarī sēdēsiet ērti! 😉 📩 info@agtech.lv 👉 www.agtech.lv</description>
-      <guid isPermaLink="true">https://www.facebook.com/AgTechLV/posts/pfbid07c1o25CgHcgkF4SsAeDvB8swAHevgBYV64EewrXndnMMvYYX6ohqiaPPTsY5aSPnl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/AgTechLV/posts/pfbid07jfJzSEQUHkqvp8dtaivxD3aT3CqdwADg38iLpm91kxutgKBVWGvvHRKt3ZJTw1bl</guid>
       <pubDate>Mon, 30 Nov 2026 15:00:07 +0000</pubDate>
       <source url="https://www.facebook.com/AgTechLV/">AgTech LV</source>
     </item>
     <item>
       <title>[Agerona Latvija] 🌾 Šosezon uzsākām sadarbību ar “BSS Group” — neatkarīgu kravu inspekcijas uzņēmumu, kura saknes rodamas Ukrainā</title>
-      <link>https://www.facebook.com/agerona.latvija/posts/pfbid02QpJZCfyUvGKdy8nQY9z62fiP6LU78ZeMrbWuZizgToXNJ5jupMMrkd9ej9MMcAaNl</link>
+      <link>https://www.facebook.com/agerona.latvija/posts/pfbid0M6WMzN5PFdBPacPNs8xtcrsu9CkL8rD7eXXqjGEu54fgzjJZhAr4HnwEBBAqDGxEl</link>
       <description>🌾 Šosezon uzsākām sadarbību ar “BSS Group” — neatkarīgu kravu inspekcijas uzņēmumu, kura saknes rodamas Ukrainā. Tas ir ieguvis GAFTA un FOSFA akreditāciju, un uz tā veikto pārbaužu rezultātiem varam paļauties gan mēs, gan mūsu pircēji. Kopā ar Agerona valdes locekli Jaroslavu Orbidānu viesojāmies uzņēmuma laboratorijā Rīgā. Mūs uzņēma “BSS Group” vadītājs Andriy Yefimov, “BSS Baltics” līdzīpašnieks Artur Spektor un kvalitātes vadītāja Valeriia Derhelova. Laboratorijas speciālistes parādīja, k</description>
-      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid02QpJZCfyUvGKdy8nQY9z62fiP6LU78ZeMrbWuZizgToXNJ5jupMMrkd9ej9MMcAaNl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid0M6WMzN5PFdBPacPNs8xtcrsu9CkL8rD7eXXqjGEu54fgzjJZhAr4HnwEBBAqDGxEl</guid>
       <pubDate>Tue, 01 Dec 2026 07:03:15 +0000</pubDate>
       <source url="https://www.facebook.com/agerona.latvija/">Agerona Latvija</source>
     </item>
     <item>
       <title>[Agrochema] 📈Graudu tirgus 48</title>
-      <link>https://www.facebook.com/agrochema.lv/posts/pfbid0JdL9Pj4SoVRRtHiUoQiwGqyfkzVZmERfafd1zsbYN3vk52K47DC44bxfHYbauKy9l</link>
+      <link>https://www.facebook.com/agrochema.lv/posts/pfbid02NJcrHFiXqKpDDXb7KTQHrFDw5iZCgkobEY2hXhd9ijbnNzdMoyE18q71dD5fC53Sl</link>
       <description>📈Graudu tirgus 48. nedēļā Marta kviešu nākotnes līgumu cena Eiropas biržā pieauga par 3,11 %, sasniedzot 240,25 EUR/t, savukārt februāra rapša cena samazinājās par 0,47 % līdz 530,75 EUR/t. Latvijā jaunākie iepirkuma dati rāda atšķirīgas tendences – pārtikas kviešu vidējā cena samazinās, bet lopbarības kviešu un rapša cenas pieaug. Starptautiskajā tirgū uzmanības centrā saglabājas Melnās jūras eksporta ierobežojumi, ziemas navigācijas riski Baltijas jūrā un ES kviešu konkurētspēja. Plašāk par</description>
-      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid0JdL9Pj4SoVRRtHiUoQiwGqyfkzVZmERfafd1zsbYN3vk52K47DC44bxfHYbauKy9l</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid02NJcrHFiXqKpDDXb7KTQHrFDw5iZCgkobEY2hXhd9ijbnNzdMoyE18q71dD5fC53Sl</guid>
       <pubDate>Tue, 01 Dec 2026 07:27:14 +0000</pubDate>
       <source url="https://www.facebook.com/agrochema.lv/">Agrochema</source>
     </item>
     <item>
       <title>[eAgronom Latvija] ❄️ Klāt 1. decembris – kalendārs vēsta par ziemas sākumu, un ir īstais brīdis mazliet apstāties, atskatīties uz…</title>
-      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid0oa7Fs8r1hb7zjyfUYycYx6jTTDQLQo7JSfLUzD7jtioi6oeFYHHjcniiu9FoPGsbl</link>
+      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid02sFPxkfW6jSTCsmMcX5jiJEnFQWYVXcuKg2oqatm6PBAcSB75p9qdHyfDwkuKx8MHl</link>
       <description>❄️ Klāt 1. decembris – kalendārs vēsta par ziemas sākumu, un ir īstais brīdis mazliet apstāties, atskatīties uz aizvadīto sezonu un izvērtēt paveikto. Šis gads lauksaimniekiem nav bijis vienkāršs. Laikapstākļi, neparedzēti izaicinājumi un izmaiņas sākotnējos plānos noteikti ir likušas daudz ko pārdomāt. Varbūt šogad labāk iepazini savu lauku vajadzības? Saprati, kuras izmaksas rūpīgāk kontrolēt? Atradi efektīvākus darba organizēšanas veidus? Vai arī saprati, ko nākamgad noteikti darīsi citādi?</description>
-      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid0oa7Fs8r1hb7zjyfUYycYx6jTTDQLQo7JSfLUzD7jtioi6oeFYHHjcniiu9FoPGsbl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid02sFPxkfW6jSTCsmMcX5jiJEnFQWYVXcuKg2oqatm6PBAcSB75p9qdHyfDwkuKx8MHl</guid>
       <pubDate>Tue, 01 Dec 2026 11:55:53 +0000</pubDate>
       <source url="https://www.facebook.com/eAgronomLatvija/">eAgronom Latvija</source>
     </item>
     <item>
       <title>[Agrochema] Dārza darbi decembrī ❄️</title>
-      <link>https://www.facebook.com/agrochema.lv/posts/pfbid02ao1QgcKEMEsHYVZJ2n24rSYpWMRmz89FSWefHK43GnUicvaywTFPsoQZdxqUn8ebl</link>
+      <link>https://www.facebook.com/agrochema.lv/posts/pfbid0X5DDUJR8gXMXgBpX5UcndhG6JmXjbxJU6hHL6oxaRUk4NtjGrtXnbKAK26mzs2Dtl</link>
       <description>Dārza darbi decembrī ❄️ Lai gan daba devusies ziemas mierā, dārzniekiem vēl ir veicami vairāki svarīgi darbi. Decembrī īpašu uzmanību pievērsiet: • augu aizsardzībai pret salu un sniegu; • novāktās ražas uzglabāšanai; • telpaugu kopšanai ziemas mēnešos; • dārza instrumentu sagatavošanai; • nākamās dārzkopības sezonas plānošanai. Ziema ir lielisks laiks, lai pārskatītu paveikto un sāktu gatavoties pavasarim. Vairāk praktisku padomu lasiet mūsu jaunākajā rakstā: 🔗https://eagrochema.lv/darzniek</description>
-      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid02ao1QgcKEMEsHYVZJ2n24rSYpWMRmz89FSWefHK43GnUicvaywTFPsoQZdxqUn8ebl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid0X5DDUJR8gXMXgBpX5UcndhG6JmXjbxJU6hHL6oxaRUk4NtjGrtXnbKAK26mzs2Dtl</guid>
       <pubDate>Tue, 01 Dec 2026 14:49:48 +0000</pubDate>
       <source url="https://www.facebook.com/agrochema.lv/">Agrochema</source>
     </item>
@@ -878,9 +820,9 @@
     </item>
     <item>
       <title>[AgTech LV] 🚜 AGTECH mājaslapa jaunā izskatā</title>
-      <link>https://www.facebook.com/AgTechLV/posts/pfbid026Gupj16jGPdDDjD9MF81LaWFYoAVLV8RGBDgB6Cc27rfyCSPhzRWGVNuGZEdZzoAl</link>
+      <link>https://www.facebook.com/AgTechLV/posts/pfbid02Z7dWhCdbb7ECZakXA8L8QJ3zAzRku5cRBxJAJY1X4s4KbFtYMUy747APouaMRrpl</link>
       <description>🚜 AGTECH mājaslapa jaunā izskatā! Esam pilnībā atjaunojuši agtech.lv – no produktu kataloga līdz kontaktiem. Modernāks dizains un ērtāka navigācija gan datorā, gan telefonā. Kas jauns: ✅ Pārskatāms produktu katalogs ar filtrēšanu pēc kategorijām un zīmoliem ✅ Ērta pieprasījuma forma katram produktam Katalogā jau atrodami jaunumi – CHCNAV ES8 stūrēšanas sistēma un CHCNAV SprayX100 smidzināšanas vadības sistēma. 👉 agtech.lv Paldies All-in-One Website Development par jauno mājaslapas dizainu!</description>
-      <guid isPermaLink="true">https://www.facebook.com/AgTechLV/posts/pfbid026Gupj16jGPdDDjD9MF81LaWFYoAVLV8RGBDgB6Cc27rfyCSPhzRWGVNuGZEdZzoAl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/AgTechLV/posts/pfbid02Z7dWhCdbb7ECZakXA8L8QJ3zAzRku5cRBxJAJY1X4s4KbFtYMUy747APouaMRrpl</guid>
       <pubDate>Wed, 02 Dec 2026 10:00:05 +0000</pubDate>
       <source url="https://www.facebook.com/AgTechLV/">AgTech LV</source>
     </item>
@@ -893,14 +835,6 @@
       <source url="https://www.arei.lv/lv/zinas">AREI</source>
     </item>
     <item>
-      <title>[Scandagra (FB)] Iegādājies Yara Latvija Mancozin, krāj punktus un kvalificējies gada gaidītākajam pasākumam - Scandagra lauksaimnieku Zoles turnīram</title>
-      <link>https://www.facebook.com/scandagralatvia/posts/pfbid02nHjchtyL3jS57FYx7cdvQBGkF9aw8qoiFutsfhKmCWC9DWTy8zc5dtk2vaN4emwYl</link>
-      <description>Iegādājies Yara Latvija Mancozin, krāj punktus un kvalificējies gada gaidītākajam pasākumam - Scandagra lauksaimnieku Zoles turnīram! Kā krāt punktus? 🔸 Katram produktam ir punkti par mērvienību; 🔸 1L Mancozin = 0,8 punkti 🔸 Kvalifikācijai nepieciešami 500 punkti Turnīra galvenā balva - ceļojums uz Tenerifi divām personām! 🌴☀️ 👉 Punktus vari krāt arī ar citu akcijas produktu iegādi! Vairāk par akcijas produktiem uzzini saitē, kas ievietota komentāru sadaļā. ⬇</description>
-      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid02nHjchtyL3jS57FYx7cdvQBGkF9aw8qoiFutsfhKmCWC9DWTy8zc5dtk2vaN4emwYl</guid>
-      <pubDate>Wed, 02 Dec 2026 11:19:02 +0000</pubDate>
-      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
-    </item>
-    <item>
       <title>[Zemnieku Saeima] Aicinām uz starptautisku tiešsaistes semināru par aprites bioekonomiku lauksaimniecībā</title>
       <link>https://zemniekusaeima.lv/aktualitate/aicinam-uz-starptautisku-tiessaistes-seminaru-par-aprites-bioekonomiku-lauksaimnieciba/</link>
       <guid isPermaLink="true">https://zemniekusaeima.lv/aktualitate/aicinam-uz-starptautisku-tiessaistes-seminaru-par-aprites-bioekonomiku-lauksaimnieciba/</guid>
@@ -908,28 +842,12 @@
       <source url="https://zemniekusaeima.lv/aktualitates/">Zemnieku Saeima</source>
     </item>
     <item>
-      <title>[Scandagra (FB)] Meklējam papildspēkus Vidzemes reģionā</title>
-      <link>https://www.facebook.com/scandagralatvia/posts/pfbid02bVrNRAwqinH7UQQr5FAMTnzwt2az65QWWwmcRmQsxJyN3ogg7aet8Z6M12jAK8Zvl</link>
-      <description>Meklējam papildspēkus Vidzemes reģionā!</description>
-      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid02bVrNRAwqinH7UQQr5FAMTnzwt2az65QWWwmcRmQsxJyN3ogg7aet8Z6M12jAK8Zvl</guid>
-      <pubDate>Thu, 03 Dec 2026 06:53:40 +0000</pubDate>
-      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
-    </item>
-    <item>
       <title>[AgTech LV] 🌱 AGTECH šodien Salaspilī</title>
-      <link>https://www.facebook.com/AgTechLV/posts/pfbid02RuUWNq6y51U1zSGRWQzP2Rrso5QrniXv7eXo2jQmjXZcj4QU4odhwCzvmy28C1Ql</link>
+      <link>https://www.facebook.com/AgTechLV/posts/pfbid0267CBPuVBzySjWWCkf3fQAZuxoAZmfsEizgMSyz6eXz5Y3N5ByJiV1h5vj8USeQ3Bl</link>
       <description>🌱 AGTECH šodien Salaspilī! Piedalāmies Latvijas Lauku konsultāciju un izglītības centra (LLKC) starpnozaru konferencē “Vesela saimniecība – realitāte un dzīvotspēja”. Iepazīstinām lauksaimniekus ar mūsdienīgiem precīzās lauksaimniecības risinājumiem – kompleksām augsnes analīzēm, automātiskās stūrēšanas sistēmām, lauksaimniecības droniem un viedajām tehnoloģijām efektīvākai saimniekošanai. 🎤 Plkst. 14.40 AGTECH pārdošanas vadītājs Edvards Freimanis uzstāsies ar prezentāciju par Latvijas dažād</description>
-      <guid isPermaLink="true">https://www.facebook.com/AgTechLV/posts/pfbid02RuUWNq6y51U1zSGRWQzP2Rrso5QrniXv7eXo2jQmjXZcj4QU4odhwCzvmy28C1Ql</guid>
+      <guid isPermaLink="true">https://www.facebook.com/AgTechLV/posts/pfbid0267CBPuVBzySjWWCkf3fQAZuxoAZmfsEizgMSyz6eXz5Y3N5ByJiV1h5vj8USeQ3Bl</guid>
       <pubDate>Thu, 03 Dec 2026 09:53:31 +0000</pubDate>
       <source url="https://www.facebook.com/AgTechLV/">AgTech LV</source>
-    </item>
-    <item>
-      <title>[LATRAPS] 🌾 Aicinām darbā Graudu iepirkuma speciālistu/-i</title>
-      <link>https://www.facebook.com/LATRAPS/posts/pfbid02XzPogqWp1T1JQDaQiXCpDbsus5ZeUTSQwybGidp6vY8zxioGZTJ52uBRvt4oHPRSl</link>
-      <description>🌾 Aicinām darbā Graudu iepirkuma speciālistu/-i! Ja Tevi interesē lauksaimniecības nozare, patīk darbs ar datiem un vēlies būt daļa no graudu iepirkuma procesu nodrošināšanas, pievienojies LATRAPS komandai! Mēs piedāvājam: ✅ Interesantu darbu nozares vadošajā uzņēmumā Latvijā ✅ Modernu, uz tehnoloģijām balstītu darba vidi ✅ Iespēju būt daļai no graudu iepirkuma procesiem un veidot labāko sadarbības pieredzi mūsu biedriem un klientiem ✅ Iespēju pilnveidot un attīstīt graudu iepirkuma procesus</description>
-      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid02XzPogqWp1T1JQDaQiXCpDbsus5ZeUTSQwybGidp6vY8zxioGZTJ52uBRvt4oHPRSl</guid>
-      <pubDate>Thu, 03 Dec 2026 13:18:24 +0000</pubDate>
-      <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
     </item>
     <item>
       <title>[Agerona Latvija] 🚢 Novembra nogalē Rīgas ostā rapša kuģis vēl gaidīja došanos ceļā, bet otrā kuģī jau iekrāva linsēklas sūtīšanai uz Beļģiju</title>
@@ -941,43 +859,27 @@
     </item>
     <item>
       <title>[Scandagra (FB)] Iegādājies VIVA Alfa S, krāj punktus un kvalificējies gada gaidītākajam pasākumam - Scandagra lauksaimnieku Zoles turnīram</title>
-      <link>https://www.facebook.com/scandagralatvia/posts/pfbid0uuVSBg8ktmiu8B2DmrBcLXi1PU2ac2M6JFiGB1whu8QGhpMnkyfvJvELPd5QMsJyl</link>
+      <link>https://www.facebook.com/scandagralatvia/posts/pfbid0uZBRbPbHFikmb76FEfx3nUPSBwkwARHuwgnJJieFXAoBqJKTr7PxSgSJxJ9BXsACl</link>
       <description>Iegādājies VIVA Alfa S, krāj punktus un kvalificējies gada gaidītākajam pasākumam - Scandagra lauksaimnieku Zoles turnīram! Kā krāt punktus? 🔸 Katram produktam ir punkti par mērvienību; 🔸 1L Viva Alfa S = 0,5 punkti 🔸 Kvalifikācijai nepieciešami 500 punkti Turnīra galvenā balva - ceļojums uz Tenerifi divām personām! 🌴☀️ 👉 Punktus vari krāt arī ar citu akcijas produktu iegādi! Vairāk par akcijas produktiem uzzini saitē, kas ievietota komentāru sadaļā. ⬇</description>
-      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid0uuVSBg8ktmiu8B2DmrBcLXi1PU2ac2M6JFiGB1whu8QGhpMnkyfvJvELPd5QMsJyl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid0uZBRbPbHFikmb76FEfx3nUPSBwkwARHuwgnJJieFXAoBqJKTr7PxSgSJxJ9BXsACl</guid>
       <pubDate>Fri, 04 Dec 2026 08:00:28 +0000</pubDate>
       <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
     </item>
     <item>
-      <title>[LATRAPS] ASNS Ingredient zirņu proteīna rūpnīca Jelgavā nodota ekspluatācijā 🌱</title>
-      <link>https://www.facebook.com/LATRAPS/posts/pfbid0jQRhidcmDTF3CxVCvuhNTqttaQEJ8zQjyQYPYfgBwhzDLir36jJLjHyJFygw8uZol</link>
-      <description>ASNS Ingredient zirņu proteīna rūpnīca Jelgavā nodota ekspluatācijā 🌱 Sperts nozīmīgs solis Latvijas pārtikas pārstrādes un augu proteīnu nozares attīstībā - ekspluatācijā nodota ASNS Ingredient zirņu proteīna rūpnīca Jelgavā. 🎉 Nepilnu divu gadu laikā izveidots moderns pilna cikla zirņu pārstrādes komplekss, kurā no Latvijā audzētiem zirņiem tiks ražots zirņu proteīna izolāts, proteīna koncentrāts, ciete un šķiedrvielas. Kopējās investīcijas projektā sasniedz 132 miljonus eiro, padarot to par</description>
-      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid0jQRhidcmDTF3CxVCvuhNTqttaQEJ8zQjyQYPYfgBwhzDLir36jJLjHyJFygw8uZol</guid>
-      <pubDate>Fri, 04 Dec 2026 11:37:40 +0000</pubDate>
-      <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
-    </item>
-    <item>
       <title>[Scandagra (FB)] Kviešu cenas atgūstas, rapša un miežu cenu kāpuma potenciāls ir ierobežots, savukārt Latvijas laukos ziemāju gatavība ziemošanai ir ļoti atšķirīga</title>
-      <link>https://www.facebook.com/scandagralatvia/posts/pfbid0FxUGaLr2NcTRUynEE1wU6FXdCnpPKtNxqfc6ZdmqtbMY8YLMcpZidwKyf2DwUBzgl</link>
+      <link>https://www.facebook.com/scandagralatvia/posts/pfbid02L7iW2X5KEEoDGAQXFoiMYZvRZrwfy3ordNKEHvEJmkgCHA9zjn8CiBsL7oJzBh6fl</link>
       <description>Kviešu cenas atgūstas, rapša un miežu cenu kāpuma potenciāls ir ierobežots, savukārt Latvijas laukos ziemāju gatavība ziemošanai ir ļoti atšķirīga. 🌾 Kas šobrīd nosaka graudu cenu dinamiku? Kādā stāvoklī ziemāji sagaida ziemu? Kādiem riskiem un izaicinājumiem gatavoties pavasarī? 👉 Jaunākās tirgus aktualitātes, novērojumi Latvijas laukos mūsu mājaslapā! Saite uz rakstu komentāru sadaļā ⬇</description>
-      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid0FxUGaLr2NcTRUynEE1wU6FXdCnpPKtNxqfc6ZdmqtbMY8YLMcpZidwKyf2DwUBzgl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid02L7iW2X5KEEoDGAQXFoiMYZvRZrwfy3ordNKEHvEJmkgCHA9zjn8CiBsL7oJzBh6fl</guid>
       <pubDate>Fri, 04 Dec 2026 14:22:03 +0000</pubDate>
       <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
     </item>
     <item>
       <title>[BASF Agricultural Solutions] 🚜🌾Lauksaimniek, vai visas Tavas 2026</title>
-      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0JfqqCPRG9qs8SfVg84yQYB7YYKoNYc3sUmYbyCxw2upxBqEbDbiThii14bN1YSp1l</link>
+      <link>https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02NM8Y5v5MBgbAqtNaFMmPXXiWsmxFvxsjuPk16HQG8zNoNobJFRzv1mXHh2DHXRpvl</link>
       <description>🚜🌾Lauksaimniek, vai visas Tavas 2026. gada BASF produktu pirkumu pavadzīmes jau ir reģistrētas lojalitātes programmā AGRO MILES? 📋 Pavadzīmju reģistrācija sniedz ne tikai iespēju uzkrāt lojalitātes punktus balvām. Tā paver durvis arī citām AGRO MILES priekšrocībām, tostarp iespējai saņemt ielūgumu uz BASF ziemas semināru 2027. gada februārī🌱🎓 ✅ Reģistrē 2026. gada pavadzīmes līdz 31. decembrim un izmanto visas AGRO MILES sniegtās iespējas. ✅ ej uz: www.agromiles.basf.lv 👉 Plašāku informāciju</description>
-      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid0JfqqCPRG9qs8SfVg84yQYB7YYKoNYc3sUmYbyCxw2upxBqEbDbiThii14bN1YSp1l</guid>
+      <guid isPermaLink="true">https://www.facebook.com/BASFAgriculturalSolutionsLV/posts/pfbid02NM8Y5v5MBgbAqtNaFMmPXXiWsmxFvxsjuPk16HQG8zNoNobJFRzv1mXHh2DHXRpvl</guid>
       <pubDate>Fri, 04 Dec 2026 16:34:14 +0000</pubDate>
       <source url="https://www.facebook.com/BASFAgriculturalSolutionsLV/">BASF Agricultural Solutions</source>
-    </item>
-    <item>
-      <title>[Scandagra (FB)] 🌱 LAUKU APSKATS | NOVEMBRA NOGALE</title>
-      <link>https://www.facebook.com/scandagralatvia/posts/pfbid0CZ8NQtQAyHt3wwnXgAV3RZ5weByTbTiJAek5HRxmHpmCvag5zjFELwYvcMAZ9aAkl</link>
-      <description>🌱 LAUKU APSKATS | NOVEMBRA NOGALE Ziemāju laukos sākas ziemošanas periods. Siltais novembris palīdzējis vēlāk sētajiem augiem attīstīties, tomēr situācija Latvijas reģionos joprojām ir ļoti atšķirīga. Novembra nogalē Latvijā gaisa temperatūra pazeminājās līdz −3…−4 °C, dažviet Latgalē sasniedzot pat −7 °C. 📍 KURZEME Daudzviet saglabājas pārmērīgs augsnes mitrums. Ziemas kviešu un rapšu attīstība ļoti nevienmērīga - no vāji attīstītiem līdz spēcīgiem sējumiem. Ziemas miežu sējumi kopumā izskatās</description>
-      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid0CZ8NQtQAyHt3wwnXgAV3RZ5weByTbTiJAek5HRxmHpmCvag5zjFELwYvcMAZ9aAkl</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:06 +0000</pubDate>
-      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
     </item>
     <item>
       <title>[Agerona Latvija] Vēl šopavasar rīkojām seminārus par linu audzēšanu, bet nu jau mūsu zemnieku izaudzētās linsēklas dodas uz Beļģiju</title>
@@ -989,9 +891,9 @@
     </item>
     <item>
       <title>[eAgronom Latvija] Kāpēc augu atliekas ir vērtīgas arī ziemā</title>
-      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid02higYe2EJtn56cqpCYT9G5XUEm5uDE5uFE9hyUZ9KYnNoyF9ECT7BFy7LFxWYuXG6l</link>
+      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid0dztMRiLDE99E8fHN9Tu5D9KunngjCkkVoErvBGmp55vh59gzvK1KMf27MXDT9TTVl</link>
       <description>Kāpēc augu atliekas ir vērtīgas arī ziemā? Pēc ražas novākšanas uz lauka palikušie salmi, saknes un citas augu atliekas nav tikai sezonas darbu atlikums. Tās turpina pildīt nozīmīgu lomu augsnes veselības uzturēšanā arī ziemas mēnešos. 🌱 Augu atlieku slānis sedz augsnes virskārtu un palīdz mazināt vēja un ūdens izraisītas erozijas risku. 🦠 Sadaloties augu atliekām, tās kļūst par barības avotu dažādiem augsnes organismiem, tostarp mikroorganismiem. 🌾 Augu atliekas pakāpeniski sadalās un atgri</description>
-      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid02higYe2EJtn56cqpCYT9G5XUEm5uDE5uFE9hyUZ9KYnNoyF9ECT7BFy7LFxWYuXG6l</guid>
+      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid0dztMRiLDE99E8fHN9Tu5D9KunngjCkkVoErvBGmp55vh59gzvK1KMf27MXDT9TTVl</guid>
       <pubDate>Mon, 07 Dec 2026 09:14:13 +0000</pubDate>
       <source url="https://www.facebook.com/eAgronomLatvija/">eAgronom Latvija</source>
     </item>
@@ -1021,9 +923,9 @@
     </item>
     <item>
       <title>[Agrochema] 📈Graudu tirgus aktualitātes | 49</title>
-      <link>https://www.facebook.com/agrochema.lv/posts/pfbid0323dBUb4kiaDZp9hqyyw7p49Phz5EejbWuJiif6rT4uhh4Q1LyaUSGNfPiBMCpKHTl</link>
+      <link>https://www.facebook.com/agrochema.lv/posts/pfbid0xKpzGHAf3o1vPbXMLdR14mGjwjN7ghxi8YmApzR4GgJruf4yM4LXrYQX3PANcadzl</link>
       <description>📈Graudu tirgus aktualitātes | 49. nedēļa Aizvadītajā nedēļā Eiropas biržā samazinājās gan kviešu, gan rapša cenas. ▪️ Kvieši (marts): 238,75 EUR/t (−0,62 %) ▪️ Rapsis (februāris): 529,00 EUR/t (−1,67 %) Eiropas Savienībā pieaug kviešu eksporta apjomi, vienlaikus samazinoties sezonas beigu krājumu prognozēm. Melnās jūras reģionā saglabājas eksporta traucējumi, savukārt Argentīnā un Austrālijā paaugstinātas kviešu ražas prognozes. Plašāk par graudu cenu dinamiku un starptautiskā tirgus aktuali</description>
-      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid0323dBUb4kiaDZp9hqyyw7p49Phz5EejbWuJiif6rT4uhh4Q1LyaUSGNfPiBMCpKHTl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid0xKpzGHAf3o1vPbXMLdR14mGjwjN7ghxi8YmApzR4GgJruf4yM4LXrYQX3PANcadzl</guid>
       <pubDate>Tue, 08 Dec 2026 06:39:56 +0000</pubDate>
       <source url="https://www.facebook.com/agrochema.lv/">Agrochema</source>
     </item>
@@ -1044,18 +946,10 @@
       <source url="https://www.arei.lv/lv/zinas">AREI</source>
     </item>
     <item>
-      <title>[Linas Agro (FB)] 🌽 Augstāks un stabilāks ražas potenciāls, sabalansēta lopbarības kvalitāte un lielāka ražas drošība - trīs kukurūzas šķirņu maisījums Maximaize 180</title>
-      <link>https://www.facebook.com/linasagro.lv/posts/pfbid02UCfRV4zG8SWiMrG12V9ZFF3VrVtUfMk4ksgaJyXYM6oFT5PJSfbJXAkPU3icdZsWl</link>
-      <description>🌽 Augstāks un stabilāks ražas potenciāls, sabalansēta lopbarības kvalitāte un lielāka ražas drošība - trīs kukurūzas šķirņu maisījums Maximaize 180! 📞 Uzzini vairāk pie Linas Agro menedžeriem. #linasagro #kukurūza #audzētunaugt</description>
-      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid02UCfRV4zG8SWiMrG12V9ZFF3VrVtUfMk4ksgaJyXYM6oFT5PJSfbJXAkPU3icdZsWl</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:05 +0000</pubDate>
-      <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
-    </item>
-    <item>
       <title>[AgTech LV] 3 traktori</title>
-      <link>https://www.facebook.com/AgTechLV/posts/pfbid034s7TXyuNV3y5dWGoX6zQg2xZBhPsRFTZo6kYURNUPYHFoBtzTVLXMihaKH9Kt2Npl</link>
+      <link>https://www.facebook.com/AgTechLV/posts/pfbid0219KGKg1GpH1YtZ5PfexswHuyifdGT2oZaYq8DwgPHb2rH5mHg5Eutn4REKKXpbZ5l</link>
       <description>3 traktori. 3 CHCNAV sistēmas. 🚜 Jaunākie uzstādīšanas darbi: automātiskā stūrēšana ar RTK precizitāti Valtra, Renault Cergos 355 un Deutz-Fahr Agrofarm 100 traktoros. AGTECH ir oficiālais CHCNAV pārstāvis. Uzstādām, pieslēdzam un apmācām darbam ar sistēmu. Vēlies šādu sistēmu arī savā tehnikā? Raksti mums 👉 agtech.lv #CHCNAV #precīzālauksaimniecība #automātiskāstūrēšana #RTK #lauksaimniecība #latvija🇱🇻</description>
-      <guid isPermaLink="true">https://www.facebook.com/AgTechLV/posts/pfbid034s7TXyuNV3y5dWGoX6zQg2xZBhPsRFTZo6kYURNUPYHFoBtzTVLXMihaKH9Kt2Npl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/AgTechLV/posts/pfbid0219KGKg1GpH1YtZ5PfexswHuyifdGT2oZaYq8DwgPHb2rH5mHg5Eutn4REKKXpbZ5l</guid>
       <pubDate>Tue, 08 Dec 2026 17:30:02 +0000</pubDate>
       <source url="https://www.facebook.com/AgTechLV/">AgTech LV</source>
     </item>
@@ -1068,28 +962,12 @@
       <source url="https://llkc.lv/aktualitates/">LLKC</source>
     </item>
     <item>
-      <title>[Linas Agro (FB)] 🌽 Agrīns hibrīds ar lielu ražas potenciālu - tāds ir Makedo (FAO 170)</title>
-      <link>https://www.facebook.com/linasagro.lv/posts/pfbid02SJoCwx5tMGMcXEcyA2oyXFc1YgsCHiFv1jsW3F1hNLYCii1NB5SCYBNPEZJ3QrBdl</link>
-      <description>🌽 Agrīns hibrīds ar lielu ražas potenciālu - tāds ir Makedo (FAO 170)! Lieliska izvēle kvalitatīvai skābbarībai un daudzpusīgai izmantošanai saimniecībā. 📞 Lai uzzinātu vairāk - sazinies ar Linas Agro menedžeriem! #linasagro #kukurūza #audzētunaugt</description>
-      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid02SJoCwx5tMGMcXEcyA2oyXFc1YgsCHiFv1jsW3F1hNLYCii1NB5SCYBNPEZJ3QrBdl</guid>
-      <pubDate>Wed, 09 Dec 2026 06:30:03 +0000</pubDate>
-      <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
-    </item>
-    <item>
       <title>[eAgronom Latvija] 🌱 Vai esi apsvēris domu pievienoties eAgronom Oglekļa programmai, bet vēl ir neskaidrības</title>
-      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid0325os8eAFHK9hMXG52wtboXjvJUkk81qMmuy1vSjKGGGzSDYMgHT1cCMPm5kT31dBl</link>
+      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid0xN1fvLG9cj5UtfU1X1C1BWLndhXfcc95HcDyJpxCpCcGihaWRRBVRuT8BdvhvZH2l</link>
       <description>🌱 Vai esi apsvēris domu pievienoties eAgronom Oglekļa programmai, bet vēl ir neskaidrības? Šeit esam apkopojuši 3 visbiežāk uzdotos jautājumus un to atbildes: 1. Vai man būs pilnībā jāmaina sava saimniekošanas pieeja? Nē! Mūsu agronomi izvērtēs saimniecības pašreizējās prakses un ieteiks piemērotākos risinājumus. Tu pats pieņemsi lēmumu, kuras izmaiņas ieviest savā saimniecībā. 2. Vai par dalību programmā ir jāmaksā? Nē, nav nepieciešami nekādi ieguldījumi! eAgronom saņem savu daļu tikai pēc</description>
-      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid0325os8eAFHK9hMXG52wtboXjvJUkk81qMmuy1vSjKGGGzSDYMgHT1cCMPm5kT31dBl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid0xN1fvLG9cj5UtfU1X1C1BWLndhXfcc95HcDyJpxCpCcGihaWRRBVRuT8BdvhvZH2l</guid>
       <pubDate>Wed, 09 Dec 2026 08:11:33 +0000</pubDate>
       <source url="https://www.facebook.com/eAgronomLatvija/">eAgronom Latvija</source>
-    </item>
-    <item>
-      <title>[Linas Agro (FB)] 🔍 Šodien Dotnuva Seeds rūpnīcā sākas jaunas kultūras attīrīšana – sējas kaņepes</title>
-      <link>https://www.facebook.com/reel/1480274810101987/</link>
-      <description>🔍 Šodien Dotnuva Seeds rūpnīcā sākas jaunas kultūras attīrīšana – sējas kaņepes. Šobrīd tīrīšana notiek testa režīmā, lai spētu saprast rūpnīcas iespējas nākotnē ražot arī sertificētu kaņepju sēklas materiālu. Pēc attīrīšanas kvalitātes parametri tiks noteikti Dotnuva Seeds laboratorijā, kur tiks pētīta sēklu atbilstība sertificēšanas prasībām. 🌱✅ Ja rezultāti būs veiksmīgi, nākotnē rūpnīcā sagaidām ražojamo sertificēto sēklu klāsta paplašinājumu.</description>
-      <guid isPermaLink="true">https://www.facebook.com/reel/1480274810101987/</guid>
-      <pubDate>Wed, 09 Dec 2026 09:31:16 +0000</pubDate>
-      <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
     </item>
     <item>
       <title>[AREI] AREI pētnieces piedalās EUCARPIA graudaugu sekcijas konferencē</title>
@@ -1100,18 +978,10 @@
       <source url="https://www.arei.lv/lv/zinas">AREI</source>
     </item>
     <item>
-      <title>[Scandagra (FB)] Iegādājies BASF Agricultural Solutions  sistēmas iedarbības fungicīdu graudaugiem   Priaxor®, krāj punktus un kvalificējies gada gaidītākajam pasākumam - Scandagra lauksaimnieku Zoles turnīram</title>
-      <link>https://www.facebook.com/scandagralatvia/posts/pfbid02BdBFGnJSmK6vYX1eNmATepxtREMX8GoYGn965AqXSd2eusubPUvVzYFmFvrxwceDl</link>
-      <description>Iegādājies BASF Agricultural Solutions sistēmas iedarbības fungicīdu graudaugiem Priaxor®, krāj punktus un kvalificējies gada gaidītākajam pasākumam - Scandagra lauksaimnieku Zoles turnīram! Kā krāt punktus? 🔸 Priaxor® = 3,5 punkti 🔸 Kvalifikācijai nepieciešami 500 punkti Turnīra galvenā balva - ceļojums uz Tenerifi divām personām! 🌴☀️ 👉 Punktus vari krāt arī ar citu akcijas produktu iegādi! Vairāk par akcijas produktiem uzzini saitē, kas ievietota komentāru sadaļā. ⬇</description>
-      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid02BdBFGnJSmK6vYX1eNmATepxtREMX8GoYGn965AqXSd2eusubPUvVzYFmFvrxwceDl</guid>
-      <pubDate>Wed, 09 Dec 2026 15:18:03 +0000</pubDate>
-      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
-    </item>
-    <item>
       <title>[AgTech LV] 🆕 JAUNUMS AGTECH piedāvājumā – Stoneless Front-2400</title>
-      <link>https://www.facebook.com/AgTechLV/posts/pfbid02uXeZb9vmdLeDwXdyMA33N1due7qRWuzFrFyJh1LYDT9B8eH9KM4iyzYFbuGbmoStl</link>
+      <link>https://www.facebook.com/AgTechLV/posts/pfbid0qorNNr2fxbvqaHM6ZkWTbUJXiSTG1fjDbrn3FMnGfRHA4M7nmmegzAQSPpeUjP5Fl</link>
       <description>🆕 JAUNUMS AGTECH piedāvājumā – Stoneless Front-2400! Smagās klases frontālais akmeņu savācējs no Dānijas – teleskopiskajiem un frontālajiem iekrāvējiem, kā arī traktora priekšējai 3punktu uzkarei. ✅ 2,4 m darba platums ✅ Akmeņi līdz 1 m diametrā ✅ Zobi 4 sekcijās – liec tur, kur vajag ✅ Kustīgi piekārta roka – akmens iesprūst, mašīna neiestrēgst ✅ Drošības skrūves zobiem – nolūzt skrūve, nevis mašīna 💶 Front-2400 – 10 840 € + PVN 💶 Front-2400 ar 3punktu izgāšanas rāmi (traktoram) – 12 760 € +</description>
-      <guid isPermaLink="true">https://www.facebook.com/AgTechLV/posts/pfbid02uXeZb9vmdLeDwXdyMA33N1due7qRWuzFrFyJh1LYDT9B8eH9KM4iyzYFbuGbmoStl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/AgTechLV/posts/pfbid0qorNNr2fxbvqaHM6ZkWTbUJXiSTG1fjDbrn3FMnGfRHA4M7nmmegzAQSPpeUjP5Fl</guid>
       <pubDate>Wed, 09 Dec 2026 17:00:05 +0000</pubDate>
       <source url="https://www.facebook.com/AgTechLV/">AgTech LV</source>
     </item>
@@ -1124,19 +994,11 @@
       <source url="https://llkc.lv/aktualitates/">LLKC</source>
     </item>
     <item>
-      <title>[Linas Agro (FB)] 🌽 Agrīnums, ražība un augstvērtīga lopbarība, tas viss pieejams Malongo (FAO 180)</title>
-      <link>https://www.facebook.com/linasagro.lv/posts/pfbid02CsunnXKFDdFSmqvJKvwjBPeEWQJvTS97K3QLfKtRZH7J8WQEZbWNkhK1ehegrupxl</link>
-      <description>🌽 Agrīnums, ražība un augstvērtīga lopbarība, tas viss pieejams Malongo (FAO 180)! 📞 Linas Agro menedžeri palīdzēs izvērtēt un ieteiks tieši Tavai saimniecībai piemērotākās kukurūzas šķirnes. #linasagro #kukurūza #audzētunaugt</description>
-      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid02CsunnXKFDdFSmqvJKvwjBPeEWQJvTS97K3QLfKtRZH7J8WQEZbWNkhK1ehegrupxl</guid>
-      <pubDate>Thu, 10 Dec 2026 04:30:06 +0000</pubDate>
-      <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
-    </item>
-    <item>
       <title>[LATRAPS] 🌾 IZZINI. PLĀNO. DARI.
 LATRAPS biedri un darbinieki vakar aizvadīja aktīvu un aizraujošu dienu ATTA centrā, kur notika…</title>
-      <link>https://www.facebook.com/LATRAPS/posts/pfbid0X3nmkj3fFkF1Xj8Rjb8JmoTQ8t6w4DDtDEuZ9X5gvcDxEDNgujcRHcop9TW1mbCgl</link>
+      <link>https://www.facebook.com/LATRAPS/posts/pfbid02aj5UeFhkHgLFTiCTUAoNUYjauGD9FmLon2srVNrSMNZ6pkukWHnLhUT8QKKxwJbNl</link>
       <description>🌾 IZZINI. PLĀNO. DARI. LATRAPS biedri un darbinieki vakar aizvadīja aktīvu un aizraujošu dienu ATTA centrā, kur notika “LATRAPS mācās” konference un biedru kopsapulce. Dienu piepildīja vērtīgas sarunas, jaunas zināšanas, praktiska pieredzes apmaiņa un diskusijas par to, kā stiprināt savu saimniecību un Latvijas lauksaimniecību kopumā. 💡 Iedvesmojāmies no nozares ekspertu un zinātnieku pieredzes 🌱 Runājām par augsnes auglību, agroekoloģiju, sēklu kvalitāti un augu slimībām 📊 Diskutējām par riskie</description>
-      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid0X3nmkj3fFkF1Xj8Rjb8JmoTQ8t6w4DDtDEuZ9X5gvcDxEDNgujcRHcop9TW1mbCgl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid02aj5UeFhkHgLFTiCTUAoNUYjauGD9FmLon2srVNrSMNZ6pkukWHnLhUT8QKKxwJbNl</guid>
       <pubDate>Thu, 10 Dec 2026 12:03:22 +0000</pubDate>
       <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
     </item>
@@ -1150,51 +1012,43 @@ LATRAPS biedri un darbinieki vakar aizvadīja aktīvu un aizraujošu dienu ATTA 
     </item>
     <item>
       <title>[Linas Agro (FB)] 🌽 Agrīnums, kas iet roku rokā ar ražību - SY Pavilon (FAO 180/190)</title>
-      <link>https://www.facebook.com/linasagro.lv/posts/pfbid0368SVJzDttDZCosSLKmJGbc6zQM9RVdRa7tnc1WaroNTHbpeHr33oSUrGA51uow8l</link>
+      <link>https://www.facebook.com/linasagro.lv/posts/pfbid026mR9NqeJvsZVH4V94oQ6H2Rwhtkrj6jsndqP2SChubDzNT2dnfE3S26Vkj14TNthl</link>
       <description>🌽 Agrīnums, kas iet roku rokā ar ražību - SY Pavilon (FAO 180/190)! 📞 Vēlies uzzināt sīkāk? Droši sazinies ar Linas Agro menedžeriem! #linasagro #kukurūza #audzētunaugt</description>
-      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid0368SVJzDttDZCosSLKmJGbc6zQM9RVdRa7tnc1WaroNTHbpeHr33oSUrGA51uow8l</guid>
+      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid026mR9NqeJvsZVH4V94oQ6H2Rwhtkrj6jsndqP2SChubDzNT2dnfE3S26Vkj14TNthl</guid>
       <pubDate>Fri, 11 Dec 2026 07:30:02 +0000</pubDate>
       <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
     </item>
     <item>
       <title>[Agerona Latvija] 🚢 Liepājas ostā, LSEZ SIA Dan Store piestātnē, noslēgusies kuģa iekraušana</title>
-      <link>https://www.facebook.com/agerona.latvija/posts/pfbid031okjrrDNozSBaaecES8JfeoYgYe8PXJWFQ7QBJ7Cqxj31N14DMdPworfa3EV49rUl</link>
+      <link>https://www.facebook.com/agerona.latvija/posts/pfbid0x5xYeYKH9SnAy5VdAvaMHAHMwFeuvqX58TRQc8bEcnMoFsETq7PMgJsDSVUdq11pl</link>
       <description>🚢 Liepājas ostā, LSEZ SIA Dan Store piestātnē, noslēgusies kuģa iekraušana. Tas dodas ceļā pie mūsu sadarbības partneriem Norvēģijā. Šoreiz kuģis salīdzinoši neliels, ar kombinētu kravu – 4 000 tonnu lopbarības kviešu un 800 tonnu pupu. #Agerona #Lauksaimniecība #LiepājasOsta</description>
-      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid031okjrrDNozSBaaecES8JfeoYgYe8PXJWFQ7QBJ7Cqxj31N14DMdPworfa3EV49rUl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agerona.latvija/posts/pfbid0x5xYeYKH9SnAy5VdAvaMHAHMwFeuvqX58TRQc8bEcnMoFsETq7PMgJsDSVUdq11pl</guid>
       <pubDate>Fri, 11 Dec 2026 10:27:08 +0000</pubDate>
       <source url="https://www.facebook.com/agerona.latvija/">Agerona Latvija</source>
-    </item>
-    <item>
-      <title>[LATRAPS] 🚛 Pievienojies LATRAPS loģistikas komandai</title>
-      <link>https://www.facebook.com/LATRAPS/posts/pfbid02xFM6va8EMcNpC2ufNxcXdbhYhCrVdRH2zKZEqVraiD6xb7rukLahCjv6TKoRpf6Al</link>
-      <description>🚛 Pievienojies LATRAPS loģistikas komandai! Tevi interesē loģistika, patīk dinamisks darbs un jauni izaicinājumi? Aicinām komandā jaunāko loģistikas speciālistu/-i! Izmanto iespēju augt un attīstīt savu karjeru kopā ar LATRAPS! 👉 Uzzini vairāk un piesakies: https://www.latraps.lv/latraps/zinas/aicinam-pievienoties-jaunako-logistikas-specialistu-i</description>
-      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid02xFM6va8EMcNpC2ufNxcXdbhYhCrVdRH2zKZEqVraiD6xb7rukLahCjv6TKoRpf6Al</guid>
-      <pubDate>Fri, 11 Dec 2026 11:54:42 +0000</pubDate>
-      <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
     </item>
     <item>
       <title>[LATRAPS] 🆕 JAUNUMS! Tagad orderus vari pieteikt pats!
 
 LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi”…</title>
-      <link>https://www.facebook.com/LATRAPS/posts/pfbid024hwSrBQTwCbVgwKZwBCBydym5HYY3YMZyP4s94taQ2hS595EhsfcW5SkYXYFXKnvl</link>
+      <link>https://www.facebook.com/LATRAPS/posts/pfbid01U6nCX5a67a6k8uUE4QyYBHMg4QGRXzKueNwHHU8bLuoRzeepuMhQrVLuBTkJHmvl</link>
       <description>🆕 JAUNUMS! Tagad orderus vari pieteikt pats! LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi” tagad iespējams patstāvīgi pieteikt orderus – ātri, ērti un vienkārši! ✅ Piesaki orderi sev ērtā laikā. �✅ Seko līdzi ordera statusam. �✅ Pārskati visus savus pieteikumus vienuviet. Ietaupi laiku un izmanto jaunās pašapkalpošanās iespējas gan datorā, gan telefonā! 👉 Piesaki orderi: https://mans.latraps.lv/orders ‼ Ņem vērā – ordera izpildes gadījumā pieteikums kļūst par sais</description>
-      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid024hwSrBQTwCbVgwKZwBCBydym5HYY3YMZyP4s94taQ2hS595EhsfcW5SkYXYFXKnvl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid01U6nCX5a67a6k8uUE4QyYBHMg4QGRXzKueNwHHU8bLuoRzeepuMhQrVLuBTkJHmvl</guid>
       <pubDate>Fri, 11 Dec 2026 13:01:31 +0000</pubDate>
       <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
     </item>
     <item>
       <title>[Linas Agro (FB)] 🌽 Agrīnums ar augstu enerģētisko vērtību, tieši tāds būs kukurūzas hibrīds Papageno ar FAO 190</title>
-      <link>https://www.facebook.com/linasagro.lv/posts/pfbid04msWfTqQwsh96iZxshqDY6Fb8k4tix3ychFo5sjsfJHoWquFgP5KtCbG5Usq6MqPl</link>
+      <link>https://www.facebook.com/linasagro.lv/posts/pfbid028TADYzVVymAim4wTpExPHBf67nwE1mEj5cmtnmr2Ae78jQkCJyBZXeKEWnMoViHRl</link>
       <description>🌽 Agrīnums ar augstu enerģētisko vērtību, tieši tāds būs kukurūzas hibrīds Papageno ar FAO 190. 📞 Pieejams pie Linas Agro menedžeriem! #linasagro #kukurūza #audzētunaugt</description>
-      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid04msWfTqQwsh96iZxshqDY6Fb8k4tix3ychFo5sjsfJHoWquFgP5KtCbG5Usq6MqPl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid028TADYzVVymAim4wTpExPHBf67nwE1mEj5cmtnmr2Ae78jQkCJyBZXeKEWnMoViHRl</guid>
       <pubDate>Sat, 12 Dec 2026 13:30:06 +0000</pubDate>
       <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
     </item>
     <item>
       <title>[Linas Agro (FB)] 🌽 KWS Nevo – gudra izvēle saimniecībām, kur svarīga gan raža, gan tās ekonomiskā efektivitāte</title>
-      <link>https://www.facebook.com/linasagro.lv/posts/pfbid0WJ75CRWi52zFq7Ho4izYBBsMUPKHfBDTQzGWmfUQxcGnDSDi1E69Q8tNYkz6YHjZl</link>
+      <link>https://www.facebook.com/linasagro.lv/posts/pfbid0Vwo4c8yERrwGGg517KA5hPEoXgRrgx7fVGqFGNd2jsYc8P9WKKgxDJQVHk4exZFMl</link>
       <description>🌽 KWS Nevo – gudra izvēle saimniecībām, kur svarīga gan raža, gan tās ekonomiskā efektivitāte! 📞 Linas Agro menedžeri palīdzēs izvēlēties piemērotāko risinājumu Jūsu saimniecībai! #linasagro #kukurūza #audzētunaugt</description>
-      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid0WJ75CRWi52zFq7Ho4izYBBsMUPKHfBDTQzGWmfUQxcGnDSDi1E69Q8tNYkz6YHjZl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid0Vwo4c8yERrwGGg517KA5hPEoXgRrgx7fVGqFGNd2jsYc8P9WKKgxDJQVHk4exZFMl</guid>
       <pubDate>Sun, 13 Dec 2026 06:30:02 +0000</pubDate>
       <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
     </item>
@@ -1208,9 +1062,9 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
     </item>
     <item>
       <title>[Linas Agro (FB)] 🌽 Agrīns, daudzpusīgi izmantojams hibrīds - tieši tāds būs KWS Exelon ar FAO 190</title>
-      <link>https://www.facebook.com/linasagro.lv/posts/pfbid02fmyfasLtpPU8zRXsbm78Q11PHhQXV7b8GXAasRenkXp8gUxYSvnxHYoiz8LXcaQMl</link>
+      <link>https://www.facebook.com/linasagro.lv/posts/pfbid0c4BUNZSo9eA19aU45wzqSAgXMvSd83cueagoJzLiszsXnFJj9bQbpZCLCGKJUPzAl</link>
       <description>🌽 Agrīns, daudzpusīgi izmantojams hibrīds - tieši tāds būs KWS Exelon ar FAO 190. 📞 Mūsu Linas Agro menedžeri ieteiks tieši Tavai saimniecībai piemērotāko kukurūzas šķirni. #linasagro #kukurūza #audzētunaugt</description>
-      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid02fmyfasLtpPU8zRXsbm78Q11PHhQXV7b8GXAasRenkXp8gUxYSvnxHYoiz8LXcaQMl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid0c4BUNZSo9eA19aU45wzqSAgXMvSd83cueagoJzLiszsXnFJj9bQbpZCLCGKJUPzAl</guid>
       <pubDate>Mon, 14 Dec 2026 09:00:06 +0000</pubDate>
       <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
     </item>
@@ -1232,25 +1086,25 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
     </item>
     <item>
       <title>[LATRAPS] 🏆 No sirds sveicam Edgaru Ružu ar Ministru kabinets / Government of Latvia  balvas saņemšanu</title>
-      <link>https://www.facebook.com/LATRAPS/posts/pfbid029ZUyif7TGZmSJHbaqs95hxWLiR9QKkq1E41GxvX7xwAhKUJV9gCi8Wtnx91pG8oQl</link>
+      <link>https://www.facebook.com/LATRAPS/posts/pfbid05qgnWMDMbzmas5s6Pj5KSNLisT3uZ8zsKCKTRjmxUUpAe39CKUvVp6DfCudFzHywl</link>
       <description>🏆 No sirds sveicam Edgaru Ružu ar Ministru kabinets / Government of Latvia balvas saņemšanu! Šis augstais valsts apbalvojums ir nozīmīgs novērtējums Edgara Ružas ieguldījumam Latvijas tautsaimniecības attīstībā, ārvalstu investīciju piesaistē un mūsu valsts konkurētspējas stiprināšanā. Edgars ir cilvēks, kurš ar drosmīgām idejām, neatlaidību un pārliecību par Latvijas lauksaimnieku spēku ir licis pamatus lieliem darbiem un turpina iedvesmot skatīties tālāk par šodienu. Edgar, paldies par Tavu</description>
-      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid029ZUyif7TGZmSJHbaqs95hxWLiR9QKkq1E41GxvX7xwAhKUJV9gCi8Wtnx91pG8oQl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid05qgnWMDMbzmas5s6Pj5KSNLisT3uZ8zsKCKTRjmxUUpAe39CKUvVp6DfCudFzHywl</guid>
       <pubDate>Tue, 15 Dec 2026 07:12:36 +0000</pubDate>
       <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
     </item>
     <item>
       <title>[Agrochema] Graudu tirgus aktualitātes | 50</title>
-      <link>https://www.facebook.com/agrochema.lv/posts/pfbid02sTxJ32jn8pkiXW2Gdyjn4QdXWvfx5GFwJitB7u3DKSkPaWhCCcLFiFkSuj2N2oM2l</link>
+      <link>https://www.facebook.com/agrochema.lv/posts/pfbid0pE7dPNQtHtggzM1v25UyAqHs4dY7WBgVftFFA5njhJDbqxyHqdT45re7WyACHHqql</link>
       <description>Graudu tirgus aktualitātes | 50. nedēļa Aizvadītajā nedēļā Eiropas biržā turpinājās kviešu un rapša cenu kritums, īpaši izteikts tas bija rapša tirgū. ▪️ Kvieši (marts): 235,50 EUR/t (−1,26 %) ▪️ Rapsis (februāris): 509,00 EUR/t (−3,60 %) Paaugstinātās pasaules kviešu ražas un krājumu prognozes rada spiedienu uz cenām. Vienlaikus Melnās jūras reģionā saglabājas eksporta traucējumi, bet Eiropas Savienības kviešu eksports turpina pieaugt. Plašāk par graudu cenu dinamiku, ziemāju pārziemošanas</description>
-      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid02sTxJ32jn8pkiXW2Gdyjn4QdXWvfx5GFwJitB7u3DKSkPaWhCCcLFiFkSuj2N2oM2l</guid>
+      <guid isPermaLink="true">https://www.facebook.com/agrochema.lv/posts/pfbid0pE7dPNQtHtggzM1v25UyAqHs4dY7WBgVftFFA5njhJDbqxyHqdT45re7WyACHHqql</guid>
       <pubDate>Tue, 15 Dec 2026 07:13:19 +0000</pubDate>
       <source url="https://www.facebook.com/agrochema.lv/">Agrochema</source>
     </item>
     <item>
       <title>[Linas Agro (FB)] 🌾 Aizvadītais finanšu gads lauksaimniecības nozarei bija īpaši izaicinošs, jo lauksaimnieki saskārās ar nelabvēlīgiem laikapstākļiem – nokrišņiem bagātu rudeni un novēlotu pavasara sēju, kas tieši ietekmēja lauksaimniecības izejvielu un sēklu pārdošanas apjomus</title>
-      <link>https://www.facebook.com/linasagro.lv/posts/pfbid0TSKn6mppog1JmNjD5LiqX4htTPVWcSoVT5XZM8xW39pvQshZ2pPRXTt9ZxjhPdrUl</link>
+      <link>https://www.facebook.com/linasagro.lv/posts/pfbid02X7cUzJUuqQzZysbRJuuVQTTLBe3wYAxj7TMceQ2KyRrZ42iCc7sjgYBYYLn1gEubl</link>
       <description>🌾 Aizvadītais finanšu gads lauksaimniecības nozarei bija īpaši izaicinošs, jo lauksaimnieki saskārās ar nelabvēlīgiem laikapstākļiem – nokrišņiem bagātu rudeni un novēlotu pavasara sēju, kas tieši ietekmēja lauksaimniecības izejvielu un sēklu pārdošanas apjomus.</description>
-      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid0TSKn6mppog1JmNjD5LiqX4htTPVWcSoVT5XZM8xW39pvQshZ2pPRXTt9ZxjhPdrUl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid02X7cUzJUuqQzZysbRJuuVQTTLBe3wYAxj7TMceQ2KyRrZ42iCc7sjgYBYYLn1gEubl</guid>
       <pubDate>Tue, 15 Dec 2026 09:52:03 +0000</pubDate>
       <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
     </item>
@@ -1264,9 +1118,9 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
     </item>
     <item>
       <title>[eAgronom Latvija] ❄️ Kādi ir galvenie darbi Tavā saimniecībā ziemas mēnešos</title>
-      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid0z9eiTiwsHBDVs2kErn2FL5JNBn3zujY1RMr2x1w8ZTA6VQVugsdnPpG3JUP7AhAUl</link>
+      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid033pwRMFbxK2qyHTPUJVJ1R263fRh9vK38TVDnk8b2PCVLk3134kVy5iCRvvinNz4Pl</link>
       <description>❄️ Kādi ir galvenie darbi Tavā saimniecībā ziemas mēnešos? Lai gan lauki pamazām ietinas ziemas mierā, saimniecībā darāmā netrūkst arī tad, kad aktīvā lauku darbu sezona ir noslēgusies. Vieniem ziema paiet tehnikas apkopē un remontos, citi pievēršas saimniecības dokumentu un datu sakārtošanai, nākamās sezonas plānošanai vai lopu ikdienas aprūpei. 💬 Kā ir Tavā saimniecībā? Kas ir galvenie darbi, kuriem ziemas mēnešos velti visvairāk laika? Padalies komentāros!</description>
-      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid0z9eiTiwsHBDVs2kErn2FL5JNBn3zujY1RMr2x1w8ZTA6VQVugsdnPpG3JUP7AhAUl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid033pwRMFbxK2qyHTPUJVJ1R263fRh9vK38TVDnk8b2PCVLk3134kVy5iCRvvinNz4Pl</guid>
       <pubDate>Tue, 15 Dec 2026 12:45:49 +0000</pubDate>
       <source url="https://www.facebook.com/eAgronomLatvija/">eAgronom Latvija</source>
     </item>
@@ -1281,9 +1135,9 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
     <item>
       <title>[Linas Agro (FB)] 🌽 LG 31.206 (FAO 190) ir augstas enerģētiskās vērtības kukurūzas hibrīds kvalitatīvas skābbarības ieguvei.
 📞 Uzzini…</title>
-      <link>https://www.facebook.com/linasagro.lv/posts/pfbid022egVPdbUKDf6ke7zc76gwYZruNg6B6orbaZYZhDZR9hojmwYyMYCTDiLz8wyDepwl</link>
+      <link>https://www.facebook.com/linasagro.lv/posts/pfbid022JNUoM3zg9u9TmyLsyV2MbgobVL2xwkqex3mAC3s9pWXi9NuLVKWcRNKAbAgTCssl</link>
       <description>🌽 LG 31.206 (FAO 190) ir augstas enerģētiskās vērtības kukurūzas hibrīds kvalitatīvas skābbarības ieguvei. 📞 Uzzini sīkāk pie Linas Agro menedžeriem.</description>
-      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid022egVPdbUKDf6ke7zc76gwYZruNg6B6orbaZYZhDZR9hojmwYyMYCTDiLz8wyDepwl</guid>
+      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid022JNUoM3zg9u9TmyLsyV2MbgobVL2xwkqex3mAC3s9pWXi9NuLVKWcRNKAbAgTCssl</guid>
       <pubDate>Tue, 15 Dec 2026 14:30:06 +0000</pubDate>
       <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
     </item>
@@ -1312,6 +1166,14 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <source url="https://llkc.lv/aktualitates/">LLKC</source>
     </item>
     <item>
+      <title>[Linas Agro (FB)] 🌽 Piemērota izvēle saimniecībām, kas novērtē agrīnu nogatavošanos un stabilu ražas potenciālu, tieši tāds būs Quickstep ar FAO 200</title>
+      <link>https://www.facebook.com/linasagro.lv/posts/pfbid0pXNTJdJNp7wLNB3FrB5izTfGf9TwbHw9rpFsNZr8A18QCAKsmiM2AaPxh8cGZn15l</link>
+      <description>🌽 Piemērota izvēle saimniecībām, kas novērtē agrīnu nogatavošanos un stabilu ražas potenciālu, tieši tāds būs Quickstep ar FAO 200. #linasagro #kukurūza #audzētunaugt</description>
+      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid0pXNTJdJNp7wLNB3FrB5izTfGf9TwbHw9rpFsNZr8A18QCAKsmiM2AaPxh8cGZn15l</guid>
+      <pubDate>Wed, 16 Dec 2026 16:30:03 +0000</pubDate>
+      <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
+    </item>
+    <item>
       <title>[Zemnieku Saeima] „Zemnieku saeimas” 2026. gada pārskats lauksaimniecībā</title>
       <link>https://zemniekusaeima.lv/aktualitate/zemnieku-saeimas-2026-gada-parskats-lauksaimnieciba/</link>
       <guid isPermaLink="true">https://zemniekusaeima.lv/aktualitate/zemnieku-saeimas-2026-gada-parskats-lauksaimnieciba/</guid>
@@ -1325,6 +1187,30 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <guid isPermaLink="true">https://llkc.lv/aktualitates/iznakusi-latvijas-zivsaimniecibas-gadagramata-2026/</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <source url="https://llkc.lv/aktualitates/">LLKC</source>
+    </item>
+    <item>
+      <title>[eAgronom Latvija] Cik daudz laika Tu velti saimniecības darbu uzskaitei</title>
+      <link>https://www.facebook.com/eAgronomLatvija/posts/pfbid02qSzTMgLTNTneMccP8CxA6jzkCjJzucNC8sfEG2cB8s7ELnrJQkLa2niW6WHzYQYol</link>
+      <description>Cik daudz laika Tu velti saimniecības darbu uzskaitei? Lauku darbi, izmantotie resursi, mēslošana, smidzināšana, izmaksas – saimniecībā ik dienu rodas daudz informācijas, ko nepieciešams fiksēt un pārvaldīt. Ja šie dati atrodas dažādās piezīmēs, tabulās vai dokumentos, vajadzīgās informācijas atrašana var aizņemt nevajadzīgi daudz laika. eAgronom saimniekošanas pārvaldības programma ļauj visu svarīgāko informāciju pārvaldīt vienuviet: 🚜 Reģistrēt lauku darbus un izmantotos resursus. 🔍 Pārsk</description>
+      <guid isPermaLink="true">https://www.facebook.com/eAgronomLatvija/posts/pfbid02qSzTMgLTNTneMccP8CxA6jzkCjJzucNC8sfEG2cB8s7ELnrJQkLa2niW6WHzYQYol</guid>
+      <pubDate>Thu, 17 Dec 2026 06:26:32 +0000</pubDate>
+      <source url="https://www.facebook.com/eAgronomLatvija/">eAgronom Latvija</source>
+    </item>
+    <item>
+      <title>[Linas Agro (FB)] ⁉ Lauksaimniek, vai tu zini, ko tu darīsi 10</title>
+      <link>https://www.facebook.com/reel/1162182229740303/</link>
+      <description>⁉ Lauksaimniek, vai tu zini, ko tu darīsi 10.februārī? 🗓 Pirmo reizi Linas Agro organizē starptautisku konferenci, kurā uzstāsies lektori gan no Latvijas, gan Eiropas ar prezentācijām, kas noderēs ne tikai plānojot darbus uz lauka, bet arī tev kā saimniecības vadītājam! 💼🌾🎤 👋Neizpaliks arī labākās tradīcijas no ikgadējiem semināriem - tīklošanās ar sadarbības partneriem, citiem lauksaimniekiem un vērtīgas dāvanas! ☕Kā arī būsim parūpējušies par gardām uzkodām un labu noskaņu! ❗10.februāris,</description>
+      <guid isPermaLink="true">https://www.facebook.com/reel/1162182229740303/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:27:24 +0000</pubDate>
+      <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
+    </item>
+    <item>
+      <title>[LATRAPS] 🎄 LATRAPS darba laika izmaiņas svētku periodā</title>
+      <link>https://www.facebook.com/LATRAPS/posts/pfbid0TXtyEX9wBn2zb9LnJwoxHiWjmLEvmB8MELVcaYB7TNcRYaynXsFp8B6BntKP2EZhl</link>
+      <description>🎄 LATRAPS darba laika izmaiņas svētku periodā! Tuvojoties Ziemassvētkiem un Jaunajam gadam, aicinām iepazīties ar LATRAPS kompleksu darba laika izmaiņām un savlaicīgi plānot apmeklējumu! 📍 LATRAPS Eleja, Madona un Jaunpagasts 23. decembrī: 8.00–16.00 24.–25. decembrī: slēgts 30. decembrī: 8.00–16.00 No 31. decembra līdz 1. janvārim: slēgts 📍 LATRAPS Saldus, Aizkraukle un Daugavpils 23. decembrī: 8.00–16.00 No 24. decembra līdz 1. janvārim: slēgts 📍 LATRAPS Bauska No 21. decembra līdz 1. janv</description>
+      <guid isPermaLink="true">https://www.facebook.com/LATRAPS/posts/pfbid0TXtyEX9wBn2zb9LnJwoxHiWjmLEvmB8MELVcaYB7TNcRYaynXsFp8B6BntKP2EZhl</guid>
+      <pubDate>Thu, 17 Dec 2026 13:49:38 +0000</pubDate>
+      <source url="https://www.facebook.com/LATRAPS/">LATRAPS</source>
     </item>
     <item>
       <title>[AREI] MYCO-PREP pētnieki turpina izzināt Latvijas augsnes mikroorganismu daudzveidību</title>
@@ -1343,6 +1229,14 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <source url="https://www.arei.lv/lv/zinas">AREI</source>
     </item>
     <item>
+      <title>[Linas Agro (FB)] 🌽 Dzhekpot (FAO 210) - laba izvēle saimniecībām, kurām svarīga augsta zaļmasas raža, izturība pret laikapstākļu izaicinājumiem un kvalitatīvas skābbarības ieguve</title>
+      <link>https://www.facebook.com/linasagro.lv/posts/pfbid02z3yNpuMpvyFe157PPT9urPz9cuFPGzdzdQ4F1wJNQ1wzfSziM7ywz8ZzRTiswoN4l</link>
+      <description>🌽 Dzhekpot (FAO 210) - laba izvēle saimniecībām, kurām svarīga augsta zaļmasas raža, izturība pret laikapstākļu izaicinājumiem un kvalitatīvas skābbarības ieguve. 📞 Lai uzzinātu vairāk, sazinies ar Linas Agro menedžeriem un atrodi piemērotāko kukurūzas šķirni savai saimniecībai! #linasagro #kukurūza #audzētunaugt</description>
+      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid02z3yNpuMpvyFe157PPT9urPz9cuFPGzdzdQ4F1wJNQ1wzfSziM7ywz8ZzRTiswoN4l</guid>
+      <pubDate>Thu, 17 Dec 2026 16:30:02 +0000</pubDate>
+      <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
+    </item>
+    <item>
       <title>[Zemnieku Saeima] Lauksaimnieku Jaungada balle – 9.janvārī!</title>
       <link>https://zemniekusaeima.lv/aktualitate/lauksaimnieku-jaungada-balle-9-janvari/</link>
       <guid isPermaLink="true">https://zemniekusaeima.lv/aktualitate/lauksaimnieku-jaungada-balle-9-janvari/</guid>
@@ -1350,11 +1244,43 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <source url="https://zemniekusaeima.lv/aktualitates/">Zemnieku Saeima</source>
     </item>
     <item>
+      <title>[Linas Agro (FB)] 🌽 Trīs šķirnes vienā maisījumā, lai iegūtu vairāk stabilitātes, augstāku ražas potenciālu un kvalitatīvu skābbarību - tad varat lūkoties Maximaize 230 virzienā</title>
+      <link>https://www.facebook.com/linasagro.lv/posts/pfbid02d7fZRSTkPVW2z7PDJNAGVMzViv6xTQoiZTQvyy4565qdmhxekeDcm8a8yCsR74mWl</link>
+      <description>🌽 Trīs šķirnes vienā maisījumā, lai iegūtu vairāk stabilitātes, augstāku ražas potenciālu un kvalitatīvu skābbarību - tad varat lūkoties Maximaize 230 virzienā. 📞 Lai atrastu savas saimniecības mērķiem vislabāko risinājumu, sazinies ar Linas Agro menedžeriem! #linasagro #kukurūza #lauksaimnieciba</description>
+      <guid isPermaLink="true">https://www.facebook.com/linasagro.lv/posts/pfbid02d7fZRSTkPVW2z7PDJNAGVMzViv6xTQoiZTQvyy4565qdmhxekeDcm8a8yCsR74mWl</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:04 +0000</pubDate>
+      <source url="https://www.facebook.com/linasagro.lv/">Linas Agro (FB)</source>
+    </item>
+    <item>
+      <title>[AgTech LV] Priecīgus Ziemassvētkus un ražīgu Jauno gadu</title>
+      <link>https://www.facebook.com/AgTechLV/posts/pfbid02LyxE7kFeHAQAuPMJmvwn5sv4zKR8kxDM5xJNJvQ3fBeub1wvMPFL3hmRcehyNRoYl</link>
+      <description>Priecīgus Ziemassvētkus un ražīgu Jauno gadu! 🎄 Paldies, ka šogad bijāt kopā ar AGTECH! Arī svētku laikā esam sasniedzami. No 21. decembra līdz 3. janvārim konsultējam un pieņemam pasūtījumus attālināti: 📞 +371 26 305 153 ✉️ info@agtech.lv 🛒 agtech.lv Klātienes apkalpošanu birojā atsāksim 4. janvārī. Lai mierīgi un gaiši svētki!</description>
+      <guid isPermaLink="true">https://www.facebook.com/AgTechLV/posts/pfbid02LyxE7kFeHAQAuPMJmvwn5sv4zKR8kxDM5xJNJvQ3fBeub1wvMPFL3hmRcehyNRoYl</guid>
+      <pubDate>Fri, 18 Dec 2026 09:28:47 +0000</pubDate>
+      <source url="https://www.facebook.com/AgTechLV/">AgTech LV</source>
+    </item>
+    <item>
+      <title>[Scandagra (FB)] Graudu un minerālmēslu tirgus apskats</title>
+      <link>https://www.facebook.com/scandagralatvia/posts/pfbid0tfXL6HxnJDGWuEXMCxMfC3SQzAUkg5pyq6RdvnhAdYXZVHXvPEPKAwwV6T4ntqsHl</link>
+      <description>Graudu un minerālmēslu tirgus apskats Graudu tirgū iestājies pirmssvētku klusums, taču cenu perspektīvas turpina ietekmēt pasaules graudu krājumi, Melnās jūras reģiona tirdzniecība un eiro vērtības kritums. Tikmēr minerālmēslu tirgū, neraugoties uz dabasgāzes cenu samazināšanos, saglabājas bažas par slāpekļa mēslojuma pieejamību pavasarī. 👉 Par aktuālajām tirgus tendencēm un 2027. gada perspektīvām lasi pilnajā apskatā mūsu mājaslapā, saite uz rakstu komentāru sadaļā ⬇</description>
+      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid0tfXL6HxnJDGWuEXMCxMfC3SQzAUkg5pyq6RdvnhAdYXZVHXvPEPKAwwV6T4ntqsHl</guid>
+      <pubDate>Fri, 18 Dec 2026 10:44:02 +0000</pubDate>
+      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
+    </item>
+    <item>
+      <title>[Scandagra (FB)] Lai pilnveidotu savas zināšanas un labāk izprastu graudu kvalitātes novērtēšanas procesus, mūsu komanda viesojās pie sadarbības partneriem BSS Group  laboratorijā Rīgā</title>
+      <link>https://www.facebook.com/scandagralatvia/posts/pfbid01T7mkhHbjQ1Lx1ucQectb3r8ZyxLBNYhh6p3yBG7ZmGQXCzDE6TgR1peH1hzJd3kl</link>
+      <description>Lai pilnveidotu savas zināšanas un labāk izprastu graudu kvalitātes novērtēšanas procesus, mūsu komanda viesojās pie sadarbības partneriem BSS Group laboratorijā Rīgā. 🔬🌾 Vizītes laikā iepazinām laboratorijas iespējas, analīžu veikšanas metodes un nākotnes attīstības plānus, īpašu uzmanību pievēršot lauka pupu piemaisījumu noteikšanai. Paldies BSS komandai par viesmīlīgo uzņemšanu un vērtīgo pieredzes apmaiņu 🙏</description>
+      <guid isPermaLink="true">https://www.facebook.com/scandagralatvia/posts/pfbid01T7mkhHbjQ1Lx1ucQectb3r8ZyxLBNYhh6p3yBG7ZmGQXCzDE6TgR1peH1hzJd3kl</guid>
+      <pubDate>Fri, 18 Dec 2026 14:19:48 +0000</pubDate>
+      <source url="https://www.facebook.com/scandagralatvia/">Scandagra (FB)</source>
+    </item>
+    <item>
       <title>[Saimnieks.lv] Noliktavas plaukti saimniecībā: praktiski risinājumi tehnikas detaļu un aprīkojuma uzglabāšanai</title>
       <link>https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</link>
       <description>Lauksaimniecības uzņēmumos ikdienā tiek izmantots daudzveidīgs aprīkojums –...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/noliktavas-plaukti-saimnieciba-praktiski-risinajumi-tehnikas-detalu-un-aprikojuma-uzglabasanai</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1362,7 +1288,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/pazinojuma-par-atklatu-konkursu-nr-012027-kopsavilkums</link>
       <description>Konkursa mērķis ir izraudzīties izpildītāju (īstenošanas struktūru) projekt...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/pazinojuma-par-atklatu-konkursu-nr-012027-kopsavilkums</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1370,7 +1296,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/luminor-pieskir-483-tukstosus-eiro-zs-tujsmuiza-infrastrukturas-un-tehnikas-modernizacijai</link>
       <description>Luminor banka piešķīrusi 483 tūkstošu eiro finansējumu Liepupes pagasta zem...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/luminor-pieskir-483-tukstosus-eiro-zs-tujsmuiza-infrastrukturas-un-tehnikas-modernizacijai</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1378,7 +1304,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/zemnieku-saeimas-2026-gada-parskats-lauksaimnieciba</link>
       <description>Izaicinājumu, izturības, interešu aizstāvības un nākotnes izaugsmes gads...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/zemnieku-saeimas-2026-gada-parskats-lauksaimnieciba</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1386,7 +1312,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/aicinam-lauksaimniekus-piedalities-aptauja-par-dabas-risku-raditajiem-bojajumiem-sejumos-un-stadijumos</link>
       <description>LLKC sadarbībā ar partneriem īsteno Eiropas inovāciju projektu, kura ietvar...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/aicinam-lauksaimniekus-piedalities-aptauja-par-dabas-risku-raditajiem-bojajumiem-sejumos-un-stadijumos</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1394,7 +1320,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/interneta-popularaka-investiciju-formula-brinumlidzeklis-vai-finansu-iluzija</link>
       <description>Pēdējos gados iesācēju investoru vidū popularitāti guvusi pieeja ieguldīt l...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/interneta-popularaka-investiciju-formula-brinumlidzeklis-vai-finansu-iluzija</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1402,7 +1328,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/latkredits-uzticami-un-atbildigi-kreditesanas-risinajumi-visa-latvija</link>
       <description>Finanšu pakalpojumu pieejamība ir būtiska gan Latvijas reģionu iedzīvotājie...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/latkredits-uzticami-un-atbildigi-kreditesanas-risinajumi-visa-latvija</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1410,7 +1336,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/decembri-gaidams-vel-viens-procentu-likmju-kapums-ko-sagaidit-2027-gada</link>
       <description>Eiropas Centrālā banka (ECB) 17. decembrī aizvadīs šī gada pēdējo monetārās...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/decembri-gaidams-vel-viens-procentu-likmju-kapums-ko-sagaidit-2027-gada</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1418,7 +1344,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/pazinojums-par-meza-un-saistito-nozaru-attistibas-pamatnostadnu-strategiska-ietekmes-uz-vidi-novertejuma-precizeta-vides-parskata-iesniegsanu-valsts-vides-dienesta</link>
       <description>Zemkopības ministrija ir aktualizējusi nacionāla līmeņa plānošanas dokument...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/pazinojums-par-meza-un-saistito-nozaru-attistibas-pamatnostadnu-strategiska-ietekmes-uz-vidi-novertejuma-precizeta-vides-parskata-iesniegsanu-valsts-vides-dienesta</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1426,7 +1352,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/cukgalas-cena-latvija-oktobri-samazinajusies-par-11</link>
       <description>Latvijā cūkgaļas cena šogad oktobrī bija 154,51 eiro par 100 kilogramiem, k...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/cukgalas-cena-latvija-oktobri-samazinajusies-par-11</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1434,7 +1360,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/ek-ierosina-augstakus-majputnu-labturibas-standartus</link>
       <description>Eiropas Komisija (EK) ierosina modernizēt lauku saimniecībās turēto dzīvnie...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/ek-ierosina-augstakus-majputnu-labturibas-standartus</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1442,7 +1368,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/afrikas-cuku-meris-pagajusaja-nedela-konstatets-51-mezacukai</link>
       <description>Āfrikas cūku mēris (ĀCM) pagājušajā nedēļā Latvijā konstatēts 51 mežacūkai,...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/afrikas-cuku-meris-pagajusaja-nedela-konstatets-51-mezacukai</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1450,7 +1376,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/premjers-no-putras-sagaida-razosanas-un-vietejas-parstrades-apjomu-palielinasanu</link>
       <description>Ministru prezidents Andris Kulbergs (AS) no zemkopības ministra Edgara Putr...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/premjers-no-putras-sagaida-razosanas-un-vietejas-parstrades-apjomu-palielinasanu</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1458,7 +1384,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/majputniem-salnava-konstateta-augsti-patogena-putnu-gripa</link>
       <description>Ludzas novada Salnavā piemājas saimniecībā ar dažādu sugu aptuveni 45 mājpu...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/majputniem-salnava-konstateta-augsti-patogena-putnu-gripa</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1466,7 +1392,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/kadu-juridisko-formu-izveleties-lauksaimniekam</link>
       <description>Kādu juridisko formu – zemnieku saimniecība, individuālais komersants, sabi...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/kadu-juridisko-formu-izveleties-lauksaimniekam</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
     <item>
@@ -1474,7 +1400,7 @@ LATRAPS pašapkalpošanās portālā mans.latraps.lv sadaļā “Mani pieteikumi
       <link>https://www.saimnieks.lv/raksts/ka-pardot-lizinga-esosu-auto-vai-tehniku</link>
       <description>Lauksaimniecībā un mežsaimniecībā uzņēmumu veiksmīga darbība un attīstība l...</description>
       <guid isPermaLink="true">https://www.saimnieks.lv/raksts/ka-pardot-lizinga-esosu-auto-vai-tehniku</guid>
-      <pubDate>Sat, 19 Dec 2026 00:18:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 05:37:40 +0000</pubDate>
       <source url="https://www.saimnieks.lv/visi-jaunumi">Saimnieks.lv</source>
     </item>
   </channel>
